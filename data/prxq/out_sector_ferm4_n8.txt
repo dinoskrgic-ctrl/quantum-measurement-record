@@ -1,0 +1,8 @@
+ferm4 n=8 m=8 seed=1 t=100-200: V/sectorHaar=1.097  <Gamma>^2=0.375
+ferm4 n=8 m=8 seed=1 t=400-600: V/sectorHaar=1.304  <Gamma>^2=0.770
+ferm4 n=8 m=8 seed=1 t=1500-2250: V/sectorHaar=1.423  <Gamma>^2=0.992
+ferm4 n=8 m=8 seed=1 t=2250-3000: V/sectorHaar=1.431  <Gamma>^2=0.996
+ferm4 n=8 m=8 seed=2 t=100-200: V/sectorHaar=0.725  <Gamma>^2=0.405
+ferm4 n=8 m=8 seed=2 t=400-600: V/sectorHaar=0.910  <Gamma>^2=0.769
+ferm4 n=8 m=8 seed=2 t=1500-2250: V/sectorHaar=1.016  <Gamma>^2=0.987
+ferm4 n=8 m=8 seed=2 t=2250-3000: V/sectorHaar=1.028  <Gamma>^2=0.998

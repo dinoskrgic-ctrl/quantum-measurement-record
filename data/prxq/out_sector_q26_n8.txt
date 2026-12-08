@@ -1,0 +1,8 @@
+q26 n=8 m=8 seed=1 t=100-200: V/sectorHaar=0.716  <Gamma>^2=0.396
+q26 n=8 m=8 seed=1 t=400-600: V/sectorHaar=0.913  <Gamma>^2=0.803
+q26 n=8 m=8 seed=1 t=1500-2250: V/sectorHaar=1.009  <Gamma>^2=0.990
+q26 n=8 m=8 seed=1 t=2250-3000: V/sectorHaar=1.001  <Gamma>^2=0.996
+q26 n=8 m=8 seed=2 t=100-200: V/sectorHaar=0.765  <Gamma>^2=0.380
+q26 n=8 m=8 seed=2 t=400-600: V/sectorHaar=0.970  <Gamma>^2=0.764
+q26 n=8 m=8 seed=2 t=1500-2250: V/sectorHaar=1.087  <Gamma>^2=0.993
+q26 n=8 m=8 seed=2 t=2250-3000: V/sectorHaar=1.087  <Gamma>^2=0.996

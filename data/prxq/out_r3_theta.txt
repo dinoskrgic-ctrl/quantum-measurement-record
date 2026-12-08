@@ -1,0 +1,18 @@
+N=8 W=prod odd: max|W chi* W^-1 - chi| = 0.0e+00, (+chi) 2.0e+00
+N=8 W=prod even: max|W chi* W^-1 - chi| = 2.0e+00, (+chi) 0.0e+00
+   q=2: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 1.7e+00
+   q=4: |Theta H Theta^-1 + H| = 2.4e+00   |... - H| = 0.0e+00
+   q=6: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 1.8e+00
+   Theta B Theta^-1 = -B: 0.0e+00;  Theta Gamma Theta^-1 = +Gamma (pred +)
+N=10 W=prod odd: max|W chi* W^-1 - chi| = 2.0e+00, (+chi) 0.0e+00
+N=10 W=prod even: max|W chi* W^-1 - chi| = 0.0e+00, (+chi) 2.0e+00
+   q=2: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 2.1e+00
+   q=4: |Theta H Theta^-1 + H| = 1.7e+00   |... - H| = 0.0e+00
+   q=6: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 2.0e+00
+   Theta B Theta^-1 = -B: 0.0e+00;  Theta Gamma Theta^-1 = -Gamma (pred -)
+N=12 W=prod odd: max|W chi* W^-1 - chi| = 0.0e+00, (+chi) 2.0e+00
+N=12 W=prod even: max|W chi* W^-1 - chi| = 2.0e+00, (+chi) 0.0e+00
+   q=2: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 3.1e+00
+   q=4: |Theta H Theta^-1 + H| = 1.7e+00   |... - H| = 0.0e+00
+   q=6: |Theta H Theta^-1 + H| = 0.0e+00   |... - H| = 1.8e+00
+   Theta B Theta^-1 = -B: 0.0e+00;  Theta Gamma Theta^-1 = +Gamma (pred +)

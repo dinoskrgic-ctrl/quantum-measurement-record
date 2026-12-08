@@ -1,0 +1,27 @@
+{
+ "shots": 64000,
+ "T": 8,
+ "se": 0.003952847075210474,
+ "max_abs_one_point": 0.0165625,
+ "one_point": [
+  9.375e-05,
+  -0.0099375,
+  -0.00315625,
+  0.0074375,
+  0.00590625,
+  -0.01575,
+  -0.0165625,
+  -0.00290625
+ ],
+ "max_abs_three_point": 0.02615625,
+ "rms_three_point": 0.0079640348445034,
+ "max_abs_two_point": 0.72459375,
+ "chi2_odd": 274.0222500000001,
+ "dof_odd": 64,
+ "asymmetry": 0.05403125,
+ "asymmetry_floor": 0.030153749999999997,
+ "asymmetry_floor_sd": 0.0024109802531854137,
+ "two_setting_distance": 0.17175,
+ "two_setting_floor": 0.11516875000000003,
+ "two_setting_floor_sd": 0.006944419409677096
+}

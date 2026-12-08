@@ -1,0 +1,6 @@
+match-TR n=4 m=4 seed=1: V(N-1)=1.006  <Gamma>^2=1.000  sum c^2/V=53.8% (pred 58.3%)
+match-TR n=4 m=4 seed=2: V(N-1)=1.020  <Gamma>^2=1.000  sum c^2/V=50.8% (pred 58.3%)
+match-TR n=6 m=6 seed=1: V(N-1)=0.995  <Gamma>^2=0.999  sum c^2/V=67.4% (pred 55.0%)
+match-TR n=6 m=6 seed=2: V(N-1)=1.006  <Gamma>^2=1.000  sum c^2/V=58.8% (pred 55.0%)
+match-TR n=8 m=8 seed=1: V(N-1)=0.987  <Gamma>^2=0.993  sum c^2/V=47.2% (pred 53.6%)
+match-TR n=8 m=8 seed=2: V(N-1)=0.997  <Gamma>^2=0.995  sum c^2/V=60.4% (pred 53.6%)

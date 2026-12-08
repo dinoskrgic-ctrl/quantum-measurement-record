@@ -1,0 +1,8 @@
+syk2 N=  8  sum c^2*(N-2)*2=1.171  [sum c^2]/[loss/(4(N-2))]=1.171  left F=1.07e-09  R2/V=63.4%  sumc2/V=68.3%  pred=58.3%
+syk2 N= 12  sum c^2*(N-2)*2=1.316  [sum c^2]/[loss/(4(N-2))]=1.316  left F=1.90e-11  R2/V=68.0%  sumc2/V=72.4%  pred=55.0%
+syk2 N= 16  sum c^2*(N-2)*2=1.037  [sum c^2]/[loss/(4(N-2))]=1.037  left F=1.75e-10  R2/V=54.1%  sumc2/V=55.6%  pred=53.6%
+syk2 N= 24  sum c^2*(N-2)*2=1.136  [sum c^2]/[loss/(4(N-2))]=1.136  left F=1.08e-10  R2/V=58.1%  sumc2/V=59.4%  pred=52.3%
+syk2 N= 32  sum c^2*(N-2)*2=0.944  [sum c^2]/[loss/(4(N-2))]=0.944  left F=1.71e-10  R2/V=48.1%  sumc2/V=48.8%  pred=51.7%
+syk2 N= 48  sum c^2*(N-2)*2=0.981  [sum c^2]/[loss/(4(N-2))]=0.981  left F=1.31e-10  R2/V=49.7%  sumc2/V=50.1%  pred=51.1%
+syk2 N= 64  sum c^2*(N-2)*2=1.028  [sum c^2]/[loss/(4(N-2))]=1.028  left F=5.97e-11  R2/V=52.2%  sumc2/V=52.2%  pred=50.8%
+syk2 N= 96  sum c^2*(N-2)*2=0.976  [sum c^2]/[loss/(4(N-2))]=0.976  left F=7.45e-11  R2/V=49.2%  sumc2/V=49.3%  pred=50.5%

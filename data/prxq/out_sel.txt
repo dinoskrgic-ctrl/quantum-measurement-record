@@ -1,0 +1,8 @@
+selection match  n=4: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 2.4e-15
+selection match  n=5: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 3.1e-15
+selection ferm4  n=4: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 7.8e-01
+selection ferm4  n=5: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 6.3e-01
+selection q26    n=4: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 8.4e-15
+selection q26    n=5: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 6.2e-15
+selection haar   n=4: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 5.8e-01
+selection haar   n=5: max|P(s)-P(-s)|/(P(s)+P(-s)) over 2^8 windows = 4.6e-01

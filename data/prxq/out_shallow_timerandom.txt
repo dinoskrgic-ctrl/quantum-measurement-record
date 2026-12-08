@@ -1,0 +1,7 @@
+TR match  n= 4 seed=1 V/pred=1.209  I*2ln2/V=1.088  twopoint share=12.6%  [share pred 58.3%]
+TR match  n= 4 seed=2 V/pred=1.259  I*2ln2/V=1.101  twopoint share=16.2%  [share pred 58.3%]
+TR match  n= 6 seed=1 V/pred=1.427  I*2ln2/V=1.081  twopoint share=12.0%  [share pred 55.0%]
+TR match  n= 6 seed=2 V/pred=1.274  I*2ln2/V=1.063  twopoint share=24.7%  [share pred 55.0%]
+TR match  n= 8 seed=1 V/pred=1.324  I*2ln2/V=1.042  twopoint share=16.1%  [share pred 53.6%]
+TR match  n= 8 seed=2 V/pred=1.524  I*2ln2/V=1.072  twopoint share=11.5%  [share pred 53.6%]
+TR match  n= 9 seed=1 V/pred=1.259  I*2ln2/V=1.041  twopoint share=20.7%  [share pred 53.1%]

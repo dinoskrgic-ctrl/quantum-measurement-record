@@ -1,0 +1,8 @@
+q26 n=6 m=6 seed=1 t=100-200: V/sectorHaar=0.896  <Gamma>^2=0.827
+q26 n=6 m=6 seed=1 t=400-600: V/sectorHaar=0.981  <Gamma>^2=0.996
+q26 n=6 m=6 seed=1 t=2000-3000: V/sectorHaar=0.987  <Gamma>^2=1.000
+q26 n=6 m=6 seed=1 t=3000-4000: V/sectorHaar=0.989  <Gamma>^2=1.000
+q26 n=6 m=6 seed=2 t=100-200: V/sectorHaar=0.951  <Gamma>^2=0.796
+q26 n=6 m=6 seed=2 t=400-600: V/sectorHaar=1.048  <Gamma>^2=0.989
+q26 n=6 m=6 seed=2 t=2000-3000: V/sectorHaar=1.046  <Gamma>^2=1.000
+q26 n=6 m=6 seed=2 t=3000-4000: V/sectorHaar=1.048  <Gamma>^2=1.000

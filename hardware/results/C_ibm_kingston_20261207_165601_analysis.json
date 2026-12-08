@@ -1,0 +1,13 @@
+{
+ "Vhat_times_Nm1": 1.0310404505102524,
+ "fidelity_Vhat_over_model": 0.6199133010357386,
+ "model_V_times_Nm1": 1.6632010456746307,
+ "Ihat_bits": 0.011986402718658324,
+ "Vhat_times_Nm1_se": 0.12704625880937603,
+ "fidelity_Vhat_over_model_se": 0.02987269137487858,
+ "model_V_times_Nm1_se": 0.13241826865861014,
+ "Ihat_bits_se": 0.004258434300687475,
+ "circuits": 6,
+ "bits": 86400,
+ "law": 0.043478260869565216
+}

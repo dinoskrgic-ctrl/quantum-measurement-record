@@ -1,0 +1,8 @@
+ferm4 n=6 m=6 seed=1 t=100-200: V/sectorHaar=1.218  <Gamma>^2=0.834
+ferm4 n=6 m=6 seed=1 t=400-600: V/sectorHaar=1.300  <Gamma>^2=0.994
+ferm4 n=6 m=6 seed=1 t=2000-3000: V/sectorHaar=1.313  <Gamma>^2=1.000
+ferm4 n=6 m=6 seed=1 t=3000-4000: V/sectorHaar=1.320  <Gamma>^2=1.000
+ferm4 n=6 m=6 seed=2 t=100-200: V/sectorHaar=1.067  <Gamma>^2=0.820
+ferm4 n=6 m=6 seed=2 t=400-600: V/sectorHaar=1.142  <Gamma>^2=0.992
+ferm4 n=6 m=6 seed=2 t=2000-3000: V/sectorHaar=1.166  <Gamma>^2=1.000
+ferm4 n=6 m=6 seed=2 t=3000-4000: V/sectorHaar=1.153  <Gamma>^2=1.000

@@ -1,0 +1,8 @@
+haar N=  8  sum c^2*(N-2)*2=1.020  [sum c^2]/[loss/(4(N-2))]=1.020  left F=2.97e-09  R2/V=56.6%  sumc2/V=59.5%  pred=58.3%
+haar N= 12  sum c^2*(N-2)*2=0.873  [sum c^2]/[loss/(4(N-2))]=0.873  left F=2.10e-11  R2/V=45.9%  sumc2/V=48.0%  pred=55.0%
+haar N= 16  sum c^2*(N-2)*2=1.023  [sum c^2]/[loss/(4(N-2))]=1.023  left F=1.16e-09  R2/V=53.0%  sumc2/V=54.8%  pred=53.6%
+haar N= 24  sum c^2*(N-2)*2=0.981  [sum c^2]/[loss/(4(N-2))]=0.981  left F=3.86e-09  R2/V=51.6%  sumc2/V=51.3%  pred=52.3%
+haar N= 32  sum c^2*(N-2)*2=0.951  [sum c^2]/[loss/(4(N-2))]=0.951  left F=1.74e-10  R2/V=48.6%  sumc2/V=49.1%  pred=51.7%
+haar N= 48  sum c^2*(N-2)*2=0.993  [sum c^2]/[loss/(4(N-2))]=0.993  left F=2.85e-10  R2/V=50.7%  sumc2/V=50.7%  pred=51.1%
+haar N= 64  sum c^2*(N-2)*2=1.024  [sum c^2]/[loss/(4(N-2))]=1.024  left F=2.53e-10  R2/V=51.8%  sumc2/V=52.0%  pred=50.8%
+haar N= 96  sum c^2*(N-2)*2=0.999  [sum c^2]/[loss/(4(N-2))]=0.999  left F=1.01e-10  R2/V=50.3%  sumc2/V=50.5%  pred=50.5%

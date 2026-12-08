@@ -1,0 +1,4 @@
+numpy>=1.26         # everything
+scipy>=1.11         # digamma, expm, quadrature (r6-r17, code/checks, figures)
+matplotlib>=3.8     # figures only
+qiskit>=2.0, qiskit-aer, qiskit-ibm-runtime   # hardware/ only

@@ -1,0 +1,28 @@
+# family seed | A ideal | A depol p2=1% | A sym readout 2% | A amp-damp 1%,3% per layer | A asym readout (1%,3%) | two-setting |0000> vs |1111>
+match 1 6.49e-16 6.14e-16 6.52e-16 5.39e-02 1.56e-01 4.74e-02 8.97e-16
+   max |k-point record correlator|, k = 2,3,4,5: 3.26e-01 1.73e-16 1.02e-01 1.63e-16
+match 2 9.22e-16 9.09e-16 9.85e-16 5.45e-02 1.50e-01 4.63e-02 9.05e-16
+match 3 1.59e-15 1.59e-15 1.53e-15 7.28e-02 2.03e-01 5.00e-02 1.58e-15
+ferm4 1 2.18e-01 1.99e-01 1.90e-01 2.03e-01 2.37e-01 1.94e-01 4.96e-01
+   max |k-point record correlator|, k = 2,3,4,5: 2.41e-01 1.39e-01 8.59e-02 6.75e-02
+ferm4 2 1.96e-01 1.83e-01 1.73e-01 1.93e-01 2.32e-01 1.76e-01 5.08e-01
+ferm4 3 2.85e-01 2.59e-01 2.52e-01 2.60e-01 2.49e-01 2.60e-01 5.44e-01
+haar 1 1.72e-01 1.61e-01 1.52e-01 1.61e-01 1.78e-01 1.55e-01 4.77e-01
+   max |k-point record correlator|, k = 2,3,4,5: 4.77e-01 1.16e-01 2.43e-01 4.35e-02
+haar 2 1.79e-01 1.62e-01 1.54e-01 1.70e-01 1.96e-01 1.64e-01 3.55e-01
+haar 3 2.88e-01 2.67e-01 2.51e-01 2.65e-01 2.49e-01 2.57e-01 4.45e-01
+# matchgate seed 1: A versus amplitude-damping probability per layer (linear response)
+  gamma = 0.001  A = 5.478e-03  A/gamma = 5.48
+  gamma = 0.003  A = 1.637e-02  A/gamma = 5.46
+  gamma = 0.010  A = 5.385e-02  A/gamma = 5.39
+  gamma = 0.030  A = 1.561e-01  A/gamma = 5.20
+# matchgate seed 1: coherent errors. ZZ crosstalk angle phi after every gate (Theta-even) versus a second, different matchgate circuit (Theta-odd miscalibration)
+  phi = 0.01  A = 1.354e-02  A/phi = 1.35
+  phi = 0.02  A = 2.694e-02  A/phi = 1.35
+  phi = 0.05  A = 6.496e-02  A/phi = 1.30
+  phi = 0.10  A = 1.163e-01  A/phi = 1.16
+  miscalibrated matchgates (other seed): A = 5.18e-16
+# matchgate seed 1: odd correlators induced by errors (max over index sets)
+  amp-damp 1%          max|<s>| = 2.54e-02   max|<sss>| = 1.14e-02
+  ZZ phi=0.05          max|<s>| = 5.44e-16   max|<sss>| = 2.90e-02
+  asym readout 1%,3%   max|<s>| = 2.00e-02   max|<sss>| = 8.47e-03

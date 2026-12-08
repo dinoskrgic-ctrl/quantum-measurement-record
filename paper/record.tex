@@ -1,0 +1,363 @@
+\documentclass[aps,prx,twocolumn,superscriptaddress,nofootinbib,floatfix]{revtex4-2}
+\usepackage{amsmath,amssymb,amsthm,bm,graphicx,booktabs,float}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newcommand{\Tr}{\mathrm{Tr}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Vtyp}{V_{\rm typ}}
+\newcommand{\F}{\mathcal{F}}
+\raggedbottom
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.1}
+
+\begin{document}
+\title{Free and chaotic dynamics in the measurement record of a quantum processor}
+\author{Dino \v{S}krgi\'c}
+\email{dinoskrg@buffalo.edu}
+\affiliation{Department of Physics, University at Buffalo, SUNY, Buffalo, New York 14260, USA}
+\author{Dejan Stojkovic}
+\affiliation{Department of Physics, University at Buffalo, SUNY, Buffalo, New York 14260, USA}
+\date{\today}
+
+\begin{abstract}
+A quantum processor measured in the middle of a circuit emits a string of classical bits, the measurement record. What repeated measurement does to a many-body system is usually read from the states conditioned on this record, which requires postselection or a classical simulation of the circuit, so far carried out for Clifford circuits. We find that the record, scored against the known circuit, separates free from chaotic dynamics. When $n$ qubits are measured one at a time and the state conditioned on the past record is typical among the states the dynamics can reach, the next outcome probability is Beta distributed with one parameter $m$, and the record carries $I(m)=1-(H_m-H_{m/2})/\ln2$ predictable bits per measurement. Chaotic dynamics has $m=2^n$, free-fermion (matchgate) dynamics $m=2n-2$. This is exact for freshly random steps. A fixed chaotic Floquet circuit reaches the same law once $2n$ brickwork periods separate measurements ($n\le12$), including its fourth moment where that is resolvable ($n\le8$); fixed local matchgate circuits stay above the free law on average, at all depths up to the $8n$ periods we simulated. Matchgate records from a symmetric initial state are also exactly invariant under flipping every outcome. On IBM's ibm\_kingston this symmetry holds to $1\%$, and its breaking identifies, without simulating the circuit, a $1.35\%$ readout asymmetry on one physical qubit. With a Gaussian verifier the record becomes a scalable benchmark of non-Clifford circuits with mid-circuit measurements: at 48 qubits, with 18\,048 two-qubit gates and 96 mid-circuit measurements per circuit, the record fidelity is $0.58\pm0.02$.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+Measurements in the middle of a circuit are now a routine operation on superconducting, trapped-ion and neutral-atom processors~\cite{Noel2022,Koh2023,Google2023,Kamakari2025}. They are the basic step of error correction, and they have opened the study of monitored many-body dynamics, where unitary evolution competes with repeated observation~\cite{Li2018,Skinner2019,Fisher2023}. Whatever the purpose of the experiment, its raw output is the same: one classical bit per measurement. We call this string the measurement record.
+
+
+
+Most of what is known about repeatedly measured systems concerns the quantum state conditioned on the record. Entanglement transitions~\cite{Li2018,Skinner2019}, purification~\cite{Gullans2020} and the emergence of random-state ensembles under measurement~\cite{Cotler2023,Choi2023,HoChoi2022,IppolitiHo2023} are all properties of conditional states. Observing them directly requires preparing the same record many times, at a cost exponential in its length. The accepted way around this cost is to correlate the outcomes of the device with a classical simulation of the same circuit~\cite{LiZou2023,GarrattAltman2024}, which has been demonstrated on 22 qubits of an IBM processor~\cite{Kamakari2025}. The simulation is efficient for Clifford circuits, and so far these are the circuits to which the method has been applied. \begin{figure}[H]
+\includegraphics[width=\columnwidth]{figs/fig1_overview.pdf}
+\caption{(a) The protocol. A fixed unitary $U_F$, here one period of a brickwork circuit, acts on $n$ qubits, and one qubit is measured in the computational basis after each application, cycling through the chain. The outcomes $s_t=\pm1$ form the record. (b) Predictable information of the record, in bits per measurement, against the number of qubits. Lines: Eq.~\eqref{eq:Im} with $m=2^n$ (chaotic dynamics without symmetry) and $m=2n-2$ (free fermions). Circles: fixed Haar brickwork circuits with $L=2n$ periods between measurements (Sec.~\ref{sec:chaotic}). Diamonds: the all-to-all free Hamiltonian SYK$_2$ (Sec.~\ref{sec:free}). Squares: fixed local matchgate circuits without disorder, at $L=2n$ ($L=n$ for $n=64$), converted from the measured bias variance with $I\simeq V/2\ln2$. They stay above the free law at every size.}
+\label{fig:overview}
+\end{figure}
+A recent study of process tensors under repeated interventions also found that the entropy of the outcomes alone does not separate chaotic from integrable dynamics, and turned to higher moments of the conditional states instead~\cite{ODonovan2026}.
+
+The record itself costs nothing extra, and it is a classical stochastic process. Its entropy rate, the quantum dynamical entropy~\cite{Srinivas1978,BeckGraudenz1992,AlickiFannes1994,SlomczynskiSzczepanek2017,CrutchfieldWiesner2008}, has been computed for a single qubit~\cite{VenegasLi2020}, for Haar-random unitaries measured in a complete basis~\cite{SlomczynskiSzczepanek2017}, and for weak monitoring of thermal many-body systems~\cite{Cao2026}. 
+In a many-body system measured one qubit at a time it is close to one bit per measurement, and the information is in the small amount by which it falls short. We call this deficit the predictable information $I$: the information about the next outcome that an observer who knows the dynamics can extract from the past outcomes.
+
+Before each measurement the system is in a pure state fixed by the dynamics and the past record. If that state is typical among the states the dynamics can reach, the measured qubit sees only one number, the dimension $m$ of that set as seen by a single binary observable. The probability of the next outcome is then Beta distributed with parameters $(m/2,m/2)$, and $I$ follows in closed form [Eq.~\eqref{eq:Im}]. Chaotic dynamics reaches all of Hilbert space, $m=2^n$. Free-fermion (matchgate) dynamics reaches only Gaussian states, $m=2n-2$. The Beta law plays the role that the Porter-Thomas distribution plays in random-circuit sampling~\cite{Boixo2018,Arute2019}: it is the distribution of output probabilities for typical states, and it fixes the size of the signal that a benchmark must resolve. For random fermionic Gaussian states the distribution of a single-mode occupation has been derived recently, as part of a fermionic Porter-Thomas law for unitary matchgate circuits~\cite{Lami2026}; the free-fermion case of our law is this distribution, met here at every step of a record with mid-circuit measurements.
+
+For freshly random steps typicality is exact, and the Beta law and $I(m)$ hold from the first measurement on. For fixed dynamics typicality is an assumption, and we test it. A fixed chaotic Floquet circuit on $n\le12$ qubits follows the law once $2n$ brickwork periods separate the measurements, and fixed chaotic Hamiltonians do so once the time between measurements exceeds the scrambling time of the measured operators; below that the excess predictability is set by an out-of-time-order correlator. Fixed local matchgate circuits behave differently. On average they do not reach the Gaussian law at any depth we can simulate: their excess settles on a stationary plateau, with a median about $30\%$ above the law and a large spread from circuit to circuit for clean circuits, and growing with the number of qubits for disordered ones. Scored against the known circuit, the record therefore separates free from chaotic fixed dynamics (Fig.~\ref{fig:overview}). Free-fermion records are, in addition, exactly invariant under flipping all outcomes. Pauli noise preserves this symmetry, while coherent $ZZ$ crosstalk and nonunital noise break it, each with its own signature, and on ibm\_kingston the test locates a readout asymmetry on one physical qubit and recovers a deliberately added $ZZ$ coupling with the predicted pattern. Finally, correlating the record with a Gaussian simulation gives a benchmark of non-Clifford circuits with mid-circuit measurements whose classical cost grows polynomially with size, which we run on up to 48 qubits.
+
+\section{The model}\label{sec:model}
+
+We consider $n$ qubits on an open chain. Under the Jordan-Wigner map they are $N=2n$ Majorana operators, $\chi_{2j-1}=Z_1\cdots Z_{j-1}X_j$ and $\chi_{2j}=Z_1\cdots Z_{j-1}Y_j$, with $\{\chi_k,\chi_l\}=2\delta_{kl}$, acting on a Hilbert space of dimension $D=2^n$. Between two measurements the qubits evolve with a Floquet operator built from nearest-neighbor gates,
+\begin{equation}
+U_F=\prod_{j\ \rm even}e^{-ih_j}\prod_{j\ \rm odd}e^{-ih_j},
+\label{eq:UF}
+\end{equation}
+where $h_j$ acts on qubits $j$ and $j+1$, that is, on the four Majoranas $\chi_{2j-1},\dots,\chi_{2j+2}$. Its general form is
+\begin{equation}
+h_j=\frac i4\sum_{k,l}A^{(j)}_{kl}\,\chi_k\chi_l+g_j\,Z_jZ_{j+1}+h_j^{\rm odd}.
+\label{eq:h}
+\end{equation}
+The first term, with $A^{(j)}$ a real antisymmetric $4\times4$ matrix, is quadratic in the Majoranas; in spin language it contains $X_jX_{j+1}$, $Y_jY_{j+1}$, $X_jY_{j+1}$, $Y_jX_{j+1}$, $Z_j$ and $Z_{j+1}$. The second term is the only quartic one, $Z_jZ_{j+1}=-\chi_{2j-1}\chi_{2j}\chi_{2j+1}\chi_{2j+2}$. The last term collects everything that changes the fermion parity $\Gamma=Z_1\cdots Z_n$, such as $X_j$ alone. The measured observables are the single-mode parities
+\begin{equation}
+B_a=Z_a=-i\chi_{2a-1}\chi_{2a},
+\end{equation}
+which are themselves quadratic.
+
+The content of Eq.~\eqref{eq:h} sorts the dynamics into three classes. With $g_j=0$ and $h^{\rm odd}_j=0$ the gates are matchgates~\cite{Valiant2002,TerhalDiVincenzo2002,JozsaMiyake2008}: they map Gaussian states to Gaussian states and can be simulated with $N\times N$ covariance matrices~\cite{TerhalDiVincenzo2002,Bravyi2005}. With $g_j\neq0$ the dynamics is interacting and conserves $\Gamma$. With $h^{\rm odd}_j\neq0$ it has no symmetry, as for two-qubit gates drawn from the Haar measure. We also use two families of Hamiltonians, for which the step between measurements is $U=e^{-iH\,dt}$: the Sachdev-Ye-Kitaev (SYK) models~\cite{SachdevYe1993,Kitaev2015,MaldacenaStanford2016}
+\begin{equation}
+H_q=i^{q(q-1)/2}\!\!\sum_{i_1<\dots<i_q}\!\! J_{i_1\dots i_q}\chi_{i_1}\cdots\chi_{i_q},
+\label{eq:syk}
+\end{equation}
+with independent Gaussian couplings and $q=2$ (free), $4$ and $6$, and a random Hermitian matrix drawn from the Gaussian unitary ensemble (GUE) independently in the two parity sectors. Hamiltonians are normalized to $\Tr H^2/D=N/4$. Whenever we fix the dynamics, one realization of the couplings or gates is drawn and then repeated at every step.
+
+\subsection{Records and predictable information}
+
+At step $t$ the unitary $U$ is applied ($U=U_F^{L}$ for $L$ brickwork periods, or $e^{-iH\,dt}$) and the parity $B_{a_t}$ is measured, with $a_t$ cycling through the qubits. The outcome $s_t=\pm1$ is recorded and the state is updated with the projector $P^{s}_a=(1+sB_a)/2$, so that a record $s=(s_1,\dots,s_T)$ has probability
+\begin{equation}
+P(s)=\Tr\big[K_s\rho_0K_s^\dagger\big],\qquad K_s=P^{s_T}_{a_T}U\cdots P^{s_1}_{a_1}U.
+\label{eq:born}
+\end{equation}
+Let $\rho_{t-1}$ be the state conditioned on the first $t-1$ outcomes. The next outcome is $+1$ with probability $p_t=(1+x_t)/2$, where
+\begin{equation}
+x_t=\Tr\big[B_{a_t}U\rho_{t-1}U^\dagger\big]
+\end{equation}
+is the bias of the next bit. An observer who knows $U$ and the past record can do no better than to predict with $p_t$. By the chain rule the entropy of the record is the sum of conditional entropies, so the predictable information per measurement is
+\begin{equation}
+I=1-\E\big[H_2(p_t)\big],
+\label{eq:I}
+\end{equation}
+with $H_2$ the binary entropy in bits and the average over records, and over time in a stationary regime. For a small bias $I\simeq V/2\ln2$, where
+\begin{equation}
+V=\E\big[x_t^2\big]
+\end{equation}
+is the variance of the bias. $V$ is the quantity we compute and measure most directly.
+
+Predictability is relative to what the observer knows. If the unitaries were random and unknown, the record would be a sequence of fair coin flips. Throughout, the observer knows the circuit, as in cross-entropy benchmarking~\cite{Boixo2018,Arute2019}. This is why the predictable information can separate dynamics that the entropy of the outcomes, computed without knowledge of $U$, does not~\cite{ODonovan2026}. Part of the separation survives without the model: the share of $V$ carried by two-point correlations of the record (Sec.~\ref{sec:free}).
+
+Our results rest on three conditions. (i) Measurements are projective and correctly reported, and no other error occurs, so that $\rho_{t-1}$ is pure. (ii) The observer knows $U$. (iii) Typicality: just before each measurement, the conditional state is distributed like a uniformly random state on the set $\mathcal R$ of states that the dynamics can reach; for the variance $V$ it suffices that its first two moments agree with the uniform ones. Conditions (i) to (iii) give the laws of Sec.~\ref{sec:law}. Condition (iii) holds exactly when a fresh random unitary acts at each step; for fixed dynamics it is an assumption that we test in Secs.~\ref{sec:chaotic} and~\ref{sec:free}. The outcome-reversal symmetry of Sec.~\ref{sec:symmetry} needs none of the three. The benchmark of Sec.~\ref{sec:benchmark} needs only (ii), and it measures how far a device departs from (i).
+
+\section{Typical conditional states}\label{sec:law}
+
+Suppose first that the unitary at each step is drawn independently of everything before it. Then the conditional state is independent of the next unitary, and the average over that unitary can be taken with the state held fixed.
+
+\begin{theorem}\label{thm:V}
+Let $\psi$ be a pure state in a subspace of dimension $d$ on which the measured observable $B$ is traceless with $B^2=1$, and let $U$ be drawn from a unitary 2-design on that subspace. Then $\E[x^2]=1/(d+1)$. For free fermions, let $\psi$ be a pure Gaussian state and $U$ the Gaussian unitary of a Haar-random rotation $O\in SO(N)$ of the Majoranas. Then $\E[x^2]=1/(N-1)$.
+\end{theorem}
+
+For the first statement, $x^2=\Tr[(B\otimes B)(U\psi U^\dagger)^{\otimes2}]$, and the 2-design average of $(U\psi U^\dagger)^{\otimes2}$ is the normalized projector onto the symmetric subspace, which gives $[(\Tr B)^2+\Tr B^2]/[d(d+1)]=1/(d+1)$. For the second, a pure Gaussian state is fixed by its covariance matrix $M_{kl}=\tfrac i2\langle[\chi_k,\chi_l]\rangle$, a real antisymmetric matrix with $MM^{T}=1$, and the rotation acts as $M\to OMO^{T}$. The bias is $x=u^{T}Mv$, with $u,v$ the two rows of $O$ that belong to the measured pair. The vector $Mu$ has unit length and is orthogonal to $u$, while $v$ is uniform on the sphere orthogonal to $u$, so $x$ is one coordinate of a random unit vector in $\mathbb R^{N-1}$.
+
+Neither statement needs stationarity or a burn-in. Both hold from the first measurement, starting from a product state. Interacting parity-conserving steps act as a 2-design inside one parity sector, so $d=D/2$. Writing all cases as $V=1/(m+1)$,
+\begin{equation}
+m=\begin{cases}
+D & \text{chaotic, no symmetry},\\
+D/2 & \text{chaotic, parity conserving},\\
+N-2 & \text{free fermions}.
+\end{cases}
+\label{eq:m}
+\end{equation}
+The number $m$ counts the directions available to the conditional state as seen by one binary observable. It is exponential in $n$ when the dynamics explores a full symmetry sector and linear when the dynamics is confined to Gaussian states.
+
+When the steps are Haar random the whole distribution follows. A Haar-random state in dimension $d$ has weights $|\psi_i|^2$ uniform on the simplex, and $p_t$ is the sum of the $d/2$ weights on the $+1$ eigenspace of $B$. The free-fermion bias is one coordinate of a random unit vector. In both cases (Appendix~\ref{app:beta})
+\begin{equation}
+p_t\sim\mathrm{Beta}\!\left(\tfrac m2,\tfrac m2\right),
+\label{eq:beta}
+\end{equation}
+independently of the past record. The mean binary entropy of a symmetric Beta variable is a difference of digamma functions, and Eq.~\eqref{eq:I} becomes
+\begin{equation}
+I(m)=1-\frac{H_m-H_{m/2}}{\ln 2},\qquad H_k=\sum_{j=1}^{k}\frac1j,
+\label{eq:Im}
+\end{equation}
+with $I(m)=[1/2m-1/4m^{2}+O(m^{-4})]/\ln2$ at large $m$. A single qubit rotated at random before each measurement has $m=2$: the outcome probability is uniform on $[0,1]$ and $I=1-1/(2\ln2)\approx0.279$ bits. The law also fixes the fourth moment, $\E[x^4]/V^2=3(m+1)/(m+3)$, which we use below as a test that goes beyond the variance.
+
+Equation~\eqref{eq:Im} is the binary relative of a classic result: a Haar-random state measured in a complete basis has mean outcome entropy $H_D-1$ nats~\cite{Jones1990}. A complete measurement falls short of its maximal entropy by an amount of order one. A single-qubit measurement falls short of one bit by $1/(2m\ln2)$, and this small deficit is what tells one kind of dynamics from another. In simulations with Haar-random steps from a product state, $V(m+1)$ and $I/I(m)$ agree with one within the sampling error of a fraction of a percent, for $m$ from $2$ to $1024$ (Appendix~\ref{app:beta}).
+
+\section{Fixed chaotic dynamics}\label{sec:chaotic}
+
+When the same unitary acts at every step, the conditional state is correlated with it, and Theorem~\ref{thm:V} does not apply. Whether the states generated by repeated measurement of a fixed system are nevertheless distributed like random states is the question of temporal deep thermalization~\cite{ODonovan2026}. There is no general proof. We therefore test condition (iii) directly, on the observable it controls.
+
+\subsection{Floquet circuits}
+
+We draw one brickwork period $U_F$ of Haar-random two-qubit gates, so that $m=D$, and apply $U_F^{L}$ between measurements. Figure~\ref{fig:chaotic}(a) shows $V(D+1)$, averaged over $12$ circuits, as a function of $L/n$. At $L=n/2$ the record is more predictable than the law, by a factor that grows with $n$, from $1.26$ at $n=4$ to $1.77$ at $n=10$. At $L=n$ the excess has fallen to $4$-$10\%$, and at $L=2n$ it is gone: $V(D+1)=0.993\pm0.017$, $1.007\pm0.005$, $1.001\pm0.003$, $1.009\pm0.006$ and $1.013\pm0.008$ for $n=4$, $6$, $8$, $10$ and $12$. At $n=8$ every one of the twelve circuits lies between $0.986$ and $1.018$. At $n=10$ and $12$ one circuit in twelve approaches the law more slowly and sits at $1.07$ and $1.10$. The excess belongs to the circuit: a three times longer run of the $n=12$ circuit with new trajectories gives $1.09$ again. Doubling the depth removes it ($1.000$ at $n=10$; $1.012$ at $L=4n$ and $0.997$ at $L=8n$ for $n=12$). Without these two circuits the means at $n=10$ and $12$ are $1.003\pm0.002$ and $1.006\pm0.003$. Averaged over $n$ the values at $L=2n$ lie $0.4\pm0.2\%$ above the law, which we attribute to the finite depth.
+
+Where the data can resolve it, the agreement extends beyond the variance. The Beta law fixes $\E[x^4]/V^2=3(m+1)/(m+3)$, which differs from the Gaussian value $3$ by about $6/m$. At $L=2n$ we find $2.690\pm0.011$, $2.903\pm0.003$ and $2.977\pm0.006$ for $n=4$, $6$ and $8$, against Beta values of $2.684$, $2.910$ and $2.977$. For $n\ge10$ the Beta and Gaussian values differ by less than our error, and the fourth moment is consistent with both. The predictable information computed from the full bias distribution satisfies $I/I(m)=V(m+1)$ [Fig.~\ref{fig:chaotic}(b)], which at large $m$ follows from the variance alone, since $I\simeq V/2\ln2$. A fixed chaotic circuit, once it is deep enough between measurements, thus produces a record whose bias variance cannot be told apart from that of freshly random steps up to $D=4096$, and whose fourth moment agrees with them wherever it is resolved, up to $D=256$.
+
+The required depth is the depth at which a local circuit forms an approximate 2-design. The requirement is stricter than it may look: $V$ is the difference of two quantities of order one that cancel down to $1/(m+1)$, so the design must be accurate to relative precision $1/m$, which in one dimension takes a depth proportional to $n$~\cite{HarrowLow2009,Brandao2016,HunterJones2019,Schuster2025}. The observed onset near $L\approx n$ to $2n$ is consistent with this.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figs/fig2_fixed_chaotic.pdf}
+\caption{Fixed chaotic dynamics follows the law of typical states. (a) Variance of the bias in units of the law, $V(D+1)$, for one fixed Haar brickwork period repeated $L$ times between measurements, against $L/n$, for $n=4$ to $12$ qubits. Mean and standard error over $12$ circuits. (b) $I/I(m)$ for fixed chaotic Hamiltonians at $dt=2$ (GUE, SYK$_4$, SYK$_6$, with $m=D/2$, $N=12$ to $22$) and for the Floquet circuits at $L=2n$ ($m=D$). (c) $2\ln2\,I/V-1$, which depends on the fourth and higher moments of the bias, against the value implied by the Beta law (line), for the same systems. At large $m$ any bias distribution with variance $1/(m+1)$ and near-Gaussian tails gives about $1/2m$, so this panel discriminates only at small $m$.}
+\label{fig:chaotic}
+\end{figure*}
+
+\subsection{Hamiltonians and the scrambling time}
+
+Fixed Hamiltonians behave the same way once the time between measurements is long enough. At $dt=2$ the measured $V(m+1)$ for GUE, SYK$_4$ and SYK$_6$ lies within $2\%$ of one for $N=14$ to $22$, and $2\ln2\,I/V$, which depends on the fourth moment, agrees with the Beta prediction: $1.0151$, $1.0077$, $1.0039$, $1.0019$ and $1.0010$ predicted for $N=12$ to $20$, against $1.0145$-$1.0163$, $1.0075$-$1.0081$, $1.0038$-$1.0040$, $1.0019$-$1.0020$ and $1.0010$ for GUE and SYK$_4$ at $dt\ge1$ [Fig.~\ref{fig:chaotic}(b,c)]. A Gaussian bias of the same variance would give $1.0161$ at $N=12$, and values closer still to the Beta prediction at larger $N$, so these numbers confirm the variance more than the shape of the distribution.
+
+At shorter $dt$ the record is more predictable, and for $dt\to0$ consecutive outcomes on the same qubit repeat, the quantum Zeno effect~\cite{MisraSudarshan1977,Itano1990}; the competition between Zeno freezing and randomization has also been studied for a fixed Hamiltonian with a repeatedly measured bath~\cite{FengZhuang2026}. The leading correction follows from a one-step approximation, which keeps the last measurement and treats the state before it as typical. If the state was Haar random in its sector of dimension $d$ before the measurement of $B'=B_{a_{t-1}}$, it is Haar random in a half sector after it, and one step later (Appendix~\ref{app:onestep})
+\begin{equation}
+\frac{V_1}{\Vtyp}=\frac{d+1}{d+2}\Big[1+F(dt)+d\,c_1^{2}\Big],
+\label{eq:onestep}
+\end{equation}
+where $\Vtyp=1/(d+1)$, $c_1=\Tr[B'B(dt)]/d$ is the correlator of consecutive outcomes, $B(dt)=U^\dagger BU$, and
+\begin{equation}
+F(dt)=\frac1d\Tr\big[B'\,B(dt)\,B'\,B(dt)\big]
+\end{equation}
+is the infinite-temperature out-of-time-order correlator (OTOC)~\cite{LarkinOvchinnikov1969,ShenkerStanford2014,MaldacenaShenkerStanford2016} of two consecutively measured operators. For a scrambled operator $F$ is of order $1/d$ and the law is recovered.
+
+Equation~\eqref{eq:onestep} has no free parameter. At $dt=0.5$ it gives $1.19$, $1.14$, $1.11$, $1.08$ and $1.06$ for GUE with $N=12$ to $20$, against measured values of $1.19$, $1.15$, $1.10$, $1.08$ and $1.07$; for SYK$_4$ it accounts for all of the excess at $N\le14$ and about $85\%$ of it at $N\ge16$, and the remainder comes from the measurement before the last (Fig.~\ref{fig:dt}). It also explains why, at fixed $dt$, the excess falls with $N$ for GUE and grows for SYK$_4$. With $\Tr H^2/D=N/4$ the bandwidth of the random matrix grows with $N$ and $F$ falls from $0.21$ to $0.06$ between $N=12$ and $20$. The SYK model has fixed local couplings, the OTOC of two bilinears stays close to one until a scrambling time that grows logarithmically with $N$~\cite{MaldacenaStanford2016,Kitaev2015}, and at fixed $dt$ its $F$ rises from $0.23$ to $0.38$. The law therefore requires $dt$ to exceed the scrambling time of the measured operators, not a size-independent relaxation time. It is known that OTOCs of operators that square to one can be extracted from dedicated sequences of projective measurements~\cite{Dressel2018}; Eq.~\eqref{eq:onestep} shows that the excess predictability of an ordinary record already contains $F$.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figs/fig3_dt.pdf}
+\caption{Approach to the law at short times. (a) Stationary $V/\Vtyp$ against the time between measurements, for GUE and SYK$_4$ with $N=16$. Symbols: simulation. Lines: Eq.~\eqref{eq:onestep}, evaluated from the exact OTOC; it saturates at two as $dt\to0$, and the excess beyond is the Zeno regime, where several earlier measurements are remembered. (b) Excess at $dt=0.5$ against $N$: simulation (filled), Eq.~\eqref{eq:onestep} (open), and two monitored steps from a Haar state (crosses).}
+\label{fig:dt}
+\end{figure}
+
+\section{Fixed free dynamics}\label{sec:free}
+
+For free fermions condition (iii) asks that the conditional covariance matrix be distributed like that of a random Gaussian state. With freshly drawn rotations this is exact (Theorem~\ref{thm:V}). For a fixed Hamiltonian with all-to-all couplings it holds on average: for SYK$_2$, simulated exactly with covariance matrices up to $N=128$, the mean of $V(N-1)$ over draws lies between $0.98$ and $1.03$ for $N=16$ to $128$, with a draw-to-draw scatter that shrinks with $N$ [Fig.~\ref{fig:free}(a)].
+
+Local fixed matchgate circuits behave differently. We repeat one brickwork period of two-qubit matchgates, either with an independent random $SO(4)$ rotation on every bond (disordered) or with the same rotation on every bond (clean), and start from $|0\cdots0\rangle$. For disordered circuits with $L=n$ periods between measurements, $V(N-1)$ is $1.07\pm0.04$, $1.36\pm0.08$, $2.05\pm0.10$ and $3.59\pm0.20$ for $n=8$, $16$, $32$ and $64$. Doubling the depth changes nothing beyond the error bars ($1.18\pm0.06$, $1.34\pm0.08$ and $2.04\pm0.12$ at $L=2n$), and in runs of $40n$ measurements the values in the first, second and last third of the run agree within $1\%$, so this is a stationary plateau and not a slow approach. Clean circuits at $L=2n$ sit at $1.36\pm0.14$, $1.35\pm0.09$ and $1.34\pm0.08$ for $n=8$, $16$ and $32$, and at $1.40\pm0.12$ for $n=64$ ($L=n$, eleven circuits). Their means at $L=n$ are higher, $1.54\pm0.18$ and $1.57\pm0.22$ at $n=16$ and $32$, but deeper circuits do not continue the decrease: at $L=4n$ and $8n$ we find $1.42\pm0.13$ and $1.33\pm0.12$ at $n=16$, and $1.44\pm0.19$ and $1.35\pm0.12$ at $n=32$, ten circuits each. The distribution over circuits is broad and skewed. Medians lie between $1.26$ and $1.34$, and at $L=2n$ two or three circuits in ten lie within $10\%$ of the law.
+
+Two effects add up. A fixed matchgate circuit conserves the occupation of each of its $n$ single-particle Floquet modes, and the record keeps a memory of these modes that a fresh rotation would erase. This is the free-fermion form of the familiar difference between chaotic and integrable systems. For projected ensembles in space, free-fermion dynamics with conserved mode occupations leads to a generalized ensemble rather than the uniform Gaussian one~\cite{Lucas2023}, whereas matchgate circuits with gates drawn afresh do reach the uniform Gaussian ensemble~\cite{Bejan2024}. Our fixed circuits are of the first kind. In disordered circuits the modes are also localized: their inverse participation ratio, in units of $1/N$, is $2.4$, $4.0$ and $7.3$ for $n=8$, $16$ and $32$, and their excess grows fastest. In clean circuits the modes stay extended, with an inverse participation ratio of $2$ to $4$ in the same units. Their mean excess does not grow with $n$, but it does not vanish either, and it varies strongly from circuit to circuit: at $n=64$ single clean circuits range from $1.03$ to $2.49$, and doubling the depth does not narrow the spread (Fig.~\ref{fig:free}), whereas for fixed chaotic circuits at $n\ge8$ the slowest circuit reaches its law within $2\%$ once $L=4n$ (Sec.~\ref{sec:chaotic}). Fresh random $Z$ rotations added at every step remove part of both effects ($1.13\pm0.07$ at $n=16$ and $1.52\pm0.08$ at $n=32$ for disordered circuits). We have not derived the height of the plateau from such a generalized ensemble; what the data establish is that the free law, unlike the chaotic one, is not reached on average by fixed local dynamics at the sizes and depths we can simulate.
+
+The same contrast appears in how the predictable information is distributed over the record. The best linear predictor of $s_t$ from past outcomes captures the two-point share $\sum_\ell c_\ell^2/V$ of the bias variance, with $c_\ell=\E[s_ts_{t-\ell}]$. If the measured operator, propagated with the outcome-averaged dynamics, spreads evenly over the operators the dynamics can reach, the squared correlators obey a sum rule, $\sum_{\ell\ge1}c_\ell^2=1/n_{\rm kill}$, with $n_{\rm kill}$ the number of reachable basis operators that anticommute with the measured one (Appendix~\ref{app:sumrule}). For free fermions $n_{\rm kill}=2(N-2)$ and for parity-conserving chaotic dynamics $n_{\rm kill}=D^2/4$. Combined with Eq.~\eqref{eq:m},
+\begin{equation}
+\frac{\sum_\ell c_\ell^{2}}{V}=
+\begin{cases}
+\dfrac{N-1}{2(N-2)}\to\dfrac12 & \text{free fermions},\\[2mm]
+\dfrac{2(D+2)}{D^{2}}\simeq\dfrac{2}{D} & \text{chaotic, parity conserving}.
+\end{cases}
+\label{eq:share}
+\end{equation}
+Half of what can be known about the next bit of a free-fermion device is in pair correlations of its record, at any size; for a chaotic device the predictable information sits in correlations of high order. Figure~\ref{fig:free}(b) compares Eq.~\eqref{eq:share} with exact record correlators. For SYK$_2$ and Haar-random free steps, $2(N-2)\sum c_\ell^2$ lies between $0.94$ and $1.04$ for $N=16$ to $96$. For chaotic dynamics with an independent Haar unitary in each parity sector at every step, $\tfrac14D^{2}\sum c_\ell^{2}$ averages $0.97\pm0.02$, $1.00\pm0.02$ and $1.04\pm0.04$ at $N=12$, $14$ and $16$; for fixed GUE and SYK$_4$ Hamiltonians at $dt=2$ it lies between $0.96$ and $1.03$. Individual Hamiltonians scatter: $80\%$ of the draws lie between $0.6$ and $1.4$.
+
+\begin{figure*}[t]
+\includegraphics[width=\textwidth]{figs/fig4_free.pdf}
+\caption{Free dynamics. (a) Bias variance in units of the free law, $V(N-1)$, against the number of qubits. Squares: fixed disordered matchgate brickwork circuits, $L=n$ (open) and $L=2n$ (filled), $10$ circuits each ($6$ at $n=64$). Circles: fixed clean circuits, $L=2n$ ($L=n$ and eleven circuits at $n=64$). Triangles: clean circuits at $L=4n$ (up) and $L=8n$ (down), ten circuits each. At $n=16$ and $32$ the points at $L\le2n$ are from runs of $40n$ measurements. Diamonds: the all-to-all SYK$_2$ Hamiltonian at $dt=2$, averaged over draws. Line: Gaussian typicality, Theorem~\ref{thm:V}. (b) Share of the bias variance carried by two-point correlations of the record. Free fermions approach $1/2$ [line, Eq.~\eqref{eq:share}]. Chaotic dynamics follows $2/D$ (solid line) for fresh Haar steps and for GUE and SYK$_4$ at $dt=2$, and $4/D$ (dashed) for SYK$_6$, whose dynamics is odd under the antiunitary of Sec.~\ref{sec:symmetry}.}
+\label{fig:free}
+\end{figure*}
+
+\section{An exact symmetry of the record}\label{sec:symmetry}
+
+The quadratic and quartic terms of Eq.~\eqref{eq:h} differ in one more respect, which gives a test of a device that needs no model of it.
+
+\begin{theorem}\label{thm:sym}
+Let $\Theta$ be an antiunitary operator such that $\Theta U\Theta^{-1}=U$ for every step and $\Theta B_a\Theta^{-1}=-B_a$ for every measured observable. Then $P_{\rho_0}(-s)=P_{\Theta^{-1}\rho_0\Theta}(s)$ for every record $s$. In particular $P(s)=P(-s)$ whenever the initial state is invariant under $\Theta$.
+\end{theorem}
+
+The proof is short. The projectors obey $\Theta P^{s}_a\Theta^{-1}=P^{-s}_a$, so $\Theta K_s\Theta^{-1}=K_{-s}$ and
+\begin{equation}
+P_{\rho_0}(-s)=\Tr\big[\Theta\,K_s\,(\Theta^{-1}\rho_0\Theta)\,K_s^\dagger\,\Theta^{-1}\big].
+\end{equation}
+Conjugation by an antiunitary complex-conjugates a trace, and this trace is a probability, hence real.
+
+For Majorana operators there is an antiunitary that leaves every $\chi_k$ unchanged (Appendix~\ref{app:theta}). Since it conjugates the factor $i$, it flips every Hermitian bilinear $i\chi_k\chi_l$, and therefore every measured $B_a$. A gate $e^{-iG}$ satisfies $\Theta e^{-iG}\Theta^{-1}=e^{-iG}$ when its generator is odd, $\Theta G\Theta^{-1}=-G$. A Hermitian product of $q$ Majoranas acquires the sign $(-1)^{q(q-1)/2}$, so terms with $q\equiv2\pmod 4$ are odd and terms with $q\equiv0\pmod4$ are even. In Eq.~\eqref{eq:h} the quadratic term is odd and $g_jZ_jZ_{j+1}$ is even. Matchgate circuits, and also interacting dynamics such as SYK$_6$, therefore produce records that are invariant under flipping every outcome, from any initial state invariant under $\Theta$, such as the maximally mixed state. This $\Theta$ is the particle-hole operator of the SYK symmetry classification~\cite{FidkowskiKitaev2011,YouLudwigXu2017,GarciaGarcia2016,KanazawaWettig2017,SunYe2020}, where it makes the spectrum of $H_q$ symmetric about zero for $q\equiv2\pmod4$. Theorem~\ref{thm:sym} is its consequence for the outcome statistics. It also explains the $4/D$ of Fig.~\ref{fig:free}(b): $\Theta$-odd dynamics keeps propagated operators in the odd half of the operator space, which halves $n_{\rm kill}$ and doubles the two-point share (Appendix~\ref{app:sumrule}).
+
+Under the symmetry every record correlator with an odd number of bits vanishes, while the even ones are unconstrained. The test is selective about errors. The proof extends to noisy circuits whenever each noise channel commutes with conjugation by $\Theta$ (Appendix~\ref{app:theta}). Every Pauli channel does, and so does a readout error that flips both outcomes with the same probability; a miscalibrated matchgate is still a matchgate. A residual $ZZ$ coupling between neighbors, a common form of coherent crosstalk in superconducting processors~\cite{Mundada2019}, has an even generator and breaks the symmetry, as do amplitude damping and asymmetric readout, because $\Theta$ exchanges $|0\rangle$ and $|1\rangle$. The two kinds of breaking leave different fingerprints. Damping and readout asymmetry shift the mean of single outcomes, which vanishes for any unitary circuit started in the maximally mixed state. A $ZZ$ coupling leaves the means at zero and first appears in three-point correlators, which in a matchgate circuit have no background. In exact simulations of four qubits a $ZZ$ rotation $e^{-i\varphi Z_jZ_{j+1}}$ after every gate produces three-point correlators up to $0.03$ for $\varphi=0.05$. Detecting a correlator of size $c$ takes of order $1/c^{2}$ shots and no simulation of the circuit.
+
+\subsection{Test on a superconducting processor}
+
+We ran the test on ibm\_kingston, a 156-qubit IBM Heron r2 processor, on four qubits in a line (physical qubits 55, 59, 75 and 74). A fixed circuit of one brickwork period of random matchgates, three gates and six CZ gates, precedes each of eight mid-circuit measurements, which cycle through the four qubits. The maximally mixed initial state is realized by running all sixteen computational-basis states, which $\Theta$ permutes among themselves, with equal numbers of shots. Appendix~\ref{app:hardware} lists the circuits, shots and job identifiers.
+
+With $64\,000$ records the symmetry holds at the $1\%$ level. The largest one-point and three-point correlators are $0.011$ and $0.014$, against a statistical error of $0.004$, and the total-variation distance between the record distribution and its flipped image is $0.036$, against a sampling floor of $0.030\pm0.002$. The two-point correlators, which the symmetry does not constrain, keep $95\%$ of their ideal values. A small breaking is nevertheless significant: $\chi^2=108$ for the $64$ odd correlators. A second run with $256\,000$ records shows where it comes from [Fig.~\ref{fig:symmetry}(a)]. The one-point correlators vanish except at the fourth and eighth measurements, both on physical qubit 74, where they are $0.016$ and $0.011$ ($\pm0.002$); the same pattern appears in the first run. A single parameter accounts for it: if qubit 74 reports $0$ for a true $1$ with probability $e$, the best fit is $e=1.35\%$, which brings the one-point $\chi^2$ from $102$ to $9.2$ for $8$ degrees of freedom and the three-point $\chi^2$ from $144$ to $109$ for $56$. The test has thus located a faulty readout on one physical qubit, and measured its asymmetry, from outcome counts alone. A residual three-point breaking of root-mean-square size $0.003$ remains; it does not have the pattern of a $ZZ$ coupling, as the next paragraph shows, and we have not identified it.
+
+As a control we added a coherent rotation $e^{-i\varphi Z_jZ_{j+1}}$ with $\varphi=0.05$ after every matchgate. The three-point $\chi^2$ rises from $88$ to $227$ for $56$ degrees of freedom, and the measured three-point correlators follow the exact prediction for this $\varphi$, computed with no free parameter, with slope $1.10$ and correlation $0.86$ [Fig.~\ref{fig:symmetry}(b)]. Projected on the same template, the run without the added rotation gives a slope of $0.08\pm0.09$, that is, an effective coherent $ZZ$ angle of $0.004\pm0.004$ per gate.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figs/fig5_symmetry_hw.pdf}
+\caption{Outcome-reversal test on ibm\_kingston. (a) Mean outcome at each of the eight measurements, from $256\,000$ records pooled over the sixteen basis-state initial states (symbols; error bars one standard error). The symmetry requires zero. Bars: a readout error on physical qubit 74 (measurements 4 and 8) that reports $0$ for a true $1$ with probability $1.35\%$. (b) The $56$ three-point correlators against their exact values for a $ZZ$ rotation $\varphi=0.05$ after every gate, for the circuit with this rotation added (orange) and as compiled (grey). Line: equality.}
+\label{fig:symmetry}
+\end{figure}
+
+\section{A scalable record benchmark}\label{sec:benchmark}
+
+A device reports outcomes, not the probabilities $p_t$. As in cross-entropy benchmarking~\cite{Boixo2018,Arute2019}, the record can be scored against a classical model of the circuit. A verifier simulates the circuit, conditions its state on the outcomes the device reported, and computes the model bias $x_t^{\rm mod}$ before each measurement. We define the record fidelity
+\begin{equation}
+\F=\frac{\sum_t s_t\,x_t^{\rm mod}}{\sum_t \big(x_t^{\rm mod}\big)^{2}},
+\label{eq:fid}
+\end{equation}
+with the sums over all measurements of all shots. For a device that follows the model, the mean of $s_t$ given the past record is $x_t^{\rm mod}$, so $\E[\F]=1$ at any depth and for any circuit; no law is needed to define the benchmark. The law sets the size of the signal. The numerator fluctuates by about $\sqrt V$ per bit, so resolving $\F$ to $10\%$ takes about $100(m+1)$ measured bits: of order $100N$ for a free-fermion circuit and $100D$ for a chaotic one. No postselection is involved, since every shot is used whatever its record.
+
+Errors reduce $\F$ in two ways that should be kept apart. Unobserved errors make the device's own record less predictable: the state conditioned on the reported record is mixed, and its bias variance $V_{\rm dev}$ falls below the model's. The verifier then also conditions on outcomes that the model did not expect. Because the mean of $s_t$ given the reported record is the device's own bias $x_t^{\rm dev}$, the numerator of $\F$ measures the overlap $\E[x^{\rm dev}x^{\rm mod}]$, and the Cauchy-Schwarz inequality gives
+\begin{equation}
+V_{\rm dev}\ge\F^{2}\,V_{\rm mod},
+\label{eq:bound}
+\end{equation}
+with $V_{\rm mod}=\E[(x^{\rm mod})^2]$. The fidelity bounds the predictability of the device from below. In noisy simulations of six qubits with depolarizing gate errors the bound is close to saturation at weak noise, and the decay of $\F$ shows that an error is forgotten by the Gaussian verifier after about four measurements (Appendix~\ref{app:numerics}). Errors older than that do not lower $\F$, so the length of a record is not limited by the coherence time of the device.
+
+For matchgate circuits the verifier is a Gaussian simulation: the covariance matrix is rotated by each gate and updated by each outcome in $O(N^2)$ operations~\cite{TerhalDiVincenzo2002,Bravyi2005}. The cost is polynomial in the number of qubits, and the circuits have continuous gate angles and are not Clifford. Matchgate benchmarking characterizes the same gate family without mid-circuit measurements~\cite{Helsen2022}, and dedicated protocols measure the error rates of mid-circuit measurements themselves~\cite{Hothem2025}. The record fidelity tests both together, in the setting of a repeated circuit.
+
+\subsection{Experiment on ibm\_kingston}
+
+We ran fixed matchgate Floquet circuits: for each of six circuits one block of two brickwork periods of random matchgates is drawn and repeated before every measurement, the measured qubit cycles along a line of $n$ physical qubits, and every shot starts in $|0\cdots0\rangle$. We used $n=12$, $24$ and $48$, with $T=4n$, $3n$ and $2n$ measurements per circuit, that is, four, three and two visits to each qubit. The largest circuits have $18\,048$ CZ gates and $96$ mid-circuit measurements each. The results were not corrected for readout or any other error.
+
+Figure~\ref{fig:benchmark} shows $\F$ for each visit. Over the whole circuit, $\F=0.579\pm0.019$ and $0.569\pm0.022$ (bootstrap errors over the six circuits) in two independent runs at $n=48$, against an ideal value of one; under the hypothesis that the outcomes are uncorrelated with the model, $\F$ would be zero, and the observed values are $56$ and $55$ standard deviations above it. The first visit gives $0.78\pm0.04$, $0.65\pm0.03$ and $0.60\pm0.02$ at $n=12$, $24$ and $48$: the first measurement of a later qubit comes after more gates. After the first visit $\F$ lies between $0.51$ and $0.59$ at all three sizes, with no trend in $n$ or in time; the one exception is the second visit of the shorter run at $n=12$, at $0.66\pm0.03$. We attribute the plateau to the finite memory of the verifier, as in the noisy simulations of Appendix~\ref{app:numerics}: the model bias depends on the gates and outcomes of the last few steps in the backward light cone of the measured qubit, whose size does not grow with the chain, and errors further back are forgotten. The noise model of ibm\_kingston distributed with Qiskit (FakeKingston), a calibration snapshot, had predicted $\F=0.77\pm0.03$ for a $24$-measurement run at $n=12$; the device gave $0.72\pm0.03$.
+
+The circuits have only two periods between measurements, and the model predictability is above the Gaussian law, $V_{\rm mod}(N-1)\approx1.5$, $2.5$ and $3.5$ at steady state for $n=12$, $24$ and $48$. This mixes the fixed-circuit excess of Sec.~\ref{sec:free} with the excess of shallow circuits, so these runs test the device and not the law. With Eq.~\eqref{eq:bound}, the device's own record at $n=48$ has $V_{\rm dev}(N-1)\ge1.0$ at the second visit, so the data do not show whether the device itself is above or at the Gaussian law.
+
+\begin{figure}[t]
+\includegraphics[width=\columnwidth]{figs/fig6_benchmark_hw.pdf}
+\caption{Record fidelity, Eq.~\eqref{eq:fid}, of fixed matchgate Floquet circuits on ibm\_kingston, for each visit to the measured qubits, with $n=12$, $24$ and $48$ qubits and the number of CZ gates per circuit in the legend. Six circuits per size; error bars are bootstrap standard errors over circuits. At $n=48$ two independent runs are shown. An ideal device gives $\F=1$.}
+\label{fig:benchmark}
+\end{figure}
+
+\section{Scope and assumptions}\label{sec:scope}
+
+\emph{Fixed dynamics.} The laws for fixed dynamics are numerical. The Floquet evidence reaches $n=12$ ($D=4096$) and the Hamiltonian evidence $N=22$, and the depth needed varies from circuit to circuit: at $n=10$ and $12$ one circuit in twelve needs $L=4n$ rather than $2n$. We read this as evidence that repeated measurement of a fixed chaotic system produces conditional states with the low moments of the uniform ensemble once the measured operators have scrambled, not as a proof. A proof, perhaps along the lines of the analytic results now available for projected ensembles in the SYK model~\cite{LiuZhang2026} or in matchgate circuits~\cite{Bejan2024,Lucas2023}, would turn this into a theorem. The one-step formula~\eqref{eq:onestep} is the first term of an expansion in the number of remembered measurements, and it fails in the Zeno regime.
+
+\emph{Free dynamics.} The plateau of fixed matchgate circuits is established for $n\le64$, with six to eleven circuits per point, and is stationary over $40n$ measurements and over depths from $n$ to $8n$ periods at $n=16$ and $32$. Because clean circuits do not self-average, their mean excess carries a large circuit-to-circuit spread. The fixed-mode memory and localization that we propose as its causes are consistent with the inverse participation ratios but are not derived. The free law for freshly random local matchgates requires a depth that grows faster than linearly with $n$ (Appendix~\ref{app:depth}).
+
+\emph{Initial states and symmetry.} A parity-conserving circuit started in a mixed state purifies its parity slowly, over about $2000$ measurements for eight qubits, and $V$ is reduced until it has; our chaotic simulations therefore start in states of definite parity or without symmetry. Theorem~\ref{thm:sym} needs an invariant initial state. From a single product state the symmetry is restored as the outcome-averaged state relaxes (Appendix~\ref{app:theta}); for $N\equiv2\pmod4$ it relates the two parity sectors rather than holding inside one.
+
+\emph{Hardware.} The symmetry test used one four-qubit line on one day, and the readout asymmetry we infer has not been compared with an independent calibration of qubit 74. The benchmark runs used six circuits per size, two periods between measurements and no error mitigation, so the numbers characterize this device and compilation, not a limit of the method. The residual three-point breaking of the symmetry test is unexplained.
+
+None of these points affects the exact statements (Theorems~\ref{thm:V} and~\ref{thm:sym}, Eq.~\eqref{eq:Im}), the separation of fixed chaotic and fixed free dynamics at the sizes simulated, or the hardware results as measured.
+
+\section{Discussion}\label{sec:discussion}
+
+\begin{table*}[t]
+\caption{Tests of the record laws and what each predicts.}
+\label{tab:tests}
+\begin{ruledtabular}
+\begin{tabular}{p{0.36\textwidth}p{0.12\textwidth}p{0.46\textwidth}}
+Measurement & Quantity & Prediction \\
+\hline
+Fixed chaotic circuit, $n\le6$, $L\ge2n$, exponential-cost verifier & $V(D+1)$ & $1$; above $1$ at $L\lesssim n$, set by the OTOC [Eq.~\eqref{eq:onestep}]\\
+Fixed matchgate circuit, local vs all-to-all couplings (e.g., trapped ions) & $V(N-1)$ & plateau above $1$, growing with $n$ (disordered) or median near $1.3$ with large scatter (clean); $1$ on average (all-to-all)\\
+Odd correlators of a matchgate circuit, random basis-state starts & one-, three-point & $0$; one-point $\neq0$: nonunital or readout; three-point $\neq0$: even (e.g.\ $ZZ$) terms\\
+Readout calibration of the flagged qubit & $P(0|1)-P(1|0)$ & $\approx1.35\%$ on qubit 74 (7 Dec 2026)\\
+Record fidelity vs $n$ at fixed depth per step & steady-state $\F$ & independent of $n$\\
+Linear predictor trained on records & two-point share & $\to1/2$ (free), $2/D$ (chaotic), $4/D$ ($\Theta$-odd chaotic)\\
+\end{tabular}
+\end{ruledtabular}
+\end{table*}
+
+Table~\ref{tab:tests} lists measurements that would test the results further. The first is the direct analog, on hardware, of Fig.~\ref{fig:chaotic}(a): a fixed chaotic circuit on a few qubits, deep enough between measurements, scored with a state-vector verifier, should give $V(D+1)=1$, and a shallower one an excess set by the OTOC. The second separates the two causes we propose for the free plateau, since all-to-all couplings remove localization.
+
+Several ingredients of this work have appeared before. Sequences of successive measurements were studied as symbolic dynamics~\cite{BeckGraudenz1992}, and their entropy rate was introduced as a quantum dynamical entropy~\cite{Srinivas1978,AlickiFannes1994,SlomczynskiZyczkowski1994}, constrained by symmetries~\cite{Schultz2025}, and computed for a single measured qubit~\cite{VenegasLi2020}, for Haar-random unitaries with complete measurements~\cite{SlomczynskiSzczepanek2017} and for weak monitoring of thermal many-body systems~\cite{Cao2026}. The Haar averages behind Theorem~\ref{thm:V} are standard, and the single-mode Beta distribution of random Gaussian states appears in the fermionic Porter-Thomas law~\cite{Lami2026}. Random-state ensembles generated by measurement are known in space~\cite{Cotler2023,Choi2023,HoChoi2022,IppolitiHo2023} and in time~\cite{ODonovan2026}, with free fermions as a separate class~\cite{Lucas2023,Bejan2024}. Record statistics have been studied as probes of conserved quantities, transport and nonergodicity~\cite{Gopalakrishnan2026,Sun2025,Aditya2026}, records have been decoded with neural networks~\cite{Dehghani2023}, and outcomes have been correlated with classical simulations of Clifford circuits to detect measurement-induced transitions without postselection~\cite{LiZou2023,GarrattAltman2024,Kamakari2025}. The particle-hole operator $\Theta$ is part of the SYK symmetry classification~\cite{FidkowskiKitaev2011,SunYe2020}. What is new here is the closed form of the predictable information of a locally measured many-body system in terms of one number $m$; the test of this law for fixed dynamics, which fixed chaotic circuits pass and fixed local free circuits fail; the consequence of $\Theta$ for records and its error fingerprints, tested on hardware; and a postselection-free benchmark of non-Clifford circuits with mid-circuit measurements at 48 qubits.
+
+The record of a monitored processor is nearly random, and the amount by which it is not is informative. When the conditional state is typical, that amount depends on the dimension of the set of states the dynamics can reach and on nothing else. Chaotic and free dynamics differ by an exponential in this dimension, and fixed chaotic circuits reach their law while fixed local free circuits do not. For matchgate circuits the same record gives a model-free symmetry test, which on ibm\_kingston singled out a $1.35\%$ readout asymmetry on one qubit, and a benchmark with a polynomial verifier, which on 48 qubits and 96 mid-circuit measurements gave a record fidelity of $0.58$. A fixed chaotic circuit on a few qubits, measured on hardware with enough depth between measurements, would test the law for fixed dynamics directly.
+
+\begin{acknowledgments}
+D.\v{S}. and D.S. are partially supported by the US National Science Foundation under Grant No.~PHY-2310363. We acknowledge the use of IBM Quantum services for this work; the views expressed are those of the authors and do not reflect the official policy or position of IBM or the IBM Quantum team. Claude Opus 5.5 was used in assisting with sentence-level editing of the text, numerical code and the reproducibility package, and auditing earlier versions of the manuscript. The authors take full responsibility for the content of the work. The authors declare no competing interests.
+\end{acknowledgments}
+
+\section*{Data availability}
+A reproducibility package with the scripts that produce every calculation, figure and number in this paper, the raw hardware records and their analysis is publicly available at \url{https://github.com/dinoskrgic-ctrl/quantum-measurement-record}. It also contains Lean~4 proofs of the outcome-flip identity behind Theorem~\ref{thm:sym} and of the algebraic part of Theorem~\ref{thm:V}.
+
+\appendix
+
+\section{The antiunitary and its consequences}\label{app:theta}
+
+In the Jordan-Wigner representation $\chi_{2j-1}$ is a real matrix and $\chi_{2j}$ is imaginary. Let $K$ be complex conjugation in the computational basis and $W$ the product of all imaginary Majoranas if $N/2$ is even, or of all real ones if $N/2$ is odd. Then $\Theta=WK$ satisfies $\Theta\chi_k\Theta^{-1}=\chi_k$ for all $k$: conjugation flips the imaginary operators, and $W$ supplies the compensating sign because it contains an even or odd number of factors that anticommute with $\chi_k$. Hence $\Theta$ maps a product of $q$ distinct Majoranas times a complex number $c$ to the same product times $c^*$. Bilinears $i\chi_k\chi_l$ are odd, Hermitian $q$-body terms acquire $(-1)^{q(q-1)/2}$, and $\Gamma=i^{N/2}\chi_1\cdots\chi_N$ acquires $(-1)^{N/2}$. On Pauli operators $\Theta$ sends $(X_j,Y_j,Z_j)$ to $(X_j,Y_j,-Z_j)$ for odd $j$ and to $(-X_j,-Y_j,-Z_j)$ for even $j$. We verified these statements and Theorem~\ref{thm:sym} numerically for $N=8$, $10$ and $12$: the relative asymmetry of every eight-outcome window is below $2\times10^{-14}$ for SYK$_2$, SYK$_6$ and matchgate circuits, against $0.4$ to $0.8$ for SYK$_4$ and for circuits with $q=4$ or Haar-random gates.
+
+For noisy dynamics write $\mathcal T(\rho)=\Theta\rho\Theta^{-1}$, an antilinear map that preserves positivity and conjugates the trace. A channel $\mathcal E$ is covariant if $\mathcal T\mathcal E\mathcal T^{-1}=\mathcal E$. With covariant noise after each gate, $\mathcal M_s(\rho)=P^{s}\mathcal E(U\rho U^\dagger)P^{s}$ obeys $\mathcal T\mathcal M_s\mathcal T^{-1}=\mathcal M_{-s}$, and the proof of Theorem~\ref{thm:sym} goes through with $K_s$ replaced by the composition of the $\mathcal M_{s_t}$. A Pauli channel is covariant because $\Theta P\Theta^{-1}=\pm P$ for every Pauli string. A classical readout error acts on the record after the fact and preserves the symmetry if and only if it misreports both outcomes with the same probability. In exact four-qubit simulations of eight-outcome windows, matchgate circuits keep the total-variation asymmetry at zero to machine precision with $1\%$ two-qubit depolarizing noise and with a $2\%$ symmetric readout error; a $ZZ$ rotation $\varphi$ after every gate gives an asymmetry of about $1.3\varphi$, amplitude damping $\gamma$ per qubit and layer about $5.4\gamma$, and readout errors of $1\%$ and $3\%$ for the two outcomes about $0.05$.
+
+If the initial state is not invariant, the probabilities of a window of outcomes that begins at step $t$ are those of Eq.~\eqref{eq:born} with $\rho_0$ replaced by the outcome-averaged state $\bar\rho_t$, the result of $t$ steps of unitary evolution followed by dephasing in the measured parity. The asymmetry of the window is bounded by the trace distance between $\bar\rho_t$ and the invariant state it relaxes to. Starting SYK$_2$ at $dt=1$ from $|0\cdots0\rangle$ with $N=8$, the largest asymmetry of a four-outcome window, relative to the largest window probability, is $0.97$, $3\times10^{-3}$, $2\times10^{-6}$ and $5\times10^{-15}$ at $t=0$, $20$, $40$ and $160$, and similarly for SYK$_6$; SYK$_4$, which lacks the symmetry, stays at $0.36$. Since $\Theta\Gamma\Theta^{-1}=(-1)^{N/2}\Gamma$, for $N\equiv2\pmod4$ the symmetry exchanges the two parity sectors, and for $N=10$ and SYK$_6$ the window asymmetry inside one sector saturates at $0.20$.
+
+\section{Entropy of a symmetric Beta variable}\label{app:beta}
+
+For $p\sim\mathrm{Beta}(\alpha,\alpha)$, $\E[p\ln p]=\tfrac12[\psi(\alpha+1)-\psi(2\alpha+1)]$ with $\psi$ the digamma function, and the same holds for $1-p$. The mean binary entropy in nats is therefore $\psi(2\alpha+1)-\psi(\alpha+1)$, which for $\alpha=m/2$ and even $m$ equals $H_m-H_{m/2}$. The variance of $x=2p-1$ is $1/(2\alpha+1)=1/(m+1)$ and its fourth moment is $3/[(m+1)(m+3)]$.
+
+For a Haar-random unit vector in $\mathbb C^d$ the weights $|\psi_i|^2$ are Dirichlet distributed with all parameters equal to one, and the sum of any $d/2$ of them is $\mathrm{Beta}(d/2,d/2)$, so $m=d$. For a random unit vector in $\mathbb R^{N-1}$ one coordinate $x$ has density proportional to $(1-x^2)^{(N-4)/2}$, so $(1+x)/2$ is $\mathrm{Beta}((N-2)/2,(N-2)/2)$ and $m=N-2$. For $N=4$ both descriptions apply, since every two-mode state of definite parity is Gaussian, and both give $m=2$.
+
+With Haar-random steps from a product state, $4000$ trajectories and $30$ steps, we find $V(m+1)=1.004$, $1.006$, $0.998$, $1.005$ and $1.006$, and $I=0.2800$, $0.1595$, $0.0844$, $0.0439$ and $0.0223$, for parity-conserving steps with $N=4$ to $12$, against $I(m)=0.2787$, $0.1584$, $0.0846$, $0.0437$ and $0.0222$. For Haar rotations of free fermions with $N=4$, $8$, $16$, $32$ and $64$ we find $V(N-1)=1.004$, $1.002$, $0.994$, $1.016$ and $0.996$, and $I=0.2798$, $0.1105$, $0.0494$, $0.0240$ and $0.0115$, against $0.2787$, $0.1103$, $0.0497$, $0.0236$ and $0.0115$.
+
+\section{One-step corrections}\label{app:onestep}
+
+\emph{Chaotic case.} Let $\phi$ be Haar random in a sector of dimension $d$, and let $P_\pm=(1\pm B')/2$ project onto the two halves, each of dimension $d/2$. The outcome $s$ occurs with probability $\|P_s\phi\|^2$, and the normalized projected state is Haar random in the half sector and independent of that probability. With $O=U^\dagger BU$ and $O_s=P_sOP_s$, the Haar second moment in the half sector gives
+\begin{equation}
+\E\big[x^2\,\big|\,s\big]=\frac{\Tr O_s^{2}+(\Tr O_s)^{2}}{\frac d2\left(\frac d2+1\right)} .
+\end{equation}
+Using $O^2=1$ and $\Tr B'=0$, one finds $\Tr O_s^2=\tfrac d4(1+F)$ and $\Tr O_s=\tfrac{s}{2}\,d\,c_1$; averaging over the two outcomes, each of mean probability $1/2$, gives Eq.~\eqref{eq:onestep}. For a typical $U$ both $F$ and $dc_1^2$ are of order $1/d$, and $V_1=\Vtyp$ up to relative corrections of order $1/d^2$.
+
+\emph{Free fermions.} Let $M$ be a Gaussian-Haar covariance matrix. Measuring the parity of the pair $(a',b')$ with outcome $s$ sets $M_{a'b'}=s$, removes all other entries in those rows and columns, and leaves on the other $N-2$ modes a pure Gaussian state that is again Gaussian-Haar. Let $R$ be the rotation of the Majoranas generated by one step and $P$ its $2\times2$ block between the next measured pair $(a,b)$ and the previous one. The bias is the sum of $s\det P$ and a term $u^{T}M''v$, where $u$, $v$ are the parts of rows $a$ and $b$ of $R$ on the remaining modes and $M''$ is the covariance there. With $\E[(u^{T}M''v)^2]=[|u|^2|v|^2-(u\cdot v)^2]/(N-3)$ and the orthonormality of the rows of $R$,
+\begin{equation}
+V_1=(\det P)^{2}+\frac{1-\|P\|_F^{2}+(\det P)^{2}}{N-3}.
+\label{eq:onestepfree}
+\end{equation}
+For $R=1$ this is $1/(N-3)$, an excess of only $(N-1)/(N-3)$ over the law, and for Haar-random $R$ its average is $1/(N-1)$. Free fermions are therefore much less sensitive to short time steps than chaotic systems: for SYK$_2$ at $N=64$ the stationary $V(N-1)$ is $1.04$ at $dt=0.25$ and $1.16$ at $dt=0.1$.
+
+\section{Sum rule for two-point correlators}\label{app:sumrule}
+
+For a maximally mixed initial state, $\E[s_{t-\ell}\,\cdot\,]$ of any later quantity linear in Born probabilities is obtained by replacing the state after the measurement at $t-\ell$ with $B_{a_{t-\ell}}/D$ and propagating with the outcome-averaged dynamics. Write $X_0=B_{a_{t-\ell}}/\sqrt D$, of unit Hilbert-Schmidt norm, and let each step act as $X\to\mathcal D_b(UXU^\dagger)$, with $\mathcal D_b(X)=\tfrac12(X+B_bXB_b)$ the dephasing by the measurement of $B_b$. Then $c_\ell=\langle B_{a_t}/\sqrt D,\,UX_{\ell-1}U^\dagger\rangle$. Expand $UX_{\ell-1}U^\dagger$ in an orthonormal basis of the reachable operator space made of operators that commute or anticommute with $B_{a_t}$. Dephasing removes the anticommuting components and nothing else, so the weight lost at step $\ell$ is the weight $\Delta_\ell$ on the $n_{\rm kill}$ anticommuting basis operators. If the operator is spread evenly over the reachable space, the expected squared component on any single basis operator, including $B_{a_t}/\sqrt D$, is $\Delta_\ell/n_{\rm kill}$. Hence $\E[c_\ell^2]=\E[\Delta_\ell]/n_{\rm kill}$, and since the lost weights add up to one, $\sum_\ell c_\ell^2=1/n_{\rm kill}$. For free fermions the reachable operators are the bilinears, and those anticommuting with $i\chi_{2a-1}\chi_{2a}$ share exactly one index with it, so $n_{\rm kill}=2(N-2)$. For parity-conserving chaotic dynamics the reachable operators are the parity-even ones, half of which anticommute with $B$, so $n_{\rm kill}=D^2/4$. If $\Theta U\Theta^{-1}=U$, Heisenberg evolution and dephasing preserve the parity of an operator under $\Theta$; the measured operators are odd, the reachable space is halved, and $n_{\rm kill}=D^2/8$. The even-spreading assumption is the operator counterpart of condition (iii); it holds on average for random steps and fails for few-body Hamiltonians at short $dt$, where the measured operator has not scrambled.
+
+\section{Depth of local matchgate circuits with fresh gates}\label{app:depth}
+
+Theorem~\ref{thm:V} for free fermions assumes a Haar-random $SO(N)$ rotation before each measurement. A brickwork of two-qubit matchgates drawn afresh in every layer approaches that ensemble only with depth. We define the design error $\varepsilon=(N-1)V-1$ after the first measurement cycle, for an open chain started in $|0\cdots0\rangle$ with $L$ periods between measurements. One period gives $\varepsilon=0.18$, $0.34$, $0.92$ and $1.97$ for $n=4$, $8$, $16$ and $32$. At $L=n$ the error is $0.011\pm0.013$, $0.026\pm0.009$, $0.043\pm0.009$ and $0.104\pm0.012$, and at $L=2n$ it is $-0.004\pm0.013$, $0.005\pm0.009$, $0.009\pm0.009$ and $0.016\pm0.011$. An error of $4\%$ is reached at about $2$, $6$, $16$ and $45$ periods. The growth is faster than linear; over this small range it is close to $n^{1.5}$, but the asymptotic scaling is expected to be $n^2$, set by the diffusive relaxation of single-particle amplitudes in random matchgate circuits~\cite{Lami2026,Bejan2024}. Equation~\eqref{eq:onestepfree}, evaluated with the single-particle rotation of each circuit, reproduces between one half and nine tenths of $\varepsilon$ where $\varepsilon$ exceeds a few percent.
+
+\section{Numerical methods}\label{app:numerics}
+
+Interacting Hamiltonians are simulated with state vectors: batches of $60$ to $400$ trajectories with $800$ to $1500$ measurements each, started in Haar-random states of definite parity, with statistics from the second half of each run, and $e^{-iH\,dt}$ from exact diagonalization up to $D=2048$. Fixed Haar Floquet circuits use $500$ trajectories started in Haar-random states, $\max(300,30n)$ measurements, and statistics from the last two thirds. Free-fermion models are simulated with covariance matrices: a measurement of the pair $(a,b)$ with outcome $s$ maps $M_{kl}\to M_{kl}+s(M_{bk}M_{al}-M_{ak}M_{bl})/(1+sM_{ab})$ for $k,l$ outside the pair, sets $M_{ab}=-M_{ba}=s$ and the other entries of rows and columns $a$, $b$ to zero~\cite{Bravyi2005}. Fixed matchgate circuits use $600$ trajectories from $|0\cdots0\rangle$ and $8n$ measurements, with statistics after the first $3n$. The inverse participation ratio is $\sum_k|v_k|^4$ averaged over the eigenvectors $v$ of the single-particle Floquet rotation. These updates, the one-step formulas and the laws were checked against independent brute-force state-vector code. Record correlators are computed without sampling, from the outcome-averaged dynamics and by enumeration of records.
+
+In the noisy simulations quoted in Sec.~\ref{sec:benchmark}, six qubits with fresh matchgates and six periods between measurements, a two-qubit Pauli error drawn uniformly from the fifteen nontrivial ones follows each gate with probability $p_2$. Then $\F$ is $0.89$, $0.71$ and $0.45$ at $p_2=0.1\%$, $0.3\%$ and $1\%$, and $V_{\rm dev}/V$, computed from the density matrix conditioned on the reported record only, is $0.78$, $0.55$ and $0.29$, against $0.80$, $0.50$ and $0.19$ for the bound $\F^2V_{\rm mod}/V$. The decay of $\F$ is close to $e^{-p_2G}$ with $G\approx120$ gates, about four measurement steps. A readout error of $1\%$ lowers $\F$ to $0.93$, more than the factor $0.98$ of an uncorrelated flip, because the verifier conditions on a wrong outcome and stays wrong for the memory time.
+
+\section{Hardware details}\label{app:hardware}
+
+All runs used ibm\_kingston on 7 December 2026 through the Qiskit Runtime sampler. Each two-qubit matchgate was compiled to native gates with two CZ gates. The physical qubits were chosen once per experiment by the transpiler at optimization level 3 and kept for all circuits; the circuits were then transpiled at optimization level 1. No error mitigation, dynamical decoupling, readout correction or postselection was applied.
+
+Outcome-reversal test: four qubits (physical 55, 59, 75, 74), one brickwork period of three random matchgates before each of eight measurements, $48$ CZ gates per circuit ($96$ with the added $ZZ$ rotations), sixteen basis-state initial states. Runs: $4000$ shots per initial state (job dcbii286hquc73a95f30), the same with $\varphi=0.05$ (dcbiiasaia7s73et0geg), and $16\,000$ shots per initial state (dcbiodg6hquc73a95nn0). The sampling floor of the total-variation asymmetry is the mean asymmetry of the data after each record is flipped or not at random.
+
+Record benchmark: six fixed circuits per size, two brickwork periods per step, start in $|0\cdots0\rangle$. Runs at $n=12$ with $T=24$ and $48$ ($300$ shots per circuit; $1056$ and $2112$ CZ gates), at $n=24$ with $T=24$ and $72$ ($400$ shots; $2208$ and $6624$ CZ gates), and two runs at $n=48$ with $T=96$ ($400$ shots; $18\,048$ CZ gates, circuit depth $4086$; jobs dcbio806hquc73a95nh0 and dcbiobo6hquc73a95nl0). Job identifiers of the smaller runs: dcbilk247qes73bmorkg and dcbimsq47qes73bmotj0 ($n=12$), dcbillq47qes73bmorn0 and dcbimr06hquc73a95lk0 ($n=24$). Standard errors of $\F$ are bootstrap estimates over the six circuits. The significance quoted in Sec.~\ref{sec:benchmark} is $\sum_ts_tx_t^{\rm mod}/(\sum_t(x_t^{\rm mod})^2)^{1/2}$, the number of standard deviations of $\F$ from zero for outcomes uncorrelated with the model.
+
+\bibliography{refs}
+\end{document}

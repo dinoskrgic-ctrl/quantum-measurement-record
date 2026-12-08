@@ -1,0 +1,696 @@
+{"kind": "clean", "n": 16, "L": 1, "seed": 1, "V_Nm1": 2.1066115302545776, "ipr_times_N": 3.4036369127810833, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 2, "V_Nm1": 1.4560993648221487, "ipr_times_N": 2.047740423410935, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 3, "V_Nm1": 0.6647817334433098, "ipr_times_N": 3.299409881893275, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 4, "V_Nm1": 3.1981404698572318, "ipr_times_N": 1.4189332036969495, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 5, "V_Nm1": 2.1962045971007598, "ipr_times_N": 1.797111283731219, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 6, "V_Nm1": 1.0995133017656642, "ipr_times_N": 1.650263939504352, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 7, "V_Nm1": 1.8613388309572987, "ipr_times_N": 1.8753250917333544, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 8, "V_Nm1": 2.282494615422816, "ipr_times_N": 2.0968951827658895, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 9, "V_Nm1": 1.028828649033699, "ipr_times_N": 1.8796820965016667, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 1, "seed": 10, "V_Nm1": 0.9885473275028288, "ipr_times_N": 2.0669344313153286, "file": "e3_clean_16_1.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 1, "V_Nm1": 2.1854518839855634, "ipr_times_N": 3.403636912781079, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 2, "V_Nm1": 1.645055857630604, "ipr_times_N": 2.047740423410932, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 3, "V_Nm1": 2.733129731960399, "ipr_times_N": 3.299409881893225, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 4, "V_Nm1": 1.6853217007268197, "ipr_times_N": 1.4189332036969353, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 5, "V_Nm1": 0.8978091989667359, "ipr_times_N": 1.7971112837312182, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 6, "V_Nm1": 0.998196707097126, "ipr_times_N": 1.6502639395043521, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 7, "V_Nm1": 1.026116006339367, "ipr_times_N": 1.8753250917333544, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 8, "V_Nm1": 1.7047995380435528, "ipr_times_N": 2.096895182765695, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 9, "V_Nm1": 1.1597431083261898, "ipr_times_N": 1.8796820965016692, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 16, "seed": 10, "V_Nm1": 1.326172347353014, "ipr_times_N": 2.0669344313151212, "file": "e3_clean_16_16.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 1, "V_Nm1": 1.7792901692371526, "ipr_times_N": 3.403636912781082, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 2, "V_Nm1": 1.5289330062849746, "ipr_times_N": 2.0477404234109327, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 3, "V_Nm1": 1.4786954508751977, "ipr_times_N": 3.2994098818932263, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 4, "V_Nm1": 1.409848135329873, "ipr_times_N": 1.4189332036971707, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 5, "V_Nm1": 1.1132524402791284, "ipr_times_N": 1.7971112837312193, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 6, "V_Nm1": 1.2093620008001307, "ipr_times_N": 1.650263939504352, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 7, "V_Nm1": 0.9627039601644308, "ipr_times_N": 1.875325091733354, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 8, "V_Nm1": 1.712757574408324, "ipr_times_N": 2.0968951827656284, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 9, "V_Nm1": 1.0404883843777866, "ipr_times_N": 1.8796820965016683, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 16, "L": 32, "seed": 10, "V_Nm1": 1.175899465144444, "ipr_times_N": 2.0669344313151825, "file": "e3_clean_16_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 1, "V_Nm1": 3.25476641606821, "ipr_times_N": 3.478835069128623, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 2, "V_Nm1": 2.0428386038408317, "ipr_times_N": 2.084011696145966, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 3, "V_Nm1": 0.862111627928284, "ipr_times_N": 3.4896390544989586, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 4, "V_Nm1": 4.269218932904678, "ipr_times_N": 1.4578938120236837, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 5, "V_Nm1": 3.463427893631102, "ipr_times_N": 1.8560452349020062, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 6, "V_Nm1": 1.1281280829156206, "ipr_times_N": 1.6978568082224985, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 7, "V_Nm1": 2.4679052150829284, "ipr_times_N": 2.0594973386337894, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 8, "V_Nm1": 2.5878821773688796, "ipr_times_N": 2.1778586670804834, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 9, "V_Nm1": 1.2466600945792872, "ipr_times_N": 1.9344699309482147, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 1, "seed": 10, "V_Nm1": 1.380741687049817, "ipr_times_N": 2.1144921935959564, "file": "e3_clean_32_1.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 1, "V_Nm1": 2.0947404821381377, "ipr_times_N": 3.478835069128684, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 2, "V_Nm1": 1.633053820414481, "ipr_times_N": 2.0840116961459647, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 3, "V_Nm1": 3.2606116713222955, "ipr_times_N": 3.4896390533900346, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 4, "V_Nm1": 1.5410271680819465, "ipr_times_N": 1.4578938120236828, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 5, "V_Nm1": 1.1455049695016515, "ipr_times_N": 1.856045234902004, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 6, "V_Nm1": 1.0767157053601684, "ipr_times_N": 1.697856808222602, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 7, "V_Nm1": 1.0525039308726245, "ipr_times_N": 2.059497338633993, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 8, "V_Nm1": 1.7028875920537285, "ipr_times_N": 2.177858672728021, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 9, "V_Nm1": 1.1002937720054888, "ipr_times_N": 1.9344699309482154, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 32, "seed": 10, "V_Nm1": 1.1202526466758767, "ipr_times_N": 2.1144922020785017, "file": "e3_clean_32_32.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 1, "V_Nm1": 1.6633815716696343, "ipr_times_N": 3.4788350691285883, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 2, "V_Nm1": 1.3330723886521625, "ipr_times_N": 2.0840116961459696, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 3, "V_Nm1": 1.792928582226733, "ipr_times_N": 3.4896390538141544, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 4, "V_Nm1": 1.4226793964561582, "ipr_times_N": 1.4578938120236773, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 5, "V_Nm1": 1.111072906809493, "ipr_times_N": 1.8560452349020087, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 6, "V_Nm1": 1.0714276943087915, "ipr_times_N": 1.6978568082225884, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 7, "V_Nm1": 1.0926074384942794, "ipr_times_N": 2.0594973386339324, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 8, "V_Nm1": 1.5109928356228046, "ipr_times_N": 2.1778586690553934, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 9, "V_Nm1": 1.2064306250005121, "ipr_times_N": 1.9344699309482158, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 32, "L": 64, "seed": 10, "V_Nm1": 1.2281247681930298, "ipr_times_N": 2.1144921980896845, "file": "e3_clean_32_64.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 1, "V_Nm1": 2.1423110355169275, "ipr_times_N": 3.0633176902928727, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 2, "V_Nm1": 1.1901101754715653, "ipr_times_N": 1.9571791986089795, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 3, "V_Nm1": 0.7109414273659701, "ipr_times_N": 3.2324755551012334, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 4, "V_Nm1": 2.178987842412002, "ipr_times_N": 1.3740656147496528, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 5, "V_Nm1": 1.6561521222833815, "ipr_times_N": 1.5898209102167737, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 6, "V_Nm1": 0.8359084003150861, "ipr_times_N": 1.554743382110884, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 7, "V_Nm1": 1.565747446506992, "ipr_times_N": 1.7425727134003497, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 8, "V_Nm1": 1.285926327431836, "ipr_times_N": 1.9252676280210894, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 9, "V_Nm1": 0.9941710320150638, "ipr_times_N": 1.8773628524479484, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 1, "seed": 10, "V_Nm1": 0.731275907181757, "ipr_times_N": 1.9776354256385689, "file": "e3_clean_8_1.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 1, "V_Nm1": 1.8786225717883174, "ipr_times_N": 3.063317690292873, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 2, "V_Nm1": 1.3922463710017576, "ipr_times_N": 1.9571791986089788, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 3, "V_Nm1": 2.1655233644971092, "ipr_times_N": 3.2324755551012316, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 4, "V_Nm1": 1.5139995677378926, "ipr_times_N": 1.3740656147496588, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 5, "V_Nm1": 1.29257644914633, "ipr_times_N": 1.5898209102167735, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 6, "V_Nm1": 0.8428035087522645, "ipr_times_N": 1.5547433821108831, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 7, "V_Nm1": 0.8926016074957352, "ipr_times_N": 1.7425727134003492, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 8, "V_Nm1": 1.5771880906257973, "ipr_times_N": 1.9252676280210899, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 9, "V_Nm1": 0.9528121161880103, "ipr_times_N": 1.877362852447949, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 16, "seed": 10, "V_Nm1": 1.1086886622223977, "ipr_times_N": 1.9776354256385624, "file": "e3_clean_8_16.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 1, "V_Nm1": 2.2196137070135666, "ipr_times_N": 3.06331769029287, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 2, "V_Nm1": 1.8305296459944498, "ipr_times_N": 1.9571791986089775, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 3, "V_Nm1": 3.3932549704327504, "ipr_times_N": 3.2324755551012205, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 4, "V_Nm1": 1.43883123205856, "ipr_times_N": 1.3740656147496582, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 5, "V_Nm1": 1.02043974511243, "ipr_times_N": 1.5898209102167702, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 6, "V_Nm1": 1.0006807488268343, "ipr_times_N": 1.5547433821108851, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 7, "V_Nm1": 0.9729552136151789, "ipr_times_N": 1.7425727134003484, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 8, "V_Nm1": 1.118937439480184, "ipr_times_N": 1.9252676280210848, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 9, "V_Nm1": 1.0383379088243199, "ipr_times_N": 1.8773628524479489, "file": "e3_clean_8_8.jsonl"}
+{"kind": "clean", "n": 8, "L": 8, "seed": 10, "V_Nm1": 1.10902916172893, "ipr_times_N": 1.9776354256385678, "file": "e3_clean_8_8.jsonl"}
+{"kind": "disZ", "n": 16, "L": 16, "seed": 1, "V_Nm1": 1.3818939943221953, "ipr_times_N": 3.662550371419202, "file": "e3_disZ_16_16.jsonl"}
+{"kind": "disZ", "n": 16, "L": 16, "seed": 2, "V_Nm1": 1.1268301733011696, "ipr_times_N": 3.536080474018327, "file": "e3_disZ_16_16.jsonl"}
+{"kind": "disZ", "n": 16, "L": 16, "seed": 3, "V_Nm1": 0.9412929491780497, "ipr_times_N": 3.705292776048729, "file": "e3_disZ_16_16.jsonl"}
+{"kind": "disZ", "n": 16, "L": 16, "seed": 4, "V_Nm1": 1.1724694915482587, "ipr_times_N": 3.99362790950741, "file": "e3_disZ_16_16.jsonl"}
+{"kind": "disZ", "n": 16, "L": 16, "seed": 5, "V_Nm1": 1.0188030736177593, "ipr_times_N": 3.478645291834034, "file": "e3_disZ_16_16.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 1, "V_Nm1": 1.4669971384412228, "ipr_times_N": 7.29058984298529, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 2, "V_Nm1": 1.9024102127646676, "ipr_times_N": 6.2621213316747735, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 3, "V_Nm1": 1.2857438829471726, "ipr_times_N": 8.065119758496472, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 4, "V_Nm1": 1.4469181245532863, "ipr_times_N": 7.124906373806509, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 5, "V_Nm1": 1.4270255700033436, "ipr_times_N": 6.951526563532352, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "disZ", "n": 32, "L": 32, "seed": 6, "V_Nm1": 1.6044451750115722, "ipr_times_N": 7.837128729512343, "file": "e3_disZ_32_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 1, "V_Nm1": 2.192249355873066, "ipr_times_N": 3.6625503714191825, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 2, "V_Nm1": 1.8231908448178769, "ipr_times_N": 3.536080474018317, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 3, "V_Nm1": 2.2902400610532663, "ipr_times_N": 3.705292776048723, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 4, "V_Nm1": 1.6767863633781066, "ipr_times_N": 3.9936279095074094, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 5, "V_Nm1": 2.420212304536544, "ipr_times_N": 3.4786452918339865, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 6, "V_Nm1": 1.9670595320474233, "ipr_times_N": 2.97396942997818, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 7, "V_Nm1": 3.8033730849269416, "ipr_times_N": 6.318922483108871, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 8, "V_Nm1": 1.9359246832869987, "ipr_times_N": 4.833245595984237, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 9, "V_Nm1": 2.464101960111102, "ipr_times_N": 3.8032778003752927, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 1, "seed": 10, "V_Nm1": 2.3394169934610862, "ipr_times_N": 3.54391195529756, "file": "e3_dis_16_1.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 1, "V_Nm1": 1.4359668917984856, "ipr_times_N": 3.662550371419202, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 2, "V_Nm1": 1.590360804085239, "ipr_times_N": 3.536080474018327, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 3, "V_Nm1": 1.1135712202260575, "ipr_times_N": 3.705292776048729, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 4, "V_Nm1": 1.3635977154488284, "ipr_times_N": 3.99362790950741, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 5, "V_Nm1": 1.0947852036890353, "ipr_times_N": 3.478645291834034, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 6, "V_Nm1": 1.0526988605417988, "ipr_times_N": 2.9739694299781707, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 7, "V_Nm1": 1.8494284419918383, "ipr_times_N": 6.318922483108924, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 8, "V_Nm1": 1.308405155821241, "ipr_times_N": 4.833245595984198, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 9, "V_Nm1": 1.5890262101804618, "ipr_times_N": 3.8032778003752927, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 16, "seed": 10, "V_Nm1": 1.2431012440177573, "ipr_times_N": 3.5439119552975713, "file": "e3_dis_16_16.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 1, "V_Nm1": 1.495053342123671, "ipr_times_N": 3.6625503714191883, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 2, "V_Nm1": 1.7431929758142788, "ipr_times_N": 3.53608047401832, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 3, "V_Nm1": 1.0953512900660152, "ipr_times_N": 3.705292776048732, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 4, "V_Nm1": 1.246595079693854, "ipr_times_N": 3.993627909507408, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 5, "V_Nm1": 1.132156205907366, "ipr_times_N": 3.478645291834031, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 6, "V_Nm1": 0.9909397846196976, "ipr_times_N": 2.9739694299781743, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 7, "V_Nm1": 1.482428423379325, "ipr_times_N": 6.3189224831089295, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 8, "V_Nm1": 1.5501368155015252, "ipr_times_N": 4.83324559598423, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 9, "V_Nm1": 1.505784564199398, "ipr_times_N": 3.803277800375285, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 16, "L": 32, "seed": 10, "V_Nm1": 1.2117733031733418, "ipr_times_N": 3.5439119552975713, "file": "e3_dis_16_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 1, "V_Nm1": 4.694463560759155, "ipr_times_N": 7.29058984298453, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 2, "V_Nm1": 3.094290363061515, "ipr_times_N": 6.2621213316747255, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 3, "V_Nm1": 3.575497427981285, "ipr_times_N": 8.065119758496753, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 4, "V_Nm1": 3.991400547322645, "ipr_times_N": 7.124906373806481, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 5, "V_Nm1": 3.5707634827247077, "ipr_times_N": 6.951526563532322, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 6, "V_Nm1": 3.858199201768438, "ipr_times_N": 7.837128729512688, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 7, "V_Nm1": 5.617744048356821, "ipr_times_N": 6.977119184847031, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 8, "V_Nm1": 3.779927937200083, "ipr_times_N": 7.159175721348955, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 9, "V_Nm1": 4.454955404138363, "ipr_times_N": 6.944079779021232, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 1, "seed": 10, "V_Nm1": 2.8526797787400104, "ipr_times_N": 5.830701682376095, "file": "e3_dis_32_1.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 1, "V_Nm1": 1.7720615739707066, "ipr_times_N": 7.29058984298529, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 2, "V_Nm1": 2.1673362220416745, "ipr_times_N": 6.2621213316747735, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 3, "V_Nm1": 2.014950351091572, "ipr_times_N": 8.065119758496472, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 4, "V_Nm1": 1.8573548615783149, "ipr_times_N": 7.124906373806509, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 5, "V_Nm1": 1.9573748173534637, "ipr_times_N": 6.951526563532352, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 6, "V_Nm1": 2.370789023771108, "ipr_times_N": 7.837128729512343, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 7, "V_Nm1": 1.9980448395440442, "ipr_times_N": 6.977119184846921, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 8, "V_Nm1": 2.2248734617449606, "ipr_times_N": 7.159175721348951, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 9, "V_Nm1": 2.646874480100053, "ipr_times_N": 6.944079779021194, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 32, "seed": 10, "V_Nm1": 1.5547387839551852, "ipr_times_N": 5.830701682376076, "file": "e3_dis_32_32.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 1, "V_Nm1": 2.2330328770250256, "ipr_times_N": 7.290589842985247, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 2, "V_Nm1": 1.4969198651974938, "ipr_times_N": 6.2621213316747735, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 3, "V_Nm1": 2.455382945828176, "ipr_times_N": 8.06511975849645, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 4, "V_Nm1": 1.8534032453103741, "ipr_times_N": 7.1249063738065, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 5, "V_Nm1": 1.9408971045237913, "ipr_times_N": 6.951526563532364, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 6, "V_Nm1": 2.1877307617680777, "ipr_times_N": 7.837128729513242, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 7, "V_Nm1": 2.027353511878546, "ipr_times_N": 6.977119184846929, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 8, "V_Nm1": 1.7331799748537633, "ipr_times_N": 7.159175721348962, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 9, "V_Nm1": 2.781268632886575, "ipr_times_N": 6.944079779021191, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 32, "L": 64, "seed": 10, "V_Nm1": 1.730800459405554, "ipr_times_N": 5.830701682376139, "file": "e3_dis_32_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 1, "V_Nm1": 3.4069081007503947, "ipr_times_N": 13.099825195055377, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 2, "V_Nm1": 3.3856684578466725, "ipr_times_N": 12.773980641302142, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 3, "V_Nm1": 3.23075433251141, "ipr_times_N": 13.734870158052079, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 4, "V_Nm1": 4.428706456068623, "ipr_times_N": 15.170707912651256, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 5, "V_Nm1": 3.1808462411666225, "ipr_times_N": 12.426831247647483, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 64, "L": 64, "seed": 6, "V_Nm1": 3.89139020419401, "ipr_times_N": 14.820298249374877, "file": "e3_dis_64_64.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 1, "V_Nm1": 1.7794154278043368, "ipr_times_N": 3.277450020519274, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 2, "V_Nm1": 1.2499359789108715, "ipr_times_N": 2.2538920022887976, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 3, "V_Nm1": 2.0429718814571043, "ipr_times_N": 2.9893209786208117, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 4, "V_Nm1": 1.2728185015486941, "ipr_times_N": 2.117583857856525, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 5, "V_Nm1": 1.1798195272876706, "ipr_times_N": 1.8710882196789596, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 6, "V_Nm1": 1.015610851223607, "ipr_times_N": 2.427103949238674, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 7, "V_Nm1": 1.700169135619611, "ipr_times_N": 2.827050907207676, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 8, "V_Nm1": 1.5377771518210956, "ipr_times_N": 2.2594734865978188, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 9, "V_Nm1": 2.159669365527675, "ipr_times_N": 2.2825084776778577, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 1, "seed": 10, "V_Nm1": 2.0540227925309176, "ipr_times_N": 2.0325522742503273, "file": "e3_dis_8_1.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 1, "V_Nm1": 1.3412888213924492, "ipr_times_N": 3.2774500205192862, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 2, "V_Nm1": 1.2176741707265766, "ipr_times_N": 2.2538920022887936, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 3, "V_Nm1": 1.3886976045527837, "ipr_times_N": 2.989320978620813, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 4, "V_Nm1": 0.8966998935885848, "ipr_times_N": 2.1175838578565296, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 5, "V_Nm1": 1.168830159531598, "ipr_times_N": 1.8710882196789484, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 6, "V_Nm1": 0.9369082233891635, "ipr_times_N": 2.427103949238672, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 7, "V_Nm1": 1.2863066369871548, "ipr_times_N": 2.827050907207677, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 8, "V_Nm1": 1.3735739318753577, "ipr_times_N": 2.259473486597817, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 9, "V_Nm1": 1.156983120630318, "ipr_times_N": 2.28250847767786, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 16, "seed": 10, "V_Nm1": 1.0003494901142496, "ipr_times_N": 2.032552274250322, "file": "e3_dis_8_16.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 1, "V_Nm1": 1.1843180802679047, "ipr_times_N": 3.2774500205192805, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 2, "V_Nm1": 1.2371973578170214, "ipr_times_N": 2.2538920022887896, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 3, "V_Nm1": 1.1940570557568808, "ipr_times_N": 2.989320978620812, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 4, "V_Nm1": 0.9121102123816757, "ipr_times_N": 2.1175838578565287, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 5, "V_Nm1": 1.128123952413467, "ipr_times_N": 1.8710882196789471, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 6, "V_Nm1": 0.8233891333324814, "ipr_times_N": 2.4271039492386723, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 7, "V_Nm1": 1.1020975533386763, "ipr_times_N": 2.827050907207677, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 8, "V_Nm1": 0.9783259751822122, "ipr_times_N": 2.2594734865978143, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 9, "V_Nm1": 1.1223475111837617, "ipr_times_N": 2.282508477677849, "file": "e3_dis_8_8.jsonl"}
+{"kind": "dis", "n": 8, "L": 8, "seed": 10, "V_Nm1": 1.0236180790836862, "ipr_times_N": 2.032552274250323, "file": "e3_dis_8_8.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 1, "V_ratio": 1.1369602959217056, "I_ratio": 1.1370388416955883, "m4": 3.0057383601802417, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 2, "V_ratio": 1.0345946085455748, "I_ratio": 1.0346164932642825, "m4": 3.0193548336552998, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 3, "V_ratio": 1.1386762108591872, "I_ratio": 1.13875719616202, "m4": 3.0122362711080366, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 4, "V_ratio": 1.0206644743906927, "I_ratio": 1.020672880690399, "m4": 2.983029330707142, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 5, "V_ratio": 1.0163566261295607, "I_ratio": 1.0163635755587133, "m4": 2.987198972693166, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 6, "V_ratio": 1.1701304186938097, "I_ratio": 1.1702453906192567, "m4": 3.073103235835477, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 7, "V_ratio": 1.2230368741547342, "I_ratio": 1.2231763150316037, "m4": 3.019219991598177, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 8, "V_ratio": 1.075904590667759, "I_ratio": 1.0759461393357197, "m4": 3.002814441926471, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 9, "V_ratio": 1.001254871243274, "I_ratio": 1.00125386144624, "m4": 2.984257790905612, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 10, "V_ratio": 1.043916316202216, "I_ratio": 1.043939435838461, "m4": 2.9982284988061942, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 11, "V_ratio": 1.1899372685120366, "I_ratio": 1.1900524381081123, "m4": 3.0145732487888033, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 10, "mode": "cyc", "seed": 12, "V_ratio": 1.1055331539236328, "I_ratio": 1.1055901985233263, "m4": 2.9943996910838573, "m4_beta": 2.994157740993184, "file": "haar_10_10_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 1, "V_ratio": 1.0106666158346778, "I_ratio": 1.0106688993423372, "m4": 2.9763262804459947, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 2, "V_ratio": 0.9961683867587026, "I_ratio": 0.996166277563481, "m4": 2.992684808413337, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 3, "V_ratio": 1.0035653109534721, "I_ratio": 1.0035683631596088, "m4": 3.002108222450099, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 4, "V_ratio": 0.9983166860937328, "I_ratio": 0.9983144091014982, "m4": 2.985182687238632, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 5, "V_ratio": 0.9935855181040879, "I_ratio": 0.9935855632989861, "m4": 3.0137450679714637, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 6, "V_ratio": 1.01179809806519, "I_ratio": 1.011799800224183, "m4": 2.969554511108525, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 7, "V_ratio": 1.011155038877632, "I_ratio": 1.0111614963993176, "m4": 2.9998966505064937, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 8, "V_ratio": 1.005106024142684, "I_ratio": 1.0051085789387937, "m4": 2.994438907657102, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 9, "V_ratio": 0.9938886359955675, "I_ratio": 0.9938845016741567, "m4": 2.986903164515379, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 10, "V_ratio": 0.998627347076015, "I_ratio": 0.9986280442263141, "m4": 3.0025589174658305, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 11, "V_ratio": 1.0113905925644053, "I_ratio": 1.0113975659672012, "m4": 3.002215432989867, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 20, "mode": "cyc", "seed": 12, "V_ratio": 1.0709961658125202, "I_ratio": 1.0710325393471178, "m4": 2.9900335017260704, "m4_beta": 2.994157740993184, "file": "haar_10_20_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 1, "V_ratio": 1.6323478546476433, "I_ratio": 1.6328862818502916, "m4": 3.0711324721127995, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 2, "V_ratio": 1.4107762688992154, "I_ratio": 1.4110867686726816, "m4": 3.0773535626135455, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 3, "V_ratio": 1.8797171992123851, "I_ratio": 1.880561315601425, "m4": 3.0547469187176897, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 4, "V_ratio": 1.2690729015771993, "I_ratio": 1.269264036767928, "m4": 3.0860145842208975, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 5, "V_ratio": 1.3134958077550427, "I_ratio": 1.3137265012416142, "m4": 3.0981095252482347, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 6, "V_ratio": 1.757682001559532, "I_ratio": 1.7585393722667395, "m4": 3.4001773668145483, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 7, "V_ratio": 2.2506147231029656, "I_ratio": 2.252051157152416, "m4": 3.0646267204703155, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 8, "V_ratio": 2.794425976662644, "I_ratio": 2.7978988694600617, "m4": 3.7847017720193343, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 9, "V_ratio": 1.2819510399302336, "I_ratio": 1.2821292950898435, "m4": 3.0000600563188966, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 10, "V_ratio": 1.9077840940353927, "I_ratio": 1.9088061471674507, "m4": 3.2863023631253103, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 11, "V_ratio": 1.3687532792665327, "I_ratio": 1.3690116327322512, "m4": 3.031934723980956, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 10, "L": 5, "mode": "cyc", "seed": 12, "V_ratio": 2.3594664906663914, "I_ratio": 2.361578570847619, "m4": 3.5844190113673347, "m4_beta": 2.994157740993184, "file": "haar_10_5_cyc.jsonl"}
+{"fam": "haar", "n": 12, "L": 24, "mode": "cyc", "seed": 1, "V_ratio": 0.9970948673230632, "I_ratio": 0.9970962752671882, "m4": 3.04203590265657, "m4_beta": 2.9985362283483776, "file": "haar_12_24_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 1.1458112962827918, "I_ratio": 1.1508818378043009, "m4": 2.669060389001565, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 1.851250906532469, "I_ratio": 1.8949050717648463, "m4": 2.462798845530837, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 1.7876035490647328, "I_ratio": 1.8272315734114422, "m4": 2.4726934591392316, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 1.0049177925879142, "I_ratio": 1.0051911764224044, "m4": 2.6942212184262058, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 1.0433652329186953, "I_ratio": 1.0452890233426504, "m4": 2.720560619307985, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 1.3595036814942465, "I_ratio": 1.373078455850153, "m4": 2.5793027709208536, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.9654260363120627, "I_ratio": 0.9641236732243827, "m4": 2.6597228686763588, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 1.133276524468373, "I_ratio": 1.1352956609878453, "m4": 2.5109519472752675, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 9, "V_ratio": 1.1170376253332948, "I_ratio": 1.1200089980089292, "m4": 2.6101221976329594, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 10, "V_ratio": 1.378711096860839, "I_ratio": 1.3878615843078372, "m4": 2.3705208295194935, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 11, "V_ratio": 1.3051558538804704, "I_ratio": 1.316896117805016, "m4": 2.6146121987771616, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 2, "mode": "cyc", "seed": 12, "V_ratio": 1.0185124572415185, "I_ratio": 1.0194235783593255, "m4": 2.710121219424591, "m4_beta": 2.6842105263157894, "file": "haar_4_2_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 1, "V_ratio": 0.97713299023757, "I_ratio": 0.9767316247591462, "m4": 2.713876281501222, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 2, "V_ratio": 1.3784559785896262, "I_ratio": 1.3919659953882615, "m4": 2.5344990422616536, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 3, "V_ratio": 1.0150630984892242, "I_ratio": 1.017266281060677, "m4": 2.8048919028858523, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 4, "V_ratio": 0.8625000594169311, "I_ratio": 0.8591237805577902, "m4": 2.7287019097624454, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 5, "V_ratio": 0.9776372839208405, "I_ratio": 0.977328589638291, "m4": 2.7172846715303325, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 6, "V_ratio": 1.19082804436235, "I_ratio": 1.194284926489634, "m4": 2.4650700848144407, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 7, "V_ratio": 1.0976913104917847, "I_ratio": 1.0992138635485567, "m4": 2.5581631801294242, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 8, "V_ratio": 0.9966869300605044, "I_ratio": 0.9961288299723513, "m4": 2.6502371992739095, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 9, "V_ratio": 1.020325014956855, "I_ratio": 1.020721668837978, "m4": 2.662795345000185, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 10, "V_ratio": 0.9155350799007924, "I_ratio": 0.913066573392562, "m4": 2.684422384041929, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 11, "V_ratio": 0.9883205175874443, "I_ratio": 0.9872995211327504, "m4": 2.629257803705548, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 4, "mode": "cyc", "seed": 12, "V_ratio": 1.3204941306838094, "I_ratio": 1.3294968812170995, "m4": 2.4759222350031065, "m4_beta": 2.6842105263157894, "file": "haar_4_4_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 1, "V_ratio": 0.9674017436818884, "I_ratio": 0.9659281561011012, "m4": 2.643356065583749, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 2, "V_ratio": 1.0070894764448546, "I_ratio": 1.0076257511529598, "m4": 2.7120315361374447, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 3, "V_ratio": 0.9451919497171619, "I_ratio": 0.9435651454351632, "m4": 2.684344736330343, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 4, "V_ratio": 1.0590033989788767, "I_ratio": 1.0605824838805449, "m4": 2.6557778435352057, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 5, "V_ratio": 1.1122033919044414, "I_ratio": 1.1157894121578684, "m4": 2.6613713420124916, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 6, "V_ratio": 0.9945454589139965, "I_ratio": 0.9946324330455723, "m4": 2.7036921581012296, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 7, "V_ratio": 1.030331388745881, "I_ratio": 1.0315138418442686, "m4": 2.693561118259275, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 8, "V_ratio": 1.0057295551942254, "I_ratio": 1.007157298983492, "m4": 2.778972034856361, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 9, "V_ratio": 0.9169524274604979, "I_ratio": 0.9148429024312507, "m4": 2.7152645888801477, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 10, "V_ratio": 0.966787868420889, "I_ratio": 0.9652666324029499, "m4": 2.64531624574209, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 11, "V_ratio": 0.9948894883851314, "I_ratio": 0.9951971207127699, "m4": 2.721244199894583, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 4, "L": 8, "mode": "cyc", "seed": 12, "V_ratio": 0.9095257696940532, "I_ratio": 0.9067238972977789, "m4": 2.663496998348298, "m4_beta": 2.6842105263157894, "file": "haar_4_8_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 1, "V_ratio": 1.0317336053621595, "I_ratio": 1.0319551240939835, "m4": 2.8983932667102956, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 2, "V_ratio": 1.0097902668841525, "I_ratio": 1.0098707170168333, "m4": 2.911246939251174, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 3, "V_ratio": 1.0310015551441316, "I_ratio": 1.03119148310265, "m4": 2.888991605565641, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 4, "V_ratio": 0.998360369714049, "I_ratio": 0.998388255610129, "m4": 2.9249960939455852, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 5, "V_ratio": 1.0020646548980976, "I_ratio": 1.002039272970207, "m4": 2.895356561111073, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 6, "V_ratio": 1.0071951880523786, "I_ratio": 1.0072210319350539, "m4": 2.8995552610291218, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 7, "V_ratio": 0.9941690630145561, "I_ratio": 0.9941176839492201, "m4": 2.9085342691961587, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 8, "V_ratio": 0.9764427651454476, "I_ratio": 0.976262038148076, "m4": 2.9103354182225725, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 9, "V_ratio": 0.9926465112354232, "I_ratio": 0.9925948193394394, "m4": 2.911739530086067, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 10, "V_ratio": 1.0267315488407662, "I_ratio": 1.0268939523750582, "m4": 2.892373482477423, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 11, "V_ratio": 1.0122016073110272, "I_ratio": 1.0122706398893995, "m4": 2.9006745720803884, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 12, "mode": "cyc", "seed": 12, "V_ratio": 1.005313600438541, "I_ratio": 1.0052947844907107, "m4": 2.88802787269526, "m4_beta": 2.91044776119403, "file": "haar_6_12_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 1, "V_ratio": 1.5529309435504952, "I_ratio": 1.5591592416399376, "m4": 2.8155611829530063, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 2, "V_ratio": 1.654276829837462, "I_ratio": 1.6625880711266072, "m4": 2.8600548835594624, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 3, "V_ratio": 1.1086215191067252, "I_ratio": 1.109747713065723, "m4": 2.9609714757294636, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 4, "V_ratio": 1.197380433825105, "I_ratio": 1.1991603600351508, "m4": 2.887681631067781, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 5, "V_ratio": 1.1755952540232784, "I_ratio": 1.1770018938619238, "m4": 2.8516216530247878, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 6, "V_ratio": 1.5836882962466294, "I_ratio": 1.5902030681107033, "m4": 2.7879334875258004, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 7, "V_ratio": 1.2196589368024966, "I_ratio": 1.2218473570526223, "m4": 2.9259912179980163, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 8, "V_ratio": 1.1562463359121213, "I_ratio": 1.1577515611474756, "m4": 2.9307982275113282, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 9, "V_ratio": 1.224483415012608, "I_ratio": 1.2269934175056239, "m4": 2.9870838833200435, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 10, "V_ratio": 1.2278133484958262, "I_ratio": 1.229470525118832, "m4": 2.7787868736556653, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 11, "V_ratio": 1.3618317400163202, "I_ratio": 1.36568543620823, "m4": 2.893775861355411, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 3, "mode": "cyc", "seed": 12, "V_ratio": 1.2985947499596027, "I_ratio": 1.3021879721669394, "m4": 3.0151831468409678, "m4_beta": 2.91044776119403, "file": "haar_6_3_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 1, "V_ratio": 1.4155162521994928, "I_ratio": 1.4198953747642988, "m4": 2.857266993916294, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 2, "V_ratio": 1.1321029649422025, "I_ratio": 1.1332534908095349, "m4": 2.9020880785150136, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 3, "V_ratio": 0.9911020739518756, "I_ratio": 0.9910403820550641, "m4": 2.913011495242636, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 4, "V_ratio": 1.0566589273088176, "I_ratio": 1.0570767221962316, "m4": 2.893224161783909, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 5, "V_ratio": 1.0702200945538427, "I_ratio": 1.0707892653829094, "m4": 2.9029101654619236, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 6, "V_ratio": 1.133103622840491, "I_ratio": 1.1343084028763346, "m4": 2.913840447206065, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 7, "V_ratio": 1.0092159023833884, "I_ratio": 1.0092311283938697, "m4": 2.8899338146113953, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 8, "V_ratio": 1.0600723607995555, "I_ratio": 1.06062090399976, "m4": 2.924835655867905, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 9, "V_ratio": 1.0128118853989947, "I_ratio": 1.0129542559643192, "m4": 2.9245815769116477, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 10, "V_ratio": 1.0379578131976426, "I_ratio": 1.0382634220532445, "m4": 2.9090087302971224, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 11, "V_ratio": 1.058487652773903, "I_ratio": 1.0590196534556804, "m4": 2.9237586737275016, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 6, "L": 6, "mode": "cyc", "seed": 12, "V_ratio": 1.0682659939075967, "I_ratio": 1.0688141726642968, "m4": 2.9015523494693696, "m4_beta": 2.91044776119403, "file": "haar_6_6_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 1, "V_ratio": 1.0089569460898549, "I_ratio": 1.0089614771612603, "m4": 2.9572838362489753, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 2, "V_ratio": 1.0181615613209283, "I_ratio": 1.0181919167765272, "m4": 2.9683944889232294, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 3, "V_ratio": 1.000792050195939, "I_ratio": 1.0007893979963542, "m4": 2.9705128334284967, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 4, "V_ratio": 0.9876452402155831, "I_ratio": 0.9876183488329582, "m4": 2.972304737076614, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 5, "V_ratio": 0.9982693027040672, "I_ratio": 0.9982722386146478, "m4": 2.986320322852649, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 6, "V_ratio": 1.0062289409267415, "I_ratio": 1.0062321794384033, "m4": 2.9636343251493353, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 7, "V_ratio": 0.9941838153154682, "I_ratio": 0.9941687602895841, "m4": 2.97109503150844, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 8, "V_ratio": 0.996632078068235, "I_ratio": 0.9966559255605536, "m4": 3.0233724986539263, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 9, "V_ratio": 1.0120614750294143, "I_ratio": 1.0120752350858089, "m4": 2.9618250935459645, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 10, "V_ratio": 1.0036550008897775, "I_ratio": 1.0036833737158455, "m4": 3.008629406435743, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 11, "V_ratio": 0.9855867244542761, "I_ratio": 0.985553800131527, "m4": 2.9687855449746006, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 16, "mode": "cyc", "seed": 12, "V_ratio": 0.9979071120158803, "I_ratio": 0.9979029010956869, "m4": 2.9765485582405065, "m4_beta": 2.976833976833977, "file": "haar_8_16_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 1, "V_ratio": 1.5700937236557264, "I_ratio": 1.5720164296416108, "m4": 3.0762844267113723, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 2, "V_ratio": 1.8216930028918739, "I_ratio": 1.8251671146360933, "m4": 3.2134917818016073, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 3, "V_ratio": 2.0301785773545573, "I_ratio": 2.0344191924110557, "m4": 3.0200550726864988, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 4, "V_ratio": 1.2055383663985928, "I_ratio": 1.2061098840160747, "m4": 3.0651553849938127, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 5, "V_ratio": 1.2710454835305824, "I_ratio": 1.2718253184895958, "m4": 3.0738763971956784, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 6, "V_ratio": 2.13008187640479, "I_ratio": 2.134696043665713, "m4": 2.9329893202183848, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 7, "V_ratio": 1.1259722970773005, "I_ratio": 1.1263382248837448, "m4": 3.081117160459554, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 8, "V_ratio": 1.6015762954052992, "I_ratio": 1.6040482965838705, "m4": 3.314491256518199, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 9, "V_ratio": 1.2194066271728494, "I_ratio": 1.2199766395593836, "m4": 3.0223282466536165, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 10, "V_ratio": 1.3628970618392382, "I_ratio": 1.3639450152743018, "m4": 3.0394596023773315, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 11, "V_ratio": 2.081301437503597, "I_ratio": 2.085347578229719, "m4": 2.8421402361950774, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 4, "mode": "cyc", "seed": 12, "V_ratio": 1.3030893043323115, "I_ratio": 1.3039888580782217, "m4": 3.087265304853879, "m4_beta": 2.976833976833977, "file": "haar_8_4_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 1, "V_ratio": 1.0693876171330372, "I_ratio": 1.0695284251787391, "m4": 2.9710296270084147, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 2, "V_ratio": 1.0888556444606168, "I_ratio": 1.089072317549352, "m4": 3.011401292901264, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 3, "V_ratio": 1.0441445557153857, "I_ratio": 1.0442452374519609, "m4": 2.9913344051102895, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 4, "V_ratio": 0.9946386922771924, "I_ratio": 0.9946205488861283, "m4": 2.9649814259872844, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 5, "V_ratio": 1.002551722196152, "I_ratio": 1.002550789294781, "m4": 2.968077534992893, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 6, "V_ratio": 1.0760083156505789, "I_ratio": 1.0761907919050628, "m4": 3.0057709413957157, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 7, "V_ratio": 1.0395705275724767, "I_ratio": 1.039654164224131, "m4": 2.980994779848637, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 8, "V_ratio": 1.0372366853655919, "I_ratio": 1.0373219035647163, "m4": 2.990275217845472, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 9, "V_ratio": 1.0490380785088285, "I_ratio": 1.0491356968340526, "m4": 2.972542408307919, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 10, "V_ratio": 1.0227917292245066, "I_ratio": 1.0228341917630233, "m4": 2.972287196289852, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 11, "V_ratio": 1.0700472586753158, "I_ratio": 1.0701869867484217, "m4": 2.967549443093996, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "haar", "n": 8, "L": 8, "mode": "cyc", "seed": 12, "V_ratio": 1.0458244683587057, "I_ratio": 1.0459176767132832, "m4": 2.976047819748807, "m4_beta": 2.976833976833977, "file": "haar_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 93.27238514745224, "I_ratio": 101.76278754419569, "m4": 4.160373902074314, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 98.57623549654087, "I_ratio": 107.60216704485723, "m4": 3.971611136886244, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 94.35327438863227, "I_ratio": 102.9515549786678, "m4": 4.113697227154551, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 95.23642471557143, "I_ratio": 103.99132742605576, "m4": 4.084408601459327, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 110.70318709816087, "I_ratio": 120.53511857249632, "m4": 3.462342264656201, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 95.71363153790713, "I_ratio": 104.39515364496042, "m4": 4.042913627119803, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "one", "seed": 1, "V_ratio": 52.91131162874965, "I_ratio": 53.35017592801585, "m4": 1.0000000000000002, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "one", "seed": 2, "V_ratio": 52.91131162874965, "I_ratio": 53.350175928015844, "m4": 1.0000000000000002, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "one", "seed": 3, "V_ratio": 52.91131162874965, "I_ratio": 53.350175928015844, "m4": 1.0000000000000002, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "one", "seed": 4, "V_ratio": 52.91131162874965, "I_ratio": 53.350175928015844, "m4": 1.0000000000000002, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 1, "mode": "one", "seed": 5, "V_ratio": 52.91131162874965, "I_ratio": 53.35017592801584, "m4": 1.0000000000000002, "m4_beta": 2.994157740993184, "file": "ki_gen_10_1_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 1.634868323435188, "I_ratio": 1.6356072617946913, "m4": 3.5200753925844825, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 1.8871877295923574, "I_ratio": 1.8880862696397964, "m4": 3.1284104178019057, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 1.788964362404551, "I_ratio": 1.7897827125228658, "m4": 3.2361982424924114, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 1.7522134085463086, "I_ratio": 1.7532352707277878, "m4": 3.7388331776843198, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 2.4674554582701265, "I_ratio": 2.469534915358159, "m4": 3.2968489332876363, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "one", "seed": 1, "V_ratio": 54.598480423223805, "I_ratio": 55.5991170886719, "m4": 2.0154541113511764, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_one.jsonl"}
+{"fam": "ki_gen", "n": 10, "L": 2, "mode": "one", "seed": 2, "V_ratio": 56.83175235508579, "I_ratio": 57.532798814013375, "m4": 1.3395341911212795, "m4_beta": 2.994157740993184, "file": "ki_gen_10_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 5.450514696180887, "I_ratio": 5.9984829648945315, "m4": 1.701656419536435, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 5.234348257894539, "I_ratio": 5.873303714892692, "m4": 1.922402369752177, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 4.477224495970633, "I_ratio": 4.922037824176307, "m4": 2.0235375737770127, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 4.827216781805024, "I_ratio": 5.472094577735571, "m4": 2.144880445091918, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 4.437228373537901, "I_ratio": 4.893046002136146, "m4": 2.0523553083268955, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 5.384481122910601, "I_ratio": 6.017500275963086, "m4": 1.8422514555928025, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 4.449022111437952, "I_ratio": 4.917284514426487, "m4": 2.0857585150116615, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 5.131706604120843, "I_ratio": 5.648060773729381, "m4": 1.7500954113343163, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 1, "V_ratio": 0.877553461159751, "I_ratio": 0.8600127813953213, "m4": 1.0, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 2, "V_ratio": 0.877553461159751, "I_ratio": 0.8600127813953213, "m4": 1.0, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 3, "V_ratio": 0.8775534611597512, "I_ratio": 0.8600127813953216, "m4": 1.0, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 4, "V_ratio": 0.877553461159751, "I_ratio": 0.8600127813953216, "m4": 1.0, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 5, "V_ratio": 0.8775534611597504, "I_ratio": 0.8600127813953212, "m4": 1.0000000000000002, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 6, "V_ratio": 0.8775534611597506, "I_ratio": 0.8600127813953212, "m4": 1.0000000000000004, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 7, "V_ratio": 0.877553461159751, "I_ratio": 0.8600127813953212, "m4": 1.0, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 1, "mode": "one", "seed": 8, "V_ratio": 0.8775534611597504, "I_ratio": 0.8600127813953212, "m4": 1.0000000000000002, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_1_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 0.984912221514166, "I_ratio": 0.9873100270415501, "m4": 2.8348644320585112, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 0.8466203668261036, "I_ratio": 0.860107717606641, "m4": 4.48115214339177, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 0.8205184925507196, "I_ratio": 0.8270081159991549, "m4": 3.940032851289576, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 0.8149647180297195, "I_ratio": 0.8223869021404144, "m4": 4.057257043692992, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 0.8283436399996343, "I_ratio": 0.8318242681323392, "m4": 3.562643850400117, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 0.9157582980572713, "I_ratio": 0.9272953161132236, "m4": 3.9016489510009986, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.8018304388780894, "I_ratio": 0.8065386233062725, "m4": 3.823516295149745, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 0.925031210821295, "I_ratio": 0.9272618666208277, "m4": 3.0313599739516666, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 1, "V_ratio": 1.4532055826284787, "I_ratio": 1.470325774459209, "m4": 2.523729569042953, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 2, "V_ratio": 1.3887581389114616, "I_ratio": 1.392256739611794, "m4": 2.1175938979004707, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 3, "V_ratio": 1.4176540591133873, "I_ratio": 1.4109882502672688, "m4": 1.637521026985857, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 4, "V_ratio": 1.5602971905494325, "I_ratio": 1.5786824227364291, "m4": 2.3365360089403704, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 5, "V_ratio": 1.6071378307439506, "I_ratio": 1.6250717757499529, "m4": 2.2529855871857616, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 6, "V_ratio": 1.6670885501777606, "I_ratio": 1.6896527022165297, "m4": 2.283753009408925, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 7, "V_ratio": 1.3620295757599, "I_ratio": 1.3683899858187218, "m4": 2.279556195874911, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 2, "mode": "one", "seed": 8, "V_ratio": 1.413260084892987, "I_ratio": 1.423568530401999, "m4": 2.3598877315467313, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_2_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 1, "V_ratio": 0.8465582753553933, "I_ratio": 0.8431140245766711, "m4": 2.752698188550594, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 2, "V_ratio": 0.7419835489793074, "I_ratio": 0.7377056090737141, "m4": 2.9379069999159357, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 3, "V_ratio": 0.6854546474537324, "I_ratio": 0.6810920790908336, "m4": 3.094278435265756, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 4, "V_ratio": 0.9200167811984812, "I_ratio": 0.9173167244742341, "m4": 2.6465103212397154, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 5, "V_ratio": 0.7705508006712878, "I_ratio": 0.7662501735303867, "m4": 2.856744656769968, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 6, "V_ratio": 0.6985622105747953, "I_ratio": 0.6933034376065469, "m4": 2.893926887987198, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 7, "V_ratio": 0.8294467036168218, "I_ratio": 0.8262831375191385, "m4": 2.8293262645358372, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "cyc", "seed": 8, "V_ratio": 0.8377834351244384, "I_ratio": 0.8344461374028679, "m4": 2.7877438972646287, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_cyc.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 1, "V_ratio": 0.8469395380382032, "I_ratio": 0.850545646674814, "m4": 3.559316689743861, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 2, "V_ratio": 0.5897380545962655, "I_ratio": 0.5830801943632488, "m4": 2.861390213960612, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 3, "V_ratio": 0.47127725356928446, "I_ratio": 0.4637233816523176, "m4": 2.6555766146565865, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 4, "V_ratio": 1.0424382941363652, "I_ratio": 1.0403690916998718, "m4": 2.417825092297734, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 5, "V_ratio": 0.9810715066521114, "I_ratio": 1.001376541608892, "m4": 4.238425809460482, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 6, "V_ratio": 0.758979995937754, "I_ratio": 0.752898795370279, "m4": 2.6092754378838934, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 7, "V_ratio": 0.8023420346130702, "I_ratio": 0.8101125032534517, "m4": 4.225906045475142, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 4, "L": 4, "mode": "one", "seed": 8, "V_ratio": 1.1006847260281734, "I_ratio": 1.1209274571602552, "m4": 3.662727861372523, "m4_beta": 2.6842105263157894, "file": "ki_gen_4_4_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 10.508719577044095, "I_ratio": 11.57316920479097, "m4": 2.746469061522246, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 11.471933376147613, "I_ratio": 12.513175635353477, "m4": 2.3729370830914926, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 12.440166257132692, "I_ratio": 13.658656973518077, "m4": 2.313486623228854, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 10.596610995932211, "I_ratio": 11.619135209398689, "m4": 2.6803954027884656, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 11.845800232106109, "I_ratio": 13.032819782029506, "m4": 2.4728975674797584, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 11.11110882598797, "I_ratio": 12.102440656994373, "m4": 2.4232942340047097, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 11.318174765875419, "I_ratio": 12.411097192264535, "m4": 2.5238036423477603, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 9.87682777649899, "I_ratio": 10.748598098645488, "m4": 2.6770831002761644, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 1, "V_ratio": 3.355351469140224, "I_ratio": 3.3589968390874514, "m4": 1.0, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 2, "V_ratio": 3.355351469140224, "I_ratio": 3.358996839087451, "m4": 0.9999999999999997, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 3, "V_ratio": 3.355351469140224, "I_ratio": 3.358996839087451, "m4": 0.9999999999999997, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 4, "V_ratio": 3.355351469140223, "I_ratio": 3.3589968390874505, "m4": 1.0000000000000002, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 5, "V_ratio": 3.355351469140224, "I_ratio": 3.3589968390874514, "m4": 1.0, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 6, "V_ratio": 3.355351469140223, "I_ratio": 3.358996839087451, "m4": 1.0000000000000004, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 7, "V_ratio": 3.355351469140222, "I_ratio": 3.3589968390874505, "m4": 1.0000000000000002, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 1, "mode": "one", "seed": 8, "V_ratio": 3.355351469140224, "I_ratio": 3.3589968390874514, "m4": 1.0, "m4_beta": 2.91044776119403, "file": "ki_gen_6_1_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 1.0545306871606837, "I_ratio": 1.057778783170313, "m4": 3.7740277425608504, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 1.1272177208827407, "I_ratio": 1.130909935908819, "m4": 3.5908847219643705, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 1.095597740506534, "I_ratio": 1.0995122553402643, "m4": 3.787469147821436, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 1.0704668903831087, "I_ratio": 1.0742821206322462, "m4": 3.879541991713935, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 1.2026407749028971, "I_ratio": 1.207133192094171, "m4": 3.49930487392617, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 1.1104896321887117, "I_ratio": 1.1150795977783157, "m4": 3.9195068173425627, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 1.153281445362617, "I_ratio": 1.156588638685027, "m4": 3.3884431491039098, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 1.0237544921944226, "I_ratio": 1.0267360829013394, "m4": 3.8287584677680475, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 1, "V_ratio": 4.023813930650368, "I_ratio": 4.091929879592479, "m4": 2.2191805938136944, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 2, "V_ratio": 4.06875974107321, "I_ratio": 4.112238086407263, "m4": 1.672290568870469, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 3, "V_ratio": 4.759227631964325, "I_ratio": 4.7982899344892305, "m4": 1.2505560153513913, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 4, "V_ratio": 4.09622451562021, "I_ratio": 4.162772809552276, "m4": 2.0941412087601003, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 5, "V_ratio": 4.523784563067928, "I_ratio": 4.593585537622385, "m4": 1.8459658880689434, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 6, "V_ratio": 3.4445273605105, "I_ratio": 3.4928099028141273, "m4": 2.298955846900696, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 7, "V_ratio": 4.028545752888718, "I_ratio": 4.086045349110182, "m4": 1.9921862024310388, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 2, "mode": "one", "seed": 8, "V_ratio": 4.156138914008375, "I_ratio": 4.217943865574223, "m4": 1.9870235936525023, "m4_beta": 2.91044776119403, "file": "ki_gen_6_2_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 1, "V_ratio": 1.082474428233211, "I_ratio": 1.0830552561849411, "m4": 2.8727186181681406, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 2, "V_ratio": 1.063682003314974, "I_ratio": 1.064108548892736, "m4": 2.8767597320569367, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 3, "V_ratio": 1.0443981524792865, "I_ratio": 1.0448226570992774, "m4": 2.929102458967314, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 4, "V_ratio": 1.0417241366870864, "I_ratio": 1.042141776041853, "m4": 2.934891394989467, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 5, "V_ratio": 0.9978081604994911, "I_ratio": 0.9980510396054828, "m4": 3.005254734763863, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 6, "V_ratio": 1.0862705828522174, "I_ratio": 1.0870464388154653, "m4": 2.9217154471307216, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 7, "V_ratio": 1.0795815772878494, "I_ratio": 1.0804014008131497, "m4": 2.9533879241424748, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "cyc", "seed": 8, "V_ratio": 1.038664620401115, "I_ratio": 1.0389626465807058, "m4": 2.9044904135189014, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_cyc.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 1, "V_ratio": 1.0439976152991992, "I_ratio": 1.0443278192852177, "m4": 2.899661916485534, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 2, "V_ratio": 1.0815680795546816, "I_ratio": 1.082257716269127, "m4": 2.908818743669879, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 3, "V_ratio": 1.2186232842823073, "I_ratio": 1.2198715631236088, "m4": 2.7010651481671957, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 4, "V_ratio": 1.388997078444017, "I_ratio": 1.3924088163999107, "m4": 2.747418529165698, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 5, "V_ratio": 1.7172441241122474, "I_ratio": 1.7312736364227495, "m4": 3.3513345850374643, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 6, "V_ratio": 1.0797602265423318, "I_ratio": 1.080332047247319, "m4": 2.878153533034628, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 7, "V_ratio": 1.6192010743500949, "I_ratio": 1.6287930869275302, "m4": 3.10595536074812, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 6, "L": 6, "mode": "one", "seed": 8, "V_ratio": 1.3752671096290336, "I_ratio": 1.3789543765394505, "m4": 2.8328921871353345, "m4_beta": 2.91044776119403, "file": "ki_gen_6_6_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 29.485883678718103, "I_ratio": 32.157106532111975, "m4": 3.3596451178032716, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 29.656684576700354, "I_ratio": 32.42520664538178, "m4": 3.411690607555373, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 30.417818323719832, "I_ratio": 33.192996152769005, "m4": 3.2744634499367784, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 30.05106434342016, "I_ratio": 32.767917005577395, "m4": 3.310696567493871, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 32.699185938547046, "I_ratio": 35.7458446243766, "m4": 3.126345001760254, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 30.82296441666543, "I_ratio": 33.64936244066172, "m4": 3.2567040583634514, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 29.38341402586837, "I_ratio": 32.07835924175672, "m4": 3.4071115423250555, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 29.344617561591665, "I_ratio": 32.06601805851933, "m4": 3.429698849685946, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 1, "V_ratio": 13.266543501062115, "I_ratio": 13.357119437312265, "m4": 1.0, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 2, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312264, "m4": 1.0000000000000002, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 3, "V_ratio": 13.266543501062115, "I_ratio": 13.357119437312265, "m4": 0.9999999999999997, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 4, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312264, "m4": 1.0000000000000002, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 5, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312265, "m4": 1.0000000000000002, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 6, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312265, "m4": 1.0000000000000002, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 7, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312264, "m4": 1.0000000000000002, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 1, "mode": "one", "seed": 8, "V_ratio": 13.266543501062111, "I_ratio": 13.357119437312265, "m4": 1.0000000000000004, "m4_beta": 2.976833976833977, "file": "ki_gen_8_1_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 1.2840403340556972, "I_ratio": 1.285455261475709, "m4": 3.6069208407853295, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 1.3429380324115667, "I_ratio": 1.344771448131376, "m4": 3.738280122193546, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 1.3879125868773041, "I_ratio": 1.3895948198529278, "m4": 3.4531226145198284, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 1.3457301071804826, "I_ratio": 1.3477759416101611, "m4": 3.901084817170558, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 1.5761759544378269, "I_ratio": 1.5786784775477354, "m4": 3.3999353657082896, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 1.3470751712467246, "I_ratio": 1.349250100441035, "m4": 4.002796425150251, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 1.4126518667536305, "I_ratio": 1.4143792918718696, "m4": 3.4063228211991765, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 1.2702197889453528, "I_ratio": 1.2715374995823316, "m4": 3.570126806170721, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 1, "V_ratio": 14.11135844084489, "I_ratio": 14.366702248907263, "m4": 2.0730944466392587, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 2, "V_ratio": 14.568756272481178, "I_ratio": 14.743908455740902, "m4": 1.4226281835882724, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 3, "V_ratio": 18.131379475720877, "I_ratio": 18.339872439672117, "m4": 1.105834147414957, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 4, "V_ratio": 13.398073302971898, "I_ratio": 13.577590264684213, "m4": 1.6821717463805805, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 5, "V_ratio": 15.231014040988038, "I_ratio": 15.42452457858437, "m4": 1.421112629227401, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 6, "V_ratio": 10.551521166078011, "I_ratio": 10.698878445679629, "m4": 2.221251204662033, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 7, "V_ratio": 14.024077759420003, "I_ratio": 14.237792505572632, "m4": 1.8013667984536001, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 2, "mode": "one", "seed": 8, "V_ratio": 14.931788495603499, "I_ratio": 15.181254575024465, "m4": 1.8307189750867714, "m4_beta": 2.976833976833977, "file": "ki_gen_8_2_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 1, "V_ratio": 1.0751389754267433, "I_ratio": 1.0753421210833682, "m4": 3.0353016990998554, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 2, "V_ratio": 1.1100308136972874, "I_ratio": 1.1103176082162893, "m4": 3.0345421017439986, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 3, "V_ratio": 1.0650972076025964, "I_ratio": 1.0652928756157962, "m4": 3.056195450454789, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 4, "V_ratio": 1.1295875956301842, "I_ratio": 1.1299274177323089, "m4": 3.039286496923139, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 5, "V_ratio": 1.0936007271922932, "I_ratio": 1.0938595892948761, "m4": 3.0504578104501854, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 6, "V_ratio": 1.102602484461061, "I_ratio": 1.1028542205500338, "m4": 3.0140986769418467, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 7, "V_ratio": 1.1080234948734395, "I_ratio": 1.1083157182826484, "m4": 3.046839354879526, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "cyc", "seed": 8, "V_ratio": 1.0824057462843415, "I_ratio": 1.082612691882378, "m4": 3.0183478032842816, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_cyc.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 1, "V_ratio": 1.173519284588575, "I_ratio": 1.173872192887545, "m4": 2.9264760358376742, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 2, "V_ratio": 1.593177745997179, "I_ratio": 1.5946531335505798, "m4": 2.7510165991975524, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 3, "V_ratio": 2.903374198827126, "I_ratio": 2.909621833285002, "m4": 2.1477349777327497, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 4, "V_ratio": 1.1807140262711822, "I_ratio": 1.1811409837167777, "m4": 2.9859822307548973, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 5, "V_ratio": 1.4868085347372977, "I_ratio": 1.4881253012761764, "m4": 2.905574153539365, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 6, "V_ratio": 1.1210410936644775, "I_ratio": 1.121293460419171, "m4": 2.9606956806005127, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 7, "V_ratio": 1.1627218287883803, "I_ratio": 1.1630797417707583, "m4": 2.962595985867628, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_gen", "n": 8, "L": 8, "mode": "one", "seed": 8, "V_ratio": 1.1257400176955512, "I_ratio": 1.1260200157724245, "m4": 2.979771315548435, "m4_beta": 2.976833976833977, "file": "ki_gen_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 1, "V_ratio": 0.8997269956286318, "I_ratio": 0.8997268950000001, "m4": 3.327060987957222, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 2, "V_ratio": 0.9076536356258202, "I_ratio": 0.9076583787282421, "m4": 3.3339406201913047, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 3, "V_ratio": 0.9069629412592826, "I_ratio": 0.9069724736528708, "m4": 3.372248333803431, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 4, "V_ratio": 0.887064574832489, "I_ratio": 0.8870604663289312, "m4": 3.343319659194761, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 5, "V_ratio": 0.9364057605201832, "I_ratio": 0.9364345508633578, "m4": 3.3984711085922, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 6, "V_ratio": 0.8965746011014731, "I_ratio": 0.8965709060896639, "m4": 3.3114080870026417, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 7, "V_ratio": 0.8940334803438115, "I_ratio": 0.8940290408355442, "m4": 3.315073235903042, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "cyc", "seed": 8, "V_ratio": 0.8961851505938424, "I_ratio": 0.8961831347918181, "m4": 3.325638745380597, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 1, "V_ratio": 0.9885395944263154, "I_ratio": 0.9885315809043018, "m4": 2.9786298170904697, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 2, "V_ratio": 1.1312409505190668, "I_ratio": 1.1313188102094813, "m4": 3.019480539108684, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 3, "V_ratio": 0.9643113873037238, "I_ratio": 0.964292959117372, "m4": 2.983479012887599, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 4, "V_ratio": 0.9164572241349769, "I_ratio": 0.916420962395519, "m4": 3.0024514779174614, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 5, "V_ratio": 0.8287658368671205, "I_ratio": 0.8286987124262387, "m4": 3.0135619990859412, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 6, "V_ratio": 0.80911026601552, "I_ratio": 0.809034575582808, "m4": 2.991628737875024, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 7, "V_ratio": 0.877612161131209, "I_ratio": 0.8775624408716144, "m4": 3.01590077697691, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 10, "mode": "one", "seed": 8, "V_ratio": 0.9459992361900881, "I_ratio": 0.94597213796812, "m4": 2.9794887768015403, "m4_beta": 2.994157740993184, "file": "ki_sd_10_10_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 94.0056117817749, "I_ratio": 102.56349337135906, "m4": 4.115167349590997, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 99.51722886643627, "I_ratio": 108.01148565116628, "m4": 3.7264302809894763, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 103.06198863925913, "I_ratio": 112.18875214044706, "m4": 3.686716903192186, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 92.33384228203231, "I_ratio": 101.14558001531454, "m4": 4.345042222367032, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 145.25358224666405, "I_ratio": 156.88543075971214, "m4": 2.551106051782475, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 91.78981156846166, "I_ratio": 100.29208263387112, "m4": 4.274793545922991, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 86.21502304513012, "I_ratio": 94.50975746737114, "m4": 4.689712443490836, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 98.65473470528048, "I_ratio": 107.27253996006446, "m4": 3.795648521244013, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 1, "V_ratio": 3.672463890167634e-28, "I_ratio": 4.1871245647287723e-14, "m4": 2.9899574427746933, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 2, "V_ratio": 3.675070305087412e-28, "I_ratio": 4.212116910414419e-14, "m4": 2.9741548499771033, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 3, "V_ratio": 3.6837082395549444e-28, "I_ratio": 4.20289260617082e-14, "m4": 3.001653390505308, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 4, "V_ratio": 3.6840468334466076e-28, "I_ratio": 4.185863121413408e-14, "m4": 2.975965594767853, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 5, "V_ratio": 3.6580066890396578e-28, "I_ratio": 4.169858559349729e-14, "m4": 2.9688092915948054, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 6, "V_ratio": 3.7057560082243777e-28, "I_ratio": 4.205494333008758e-14, "m4": 2.98185749562899, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 7, "V_ratio": 3.722390064857336e-28, "I_ratio": 4.1894897709450784e-14, "m4": 2.974954139711701, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 1, "mode": "one", "seed": 8, "V_ratio": 3.6962400037766002e-28, "I_ratio": 4.189568611152289e-14, "m4": 2.9572808132391275, "m4_beta": 2.994157740993184, "file": "ki_sd_10_1_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 0.19752074307964826, "I_ratio": 0.19761075508205742, "m4": 29.275093251119923, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 0.19852982954670245, "I_ratio": 0.1986225899895137, "m4": 29.482995574897206, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 0.2022472865957504, "I_ratio": 0.20234686144591302, "m4": 29.694160006679038, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 0.2019252187435694, "I_ratio": 0.20203259405835672, "m4": 30.92847686565002, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 0.19964321668865412, "I_ratio": 0.19974091374990657, "m4": 29.987967747902204, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 0.20006663613472642, "I_ratio": 0.20016420259154527, "m4": 29.87220878015106, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.20051890101486025, "I_ratio": 0.2006140261131719, "m4": 29.406743005040827, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 0.2006663669752459, "I_ratio": 0.20076605497651795, "m4": 30.062688509984035, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 1, "V_ratio": 0.5419124558840054, "I_ratio": 0.5417920652392838, "m4": 3.010306921428115, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 2, "V_ratio": 0.5159163170774713, "I_ratio": 0.5157946778355644, "m4": 2.999980482330494, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 3, "V_ratio": 0.3050341956307036, "I_ratio": 0.30493064932961667, "m4": 2.985803589770766, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 4, "V_ratio": 0.9919094409544987, "I_ratio": 0.991906660330194, "m4": 3.0012160943119572, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 5, "V_ratio": 0.271011112529633, "I_ratio": 0.27091457094657173, "m4": 2.980369850817956, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 6, "V_ratio": 0.8564988236849268, "I_ratio": 0.8564410833398124, "m4": 3.0132741130485274, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 7, "V_ratio": 0.17318405249591134, "I_ratio": 0.17311423551502567, "m4": 2.99865330170326, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 10, "L": 2, "mode": "one", "seed": 8, "V_ratio": 0.42908684426718263, "I_ratio": 0.4289669691447165, "m4": 2.9830006623409853, "m4_beta": 2.994157740993184, "file": "ki_sd_10_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 5.1772637933503685, "I_ratio": 5.885350656175313, "m4": 2.130294608134761, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 5.513508102002334, "I_ratio": 6.0937868423831585, "m4": 1.7572915797266608, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 3.361769739036557, "I_ratio": 3.5798550526066513, "m4": 2.215784043272297, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 4.023093267884632, "I_ratio": 4.5040376554804205, "m4": 2.400982591337495, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 2.854262405064299, "I_ratio": 3.0587905555110146, "m4": 2.6450646832851272, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 5.572907052048201, "I_ratio": 6.0314813576967525, "m4": 1.4950279845709118, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 2.608709927215532, "I_ratio": 2.7805510742047286, "m4": 2.698521713797614, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 3.986169049128949, "I_ratio": 4.298980482009302, "m4": 1.9729808695224273, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 1, "V_ratio": 1.3685595322462312e-30, "I_ratio": 5.244053111864047e-16, "m4": 2.522369528493391, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 2, "V_ratio": 1.1896826102780051e-30, "I_ratio": 5.294508472375173e-16, "m4": 2.631563897089065, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 3, "V_ratio": 1.3707555237911403e-30, "I_ratio": 4.961782694495766e-16, "m4": 2.4296520877050023, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 4, "V_ratio": 1.351477735419802e-30, "I_ratio": 5.012110963418701e-16, "m4": 2.481166802288801, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 5, "V_ratio": 1.3460694776169294e-30, "I_ratio": 5.041214937114035e-16, "m4": 2.4948835609374957, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 6, "V_ratio": 1.2829598656421499e-30, "I_ratio": 4.88501937522947e-16, "m4": 2.458915607437656, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 7, "V_ratio": 1.3726686347458177e-30, "I_ratio": 4.800884743848199e-16, "m4": 2.3705204521431686, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 1, "mode": "one", "seed": 8, "V_ratio": 1.1312457665714958e-30, "I_ratio": 4.924290675979942e-16, "m4": 2.6157560240118314, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_1_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 0.4925914649385939, "I_ratio": 0.5067515030340585, "m4": 9.957165357048504, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 0.4195115990239958, "I_ratio": 0.42873643992850063, "m4": 10.438327083330757, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 0.45442833207707417, "I_ratio": 0.4651505403293677, "m4": 9.96013828491871, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 0.38997204231065286, "I_ratio": 0.3957171454885418, "m4": 9.94318779378357, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 0.41598384233061786, "I_ratio": 0.4245944190181474, "m4": 10.33769680207457, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 0.5580769397234238, "I_ratio": 0.5774878934156012, "m4": 9.51918754331337, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.4235379551174531, "I_ratio": 0.4322526566625736, "m4": 10.156186448198069, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 0.4732564483552845, "I_ratio": 0.4855227124788902, "m4": 9.882582264208585, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 1, "V_ratio": 0.7353696923692756, "I_ratio": 0.7266423667962074, "m4": 2.24603028378152, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 2, "V_ratio": 0.5618336909908637, "I_ratio": 0.5539927018216122, "m4": 2.5818223079718456, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 3, "V_ratio": 0.29812375397529756, "I_ratio": 0.29179904007613977, "m4": 2.5082612299183493, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 4, "V_ratio": 1.0084688199325056, "I_ratio": 1.001891485524434, "m4": 2.1284740029682543, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 5, "V_ratio": 0.23696774378950328, "I_ratio": 0.23142915705874956, "m4": 2.2432438090012368, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 6, "V_ratio": 1.1382201802117982, "I_ratio": 1.1351913751147211, "m4": 2.1828725333909373, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 7, "V_ratio": 0.12697634638015998, "I_ratio": 0.12374801127353176, "m4": 2.5337893907524127, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 2, "mode": "one", "seed": 8, "V_ratio": 0.6056857449437503, "I_ratio": 0.5976073440526493, "m4": 2.491286610024802, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_2_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 1, "V_ratio": 0.9139447967987958, "I_ratio": 0.9259432045331175, "m4": 4.056242808716081, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 2, "V_ratio": 0.6631571623530316, "I_ratio": 0.6648557540659988, "m4": 4.341119965311583, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 3, "V_ratio": 0.7026053188238862, "I_ratio": 0.7044692875643201, "m4": 4.099079256757912, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 4, "V_ratio": 0.6570876046324062, "I_ratio": 0.6589066326968867, "m4": 4.42035720732307, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 5, "V_ratio": 0.6961668213828917, "I_ratio": 0.6992166593426853, "m4": 4.342332386860003, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 6, "V_ratio": 0.8726847019538437, "I_ratio": 0.8768776109166317, "m4": 3.5378605138610557, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 7, "V_ratio": 0.7067260469546284, "I_ratio": 0.7135610848766085, "m4": 4.814025558580807, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "cyc", "seed": 8, "V_ratio": 0.8394456957530753, "I_ratio": 0.8446939902213484, "m4": 3.7970487200869463, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_cyc.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 1, "V_ratio": 0.0762218943892776, "I_ratio": 0.07419378211299114, "m4": 2.620358182502611, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 2, "V_ratio": 1.2157836050308484, "I_ratio": 1.2203972087907424, "m4": 2.4880912543297105, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 3, "V_ratio": 1.2109889055797416, "I_ratio": 1.227569001041979, "m4": 3.0788176056018135, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 4, "V_ratio": 0.7334727337658729, "I_ratio": 0.7252626259203769, "m4": 2.3385807792445537, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 5, "V_ratio": 0.10736409409977939, "I_ratio": 0.10457516454659538, "m4": 2.469047945531703, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 6, "V_ratio": 1.1853027712563733, "I_ratio": 1.1887646300221066, "m4": 2.4941394549666076, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 7, "V_ratio": 0.048108591772402585, "I_ratio": 0.04680085995793188, "m4": 2.9111212340817763, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 4, "L": 4, "mode": "one", "seed": 8, "V_ratio": 0.3545531306416222, "I_ratio": 0.34747699206080956, "m4": 2.4615091578099846, "m4_beta": 2.6842105263157894, "file": "ki_sd_4_4_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 9.632476742566888, "I_ratio": 10.621540830847767, "m4": 3.0903625317818597, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 13.213069061347056, "I_ratio": 14.560352429864988, "m4": 2.2796308361563877, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 13.37630669959741, "I_ratio": 14.567573989837886, "m4": 2.0663527465164875, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 8.941712153625144, "I_ratio": 9.690300540229938, "m4": 2.8963109476117435, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 12.809674493587565, "I_ratio": 14.127372223647104, "m4": 2.3932708613252602, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 11.629358667390797, "I_ratio": 12.6032579302596, "m4": 2.214275515605948, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 12.320925490007754, "I_ratio": 13.696179446579816, "m4": 2.5481300157418065, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 8.897021984952012, "I_ratio": 9.754239949071282, "m4": 3.1114934574788196, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 1, "V_ratio": 4.716579014496218e-30, "I_ratio": 2.1344694923386163e-15, "m4": 2.7267501782204016, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 2, "V_ratio": 4.927451395223109e-30, "I_ratio": 2.1280164450361973e-15, "m4": 2.699907203897094, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 3, "V_ratio": 5.236901806818681e-30, "I_ratio": 2.1435533973874063e-15, "m4": 2.648097587089301, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 4, "V_ratio": 4.811159122949141e-30, "I_ratio": 2.1494604176103904e-15, "m4": 2.708291492655195, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 5, "V_ratio": 4.913374542147988e-30, "I_ratio": 2.1215137589083752e-15, "m4": 2.699103519138483, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 6, "V_ratio": 4.8974549593020805e-30, "I_ratio": 2.0911844365870053e-15, "m4": 2.679237812808938, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 7, "V_ratio": 5.0985448485066486e-30, "I_ratio": 2.1557645484365993e-15, "m4": 2.691668944109883, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 1, "mode": "one", "seed": 8, "V_ratio": 5.488666764719967e-30, "I_ratio": 2.1711029454861955e-15, "m4": 2.6383992956148568, "m4_beta": 2.91044776119403, "file": "ki_sd_6_1_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 0.32406436757384965, "I_ratio": 0.326466133847043, "m4": 17.19767952136299, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 0.3409865767032447, "I_ratio": 0.3438227554222157, "m4": 17.27765238004021, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 0.3285994081297269, "I_ratio": 0.331089232686552, "m4": 17.153518391198205, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 0.33338069394844544, "I_ratio": 0.33597564165880844, "m4": 17.12091007977796, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 0.3271875621842098, "I_ratio": 0.3296823407295892, "m4": 17.279402593036977, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 0.33749778434054345, "I_ratio": 0.3402791394870355, "m4": 17.37805384282943, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.3268112405965799, "I_ratio": 0.32937244902113477, "m4": 17.50185074732455, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 0.32711798169684875, "I_ratio": 0.3295330933354938, "m4": 17.020255839083937, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 1, "V_ratio": 0.5272348612761653, "I_ratio": 0.5252151887944191, "m4": 2.79321349967043, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 2, "V_ratio": 0.529332164169516, "I_ratio": 0.5274072623541953, "m4": 2.920883353914641, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 3, "V_ratio": 0.29940768376363824, "I_ratio": 0.29777806481259533, "m4": 2.850238906465817, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 4, "V_ratio": 0.9152638114579073, "I_ratio": 0.9142838326048549, "m4": 2.7489319952132267, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 5, "V_ratio": 0.24883875648166692, "I_ratio": 0.24737106014500512, "m4": 2.72175153085913, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 6, "V_ratio": 0.7962202740057093, "I_ratio": 0.7948377787172062, "m4": 2.8451301074374595, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 7, "V_ratio": 0.16469474661910238, "I_ratio": 0.16363152602679898, "m4": 2.7961449671774328, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 2, "mode": "one", "seed": 8, "V_ratio": 0.43860620041535897, "I_ratio": 0.43667213025382207, "m4": 2.852059389932243, "m4_beta": 2.91044776119403, "file": "ki_sd_6_2_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 1, "V_ratio": 0.7712465703313016, "I_ratio": 0.7709283754353806, "m4": 3.573734989797782, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 2, "V_ratio": 0.7676499323688676, "I_ratio": 0.767320164868169, "m4": 3.5831073810434972, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 3, "V_ratio": 0.7307369657826023, "I_ratio": 0.7302368977243362, "m4": 3.631241956348484, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 4, "V_ratio": 0.7847779301070934, "I_ratio": 0.7849881880403291, "m4": 3.8270535810165565, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 5, "V_ratio": 0.9055362337667958, "I_ratio": 0.9064463379527992, "m4": 3.6189278157842724, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 6, "V_ratio": 0.8614206357045069, "I_ratio": 0.8615809329357615, "m4": 3.459857494504884, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 7, "V_ratio": 0.8644753167934893, "I_ratio": 0.8652653598269371, "m4": 3.7492748752982967, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "cyc", "seed": 8, "V_ratio": 0.7786271626980209, "I_ratio": 0.7783907238334998, "m4": 3.5909371765137217, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_cyc.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 1, "V_ratio": 0.9037842838848561, "I_ratio": 0.9031873203613943, "m4": 2.9484775135832075, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 2, "V_ratio": 0.7474177229801747, "I_ratio": 0.7460663383927775, "m4": 2.991001769460472, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 3, "V_ratio": 1.0348216449236545, "I_ratio": 1.035148256935686, "m4": 2.925284236689236, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 4, "V_ratio": 0.592628003814264, "I_ratio": 0.5906655042469903, "m4": 2.818752252501677, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 5, "V_ratio": 1.1486138974986626, "I_ratio": 1.150101260572728, "m4": 2.9467427070580388, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 6, "V_ratio": 1.0009695610188947, "I_ratio": 1.0010404773093817, "m4": 2.933628825220252, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 7, "V_ratio": 1.2495330340907074, "I_ratio": 1.2518982087477328, "m4": 2.8855700249532936, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 6, "L": 6, "mode": "one", "seed": 8, "V_ratio": 0.9402392485096399, "I_ratio": 0.9398531665907706, "m4": 2.9333892529119185, "m4_beta": 2.91044776119403, "file": "ki_sd_6_6_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 1, "V_ratio": 29.793337377494463, "I_ratio": 32.74420250060382, "m4": 3.5609680543949245, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 2, "V_ratio": 32.94771987763197, "I_ratio": 35.82520108177967, "m4": 2.9689644575256824, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 3, "V_ratio": 35.538558080478076, "I_ratio": 38.70166062740683, "m4": 2.7916798791150725, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 4, "V_ratio": 29.738413888121155, "I_ratio": 32.393156374960235, "m4": 3.2641285437813408, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 5, "V_ratio": 40.85009976955939, "I_ratio": 44.610384680270215, "m4": 2.5372793695442946, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 6, "V_ratio": 30.704178043463717, "I_ratio": 33.24987424001436, "m4": 3.006210660236588, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 7, "V_ratio": 26.95558180016083, "I_ratio": 29.475629223000528, "m4": 3.711717211510548, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "cyc", "seed": 8, "V_ratio": 29.985853755049458, "I_ratio": 32.76943101315007, "m4": 3.343483160115209, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 1, "V_ratio": 3.368831075066058e-29, "I_ratio": 9.380358151582135e-15, "m4": 2.9060688168695696, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 2, "V_ratio": 3.441740459547366e-29, "I_ratio": 9.339695852452765e-15, "m4": 2.8853206449612263, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 3, "V_ratio": 3.4485258219717203e-29, "I_ratio": 9.404044927774e-15, "m4": 2.895609289138332, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 4, "V_ratio": 3.4656634553590984e-29, "I_ratio": 9.377397304558152e-15, "m4": 2.868883195438301, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 5, "V_ratio": 3.399412722519244e-29, "I_ratio": 9.357066154993466e-15, "m4": 2.8950559362353046, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 6, "V_ratio": 3.3378376175684425e-29, "I_ratio": 9.414309197457143e-15, "m4": 2.8824460778867307, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 7, "V_ratio": 3.3565844778986646e-29, "I_ratio": 9.283834538600281e-15, "m4": 2.9132360175359873, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 1, "mode": "one", "seed": 8, "V_ratio": 3.4128028845023206e-29, "I_ratio": 9.409769232020367e-15, "m4": 2.888780387134719, "m4_beta": 2.976833976833977, "file": "ki_sd_8_1_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 1, "V_ratio": 0.2552720657447183, "I_ratio": 0.2557838970674316, "m4": 23.518036452854115, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 2, "V_ratio": 0.24568683012786127, "I_ratio": 0.24614650935424334, "m4": 23.621368603549957, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 3, "V_ratio": 0.2503553312146164, "I_ratio": 0.2508635650447894, "m4": 24.114199695315207, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 4, "V_ratio": 0.24655672296968548, "I_ratio": 0.2470333929659024, "m4": 23.905164353874582, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 5, "V_ratio": 0.24935623589279704, "I_ratio": 0.24980576585221653, "m4": 22.877844984721094, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 6, "V_ratio": 0.2464625370912567, "I_ratio": 0.24695743720052216, "m4": 24.37876535567916, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 7, "V_ratio": 0.2470749363354783, "I_ratio": 0.2475452934175487, "m4": 23.684001522875167, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "cyc", "seed": 8, "V_ratio": 0.2444362364265156, "I_ratio": 0.24490610648831967, "m4": 24.04082117900697, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 1, "V_ratio": 0.5434087638048455, "I_ratio": 0.5429221212383362, "m4": 2.9621357041791474, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 2, "V_ratio": 0.5115227289317048, "I_ratio": 0.511039019300962, "m4": 2.9966165080607556, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 3, "V_ratio": 0.30170765869092575, "I_ratio": 0.3012966003123556, "m4": 2.9596607900032477, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 4, "V_ratio": 1.0183021674073844, "I_ratio": 1.0182661670831152, "m4": 2.8714007503092573, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 5, "V_ratio": 0.2585355041450157, "I_ratio": 0.25816002465705223, "m4": 2.919089443491219, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 6, "V_ratio": 0.8596677261952534, "I_ratio": 0.8594349529666653, "m4": 2.98310709566313, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 7, "V_ratio": 0.17102059748739393, "I_ratio": 0.17074456164069368, "m4": 2.9564737932179073, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 2, "mode": "one", "seed": 8, "V_ratio": 0.4229065172886195, "I_ratio": 0.4224308206699996, "m4": 2.9746769680621026, "m4_beta": 2.976833976833977, "file": "ki_sd_8_2_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 1, "V_ratio": 0.861655286826076, "I_ratio": 0.8616420211604331, "m4": 3.427442867858626, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 2, "V_ratio": 0.8992318840674235, "I_ratio": 0.8992843886405798, "m4": 3.4091100030974912, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 3, "V_ratio": 0.8827510523133212, "I_ratio": 0.8827628902814401, "m4": 3.3955426694743323, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 4, "V_ratio": 0.8625860152543989, "I_ratio": 0.8625837459155615, "m4": 3.4462685487046762, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 5, "V_ratio": 0.8841985033634354, "I_ratio": 0.8842194445594768, "m4": 3.407106223657354, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 6, "V_ratio": 0.881548093262808, "I_ratio": 0.8815767179274709, "m4": 3.4326353095800433, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 7, "V_ratio": 0.932576701751771, "I_ratio": 0.9327043986766818, "m4": 3.4150695288362027, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "cyc", "seed": 8, "V_ratio": 0.8566628732123804, "I_ratio": 0.8566340408957321, "m4": 3.415330624701046, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_cyc.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 1, "V_ratio": 1.078615439899065, "I_ratio": 1.0787785567846648, "m4": 2.9728436016776816, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 2, "V_ratio": 1.250921726750478, "I_ratio": 1.2515252445904193, "m4": 2.9652895302385467, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 3, "V_ratio": 1.084309751263575, "I_ratio": 1.0844887691435057, "m4": 2.977023588717271, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 4, "V_ratio": 0.9691066540839821, "I_ratio": 0.9690431736902733, "m4": 2.969079595843664, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 5, "V_ratio": 1.1857801960343906, "I_ratio": 1.1862349287522647, "m4": 3.001390366183455, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 6, "V_ratio": 1.0662796714350242, "I_ratio": 1.0664059321097592, "m4": 2.96072653414372, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 7, "V_ratio": 0.7608679215177958, "I_ratio": 0.7605123969035561, "m4": 2.9767035549063716, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}
+{"fam": "ki_sd", "n": 8, "L": 8, "mode": "one", "seed": 8, "V_ratio": 1.0034093348696713, "I_ratio": 1.003404593307106, "m4": 2.959730078243381, "m4_beta": 2.976833976833977, "file": "ki_sd_8_8_one.jsonl"}

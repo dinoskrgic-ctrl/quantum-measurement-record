@@ -1,0 +1,81 @@
+match  n= 4 seed=1 V=0.17754 V/pred=1.243  I=0.14008 I*2ln2/V=1.094  twopoint share=46.9%
+match  n= 4 seed=2 V=0.31490 V/pred=2.204  I=0.26677 I*2ln2/V=1.174  twopoint share=84.2%
+match  n= 4 seed=3 V=0.16178 V/pred=1.132  I=0.12616 I*2ln2/V=1.081  twopoint share=50.2%
+match  n= 5 seed=1 V=0.14108 V/pred=1.270  I=0.10786 I*2ln2/V=1.060  twopoint share=68.2%
+match  n= 5 seed=2 V=0.09768 V/pred=0.879  I=0.07442 I*2ln2/V=1.056  twopoint share=52.3%
+match  n= 5 seed=3 V=0.12096 V/pred=1.089  I=0.09195 I*2ln2/V=1.054  twopoint share=61.0%
+match  n= 6 seed=1 V=0.17740 V/pred=1.951  I=0.14066 I*2ln2/V=1.099  twopoint share=72.5%
+match  n= 6 seed=2 V=0.14321 V/pred=1.575  I=0.10935 I*2ln2/V=1.059  twopoint share=75.2%
+match  n= 6 seed=3 V=0.15887 V/pred=1.748  I=0.12234 I*2ln2/V=1.068  twopoint share=71.8%
+match  n= 7 seed=1 V=0.08794 V/pred=1.143  I=0.06619 I*2ln2/V=1.043  twopoint share=62.2%
+match  n= 7 seed=2 V=0.11831 V/pred=1.538  I=0.09043 I*2ln2/V=1.060  twopoint share=72.2%
+match  n= 7 seed=3 V=0.10289 V/pred=1.338  I=0.07833 I*2ln2/V=1.055  twopoint share=60.8%
+match  n= 8 seed=1 V=0.12867 V/pred=1.930  I=0.09760 I*2ln2/V=1.052  twopoint share=80.9%
+match  n= 8 seed=2 V=0.10251 V/pred=1.538  I=0.07684 I*2ln2/V=1.039  twopoint share=71.3%
+match  n= 8 seed=3 V=0.13988 V/pred=2.098  I=0.10630 I*2ln2/V=1.053  twopoint share=80.5%
+match  n= 9 seed=1 V=0.07916 V/pred=1.346  I=0.05928 I*2ln2/V=1.038  twopoint share=74.6%
+match  n= 9 seed=2 V=0.07193 V/pred=1.223  I=0.05377 I*2ln2/V=1.036  twopoint share=58.0%
+match  n= 9 seed=3 V=0.12180 V/pred=2.071  I=0.09218 I*2ln2/V=1.049  twopoint share=80.3%
+match  n=10 seed=1 V=0.06096 V/pred=1.158  I=0.04531 I*2ln2/V=1.030  twopoint share=69.3%
+match  n=10 seed=2 V=0.08648 V/pred=1.643  I=0.06483 I*2ln2/V=1.039  twopoint share=71.5%
+match  n=10 seed=3 V=0.06643 V/pred=1.262  I=0.04961 I*2ln2/V=1.035  twopoint share=63.3%
+haar   n= 4 seed=1 V=0.13284 V/pred=2.258  I=0.10234 I*2ln2/V=1.068  twopoint share=54.8%
+haar   n= 4 seed=2 V=0.16975 V/pred=2.886  I=0.13199 I*2ln2/V=1.078  twopoint share=64.8%
+haar   n= 4 seed=3 V=0.14308 V/pred=2.432  I=0.11012 I*2ln2/V=1.067  twopoint share=37.3%
+haar   n= 5 seed=1 V=0.08571 V/pred=2.828  I=0.06450 I*2ln2/V=1.043  twopoint share=45.1%
+haar   n= 5 seed=2 V=0.11855 V/pred=3.912  I=0.09100 I*2ln2/V=1.064  twopoint share=48.0%
+haar   n= 5 seed=3 V=0.07738 V/pred=2.553  I=0.05788 I*2ln2/V=1.037  twopoint share=25.2%
+haar   n= 6 seed=1 V=0.07034 V/pred=4.572  I=0.05215 I*2ln2/V=1.028  twopoint share=55.8%
+haar   n= 6 seed=2 V=0.04999 V/pred=3.249  I=0.03690 I*2ln2/V=1.023  twopoint share=39.9%
+haar   n= 6 seed=3 V=0.11966 V/pred=7.778  I=0.09141 I*2ln2/V=1.059  twopoint share=77.5%
+haar   n= 7 seed=1 V=0.04803 V/pred=6.196  I=0.03539 I*2ln2/V=1.021  twopoint share=48.5%
+haar   n= 7 seed=2 V=0.05332 V/pred=6.878  I=0.03977 I*2ln2/V=1.034  twopoint share=64.3%
+haar   n= 7 seed=3 V=0.05818 V/pred=7.505  I=0.04369 I*2ln2/V=1.041  twopoint share=70.0%
+haar   n= 8 seed=1 V=0.05735 V/pred=14.739  I=0.04227 I*2ln2/V=1.022  twopoint share=76.9%
+haar   n= 8 seed=2 V=0.03415 V/pred=8.776  I=0.02508 I*2ln2/V=1.018  twopoint share=47.4%
+haar   n= 8 seed=3 V=0.05462 V/pred=14.037  I=0.04060 I*2ln2/V=1.031  twopoint share=75.5%
+haar   n= 9 seed=1 V=0.05365 V/pred=27.520  I=0.03953 I*2ln2/V=1.022  twopoint share=79.6%
+haar   n= 9 seed=2 V=0.02791 V/pred=14.317  I=0.02044 I*2ln2/V=1.015  twopoint share=63.5%
+haar   n= 9 seed=3 V=0.03724 V/pred=19.105  I=0.02753 I*2ln2/V=1.025  twopoint share=80.3%
+haar   n=10 seed=1 V=0.01680 V/pred=17.218  I=0.01221 I*2ln2/V=1.008  twopoint share=60.8%
+haar   n=10 seed=2 V=0.02957 V/pred=30.308  I=0.02168 I*2ln2/V=1.016  twopoint share=71.8%
+haar   n=10 seed=3 V=0.03280 V/pred=33.625  I=0.02419 I*2ln2/V=1.022  twopoint share=82.7%
+ferm4  n= 4 seed=1 V=0.18599 V/pred=1.674  I=0.14689 I*2ln2/V=1.095  twopoint share=45.1%
+ferm4  n= 4 seed=2 V=0.17666 V/pred=1.590  I=0.13674 I*2ln2/V=1.073  twopoint share=46.0%
+ferm4  n= 4 seed=3 V=0.12801 V/pred=1.152  I=0.09811 I*2ln2/V=1.062  twopoint share=17.2%
+ferm4  n= 5 seed=1 V=0.12780 V/pred=2.173  I=0.09812 I*2ln2/V=1.064  twopoint share=29.0%
+ferm4  n= 5 seed=2 V=0.10603 V/pred=1.802  I=0.07987 I*2ln2/V=1.044  twopoint share=46.1%
+ferm4  n= 5 seed=3 V=0.11323 V/pred=1.925  I=0.08588 I*2ln2/V=1.051  twopoint share=16.2%
+ferm4  n= 6 seed=1 V=0.13222 V/pred=4.363  I=0.10116 I*2ln2/V=1.061  twopoint share=64.3%
+ferm4  n= 6 seed=2 V=0.08435 V/pred=2.784  I=0.06377 I*2ln2/V=1.048  twopoint share=59.0%
+ferm4  n= 6 seed=3 V=0.08814 V/pred=2.909  I=0.06639 I*2ln2/V=1.044  twopoint share=37.0%
+ferm4  n= 7 seed=1 V=0.06565 V/pred=4.267  I=0.04875 I*2ln2/V=1.029  twopoint share=41.6%
+ferm4  n= 7 seed=2 V=0.08396 V/pred=5.458  I=0.06329 I*2ln2/V=1.045  twopoint share=77.2%
+ferm4  n= 7 seed=3 V=0.06019 V/pred=3.912  I=0.04475 I*2ln2/V=1.031  twopoint share=44.7%
+ferm4  n= 8 seed=1 V=0.04372 V/pred=5.640  I=0.03228 I*2ln2/V=1.023  twopoint share=67.3%
+ferm4  n= 8 seed=2 V=0.03582 V/pred=4.621  I=0.02635 I*2ln2/V=1.019  twopoint share=69.6%
+ferm4  n= 8 seed=3 V=0.05448 V/pred=7.027  I=0.04078 I*2ln2/V=1.038  twopoint share=77.3%
+ferm4  n= 9 seed=1 V=0.04436 V/pred=11.401  I=0.03267 I*2ln2/V=1.021  twopoint share=76.2%
+ferm4  n= 9 seed=2 V=0.01780 V/pred=4.576  I=0.01295 I*2ln2/V=1.009  twopoint share=54.1%
+ferm4  n= 9 seed=3 V=0.02361 V/pred=6.067  I=0.01719 I*2ln2/V=1.009  twopoint share=70.2%
+ferm4  n=10 seed=1 V=0.02028 V/pred=10.404  I=0.01482 I*2ln2/V=1.013  twopoint share=58.1%
+ferm4  n=10 seed=2 V=0.04876 V/pred=25.016  I=0.03713 I*2ln2/V=1.056  twopoint share=92.7%
+ferm4  n=10 seed=3 V=0.03568 V/pred=18.304  I=0.02616 I*2ln2/V=1.016  twopoint share=82.4%
+q26    n= 4 seed=1 V=0.23055 V/pred=2.075  I=0.18237 I*2ln2/V=1.097  twopoint share=65.6%
+q26    n= 4 seed=2 V=0.14238 V/pred=1.281  I=0.11083 I*2ln2/V=1.079  twopoint share=44.2%
+q26    n= 4 seed=3 V=0.16210 V/pred=1.459  I=0.12680 I*2ln2/V=1.084  twopoint share=58.5%
+q26    n= 5 seed=1 V=0.13542 V/pred=2.302  I=0.10408 I*2ln2/V=1.065  twopoint share=56.3%
+q26    n= 5 seed=2 V=0.14208 V/pred=2.415  I=0.10883 I*2ln2/V=1.062  twopoint share=51.8%
+q26    n= 5 seed=3 V=0.12848 V/pred=2.184  I=0.09803 I*2ln2/V=1.058  twopoint share=49.8%
+q26    n= 6 seed=1 V=0.05666 V/pred=1.870  I=0.04206 I*2ln2/V=1.029  twopoint share=37.5%
+q26    n= 6 seed=2 V=0.04230 V/pred=1.396  I=0.03117 I*2ln2/V=1.022  twopoint share=20.8%
+q26    n= 6 seed=3 V=0.05594 V/pred=1.846  I=0.04147 I*2ln2/V=1.028  twopoint share=25.3%
+q26    n= 7 seed=1 V=0.02539 V/pred=1.650  I=0.01855 I*2ln2/V=1.013  twopoint share=25.8%
+q26    n= 7 seed=2 V=0.04095 V/pred=2.662  I=0.03006 I*2ln2/V=1.018  twopoint share=62.3%
+q26    n= 7 seed=3 V=0.04369 V/pred=2.840  I=0.03221 I*2ln2/V=1.022  twopoint share=35.9%
+q26    n= 8 seed=1 V=0.01622 V/pred=2.093  I=0.01180 I*2ln2/V=1.009  twopoint share=37.3%
+q26    n= 8 seed=2 V=0.02924 V/pred=3.772  I=0.02137 I*2ln2/V=1.013  twopoint share=53.2%
+q26    n= 8 seed=3 V=0.01962 V/pred=2.530  I=0.01430 I*2ln2/V=1.010  twopoint share=36.4%
+q26    n= 9 seed=1 V=0.01656 V/pred=4.255  I=0.01203 I*2ln2/V=1.008  twopoint share=67.7%
+q26    n= 9 seed=2 V=0.03208 V/pred=8.245  I=0.02365 I*2ln2/V=1.022  twopoint share=72.6%
+q26    n= 9 seed=3 V=0.01566 V/pred=4.024  I=0.01139 I*2ln2/V=1.009  twopoint share=68.3%
