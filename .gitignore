@@ -6,3 +6,7 @@ __pycache__/
 *.blg
 repro_out/
 lean/.lake/
+paper/log.txt
+paper/recordNotes.bib
+contrib/build/
+contrib/data/raw/

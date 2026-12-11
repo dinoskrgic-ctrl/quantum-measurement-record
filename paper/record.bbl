@@ -1,0 +1,776 @@
+%apsrev4-2.bst 2019-01-14 (MD) hand-edited version of apsrev4-1.bst
+%Control: key (0)
+%Control: author (8) initials jnrlst
+%Control: editor formatted (1) identically to author
+%Control: production of article title (0) allowed
+%Control: page (0) single
+%Control: year (1) truncated
+%Control: production of eprint (0) enabled
+\begin{thebibliography}{65}%
+\makeatletter
+\providecommand \@ifxundefined [1]{%
+ \@ifx{#1\undefined}
+}%
+\providecommand \@ifnum [1]{%
+ \ifnum #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \@ifx [1]{%
+ \ifx #1\expandafter \@firstoftwo
+ \else \expandafter \@secondoftwo
+ \fi
+}%
+\providecommand \natexlab [1]{#1}%
+\providecommand \enquote  [1]{``#1''}%
+\providecommand \bibnamefont  [1]{#1}%
+\providecommand \bibfnamefont [1]{#1}%
+\providecommand \citenamefont [1]{#1}%
+\providecommand \href@noop [0]{\@secondoftwo}%
+\providecommand \href [0]{\begingroup \@sanitize@url \@href}%
+\providecommand \@href[1]{\@@startlink{#1}\@@href}%
+\providecommand \@@href[1]{\endgroup#1\@@endlink}%
+\providecommand \@sanitize@url [0]{\catcode `\\12\catcode `\$12\catcode
+  `\&12\catcode `\#12\catcode `\^12\catcode `\_12\catcode `\%12\relax}%
+\providecommand \@@startlink[1]{}%
+\providecommand \@@endlink[0]{}%
+\providecommand \url  [0]{\begingroup\@sanitize@url \@url }%
+\providecommand \@url [1]{\endgroup\@href {#1}{\urlprefix }}%
+\providecommand \urlprefix  [0]{URL }%
+\providecommand \Eprint [0]{\href }%
+\providecommand \doibase [0]{https://doi.org/}%
+\providecommand \selectlanguage [0]{\@gobble}%
+\providecommand \bibinfo  [0]{\@secondoftwo}%
+\providecommand \bibfield  [0]{\@secondoftwo}%
+\providecommand \translation [1]{[#1]}%
+\providecommand \BibitemOpen [0]{}%
+\providecommand \bibitemStop [0]{}%
+\providecommand \bibitemNoStop [0]{.\EOS\space}%
+\providecommand \EOS [0]{\spacefactor3000\relax}%
+\providecommand \BibitemShut  [1]{\csname bibitem#1\endcsname}%
+\let\auto@bib@innerbib\@empty
+%</preamble>
+\bibitem [{\citenamefont {Noel}\ \emph {et~al.}(2022)\citenamefont {Noel},
+  \citenamefont {Niroula}, \citenamefont {Zhu}, \citenamefont {Risinger},
+  \citenamefont {Egan}, \citenamefont {Biswas}, \citenamefont {Cetina},
+  \citenamefont {Gorshkov}, \citenamefont {Gullans}, \citenamefont {Huse},\
+  and\ \citenamefont {Monroe}}]{Noel2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Noel}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Niroula}},
+  \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont {Zhu}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Risinger}}, \bibinfo {author}
+  {\bibfnamefont {L.}~\bibnamefont {Egan}}, \bibinfo {author} {\bibfnamefont
+  {D.}~\bibnamefont {Biswas}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Cetina}}, \bibinfo {author} {\bibfnamefont {A.~V.}\
+  \bibnamefont {Gorshkov}}, \bibinfo {author} {\bibfnamefont {M.~J.}\
+  \bibnamefont {Gullans}}, \bibinfo {author} {\bibfnamefont {D.~A.}\
+  \bibnamefont {Huse}},\ and\ \bibinfo {author} {\bibfnamefont
+  {C.}~\bibnamefont {Monroe}},\ }\bibfield  {title} {\bibinfo {title}
+  {Measurement-induced quantum phases realized in a trapped-ion quantum
+  computer},\ }\href {https://doi.org/10.1038/s41567-022-01619-7} {\bibfield
+  {journal} {\bibinfo  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume}
+  {18}},\ \bibinfo {pages} {760} (\bibinfo {year} {2022})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Koh}\ \emph {et~al.}(2023)\citenamefont {Koh},
+  \citenamefont {Sun}, \citenamefont {Motta},\ and\ \citenamefont
+  {Minnich}}]{Koh2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~M.}\ \bibnamefont
+  {Koh}}, \bibinfo {author} {\bibfnamefont {S.-N.}\ \bibnamefont {Sun}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Motta}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.~J.}\ \bibnamefont {Minnich}},\ }\bibfield
+  {title} {\bibinfo {title} {Measurement-induced entanglement phase transition
+  on a superconducting quantum processor with mid-circuit readout},\ }\href
+  {https://doi.org/10.1038/s41567-023-02076-6} {\bibfield  {journal} {\bibinfo
+  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {19}},\ \bibinfo {pages}
+  {1314} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Google Quantum AI and
+  Collaborators}}(2023)}]{Google2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI and
+  Collaborators}}},\ }\bibfield  {title} {\bibinfo {title} {Measurement-induced
+  entanglement and teleportation on a noisy quantum processor},\ }\href
+  {https://doi.org/10.1038/s41586-023-06505-7} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature (London)}\ }\textbf {\bibinfo {volume} {622}},\ \bibinfo
+  {pages} {481} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kamakari}\ \emph {et~al.}(2025)\citenamefont
+  {Kamakari}, \citenamefont {Sun}, \citenamefont {Li}, \citenamefont {Thio},
+  \citenamefont {Gujarati}, \citenamefont {Fisher}, \citenamefont {Motta},\
+  and\ \citenamefont {Minnich}}]{Kamakari2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Kamakari}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Sun}},
+  \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Li}}, \bibinfo {author}
+  {\bibfnamefont {J.~J.}\ \bibnamefont {Thio}}, \bibinfo {author}
+  {\bibfnamefont {T.~P.}\ \bibnamefont {Gujarati}}, \bibinfo {author}
+  {\bibfnamefont {M.~P.~A.}\ \bibnamefont {Fisher}}, \bibinfo {author}
+  {\bibfnamefont {M.}~\bibnamefont {Motta}},\ and\ \bibinfo {author}
+  {\bibfnamefont {A.~J.}\ \bibnamefont {Minnich}},\ }\bibfield  {title}
+  {\bibinfo {title} {Experimental demonstration of scalable cross-entropy
+  benchmarking to detect measurement-induced phase transitions on a
+  superconducting quantum processor},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.134.120401} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {134}},\
+  \bibinfo {pages} {120401} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Li}\ \emph {et~al.}(2018)\citenamefont {Li},
+  \citenamefont {Chen},\ and\ \citenamefont {Fisher}}]{Li2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Li}}, \bibinfo {author} {\bibfnamefont {X.}~\bibnamefont {Chen}},\ and\
+  \bibinfo {author} {\bibfnamefont {M.~P.~A.}\ \bibnamefont {Fisher}},\
+  }\bibfield  {title} {\bibinfo {title} {Quantum {Z}eno effect and the
+  many-body entanglement transition},\ }\href
+  {https://doi.org/10.1103/PhysRevB.98.205136} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {98}},\ \bibinfo
+  {pages} {205136} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Skinner}\ \emph {et~al.}(2019)\citenamefont
+  {Skinner}, \citenamefont {Ruhman},\ and\ \citenamefont
+  {Nahum}}]{Skinner2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Skinner}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ruhman}},\
+  and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Nahum}},\ }\bibfield
+   {title} {\bibinfo {title} {Measurement-induced phase transitions in the
+  dynamics of entanglement},\ }\href
+  {https://doi.org/10.1103/PhysRevX.9.031009} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume} {9}},\ \bibinfo {pages}
+  {031009} (\bibinfo {year} {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fisher}\ \emph {et~al.}(2023)\citenamefont {Fisher},
+  \citenamefont {Khemani}, \citenamefont {Nahum},\ and\ \citenamefont
+  {Vijay}}]{Fisher2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~P.~A.}\
+  \bibnamefont {Fisher}}, \bibinfo {author} {\bibfnamefont {V.}~\bibnamefont
+  {Khemani}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Nahum}},\
+  and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Vijay}},\ }\bibfield
+   {title} {\bibinfo {title} {Random quantum circuits},\ }\href
+  {https://doi.org/10.1146/annurev-conmatphys-031720-030658} {\bibfield
+  {journal} {\bibinfo  {journal} {Annu. Rev. Condens. Matter Phys.}\ }\textbf
+  {\bibinfo {volume} {14}},\ \bibinfo {pages} {335} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gullans}\ and\ \citenamefont
+  {Huse}(2020)}]{Gullans2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~J.}\ \bibnamefont
+  {Gullans}}\ and\ \bibinfo {author} {\bibfnamefont {D.~A.}\ \bibnamefont
+  {Huse}},\ }\bibfield  {title} {\bibinfo {title} {Dynamical purification phase
+  transition induced by quantum measurements},\ }\href
+  {https://doi.org/10.1103/PhysRevX.10.041020} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume} {10}},\ \bibinfo
+  {pages} {041020} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cotler}\ \emph {et~al.}(2023)\citenamefont {Cotler},
+  \citenamefont {Mark}, \citenamefont {Huang}, \citenamefont {Hern{\'a}ndez},
+  \citenamefont {Choi}, \citenamefont {Shaw}, \citenamefont {Endres},\ and\
+  \citenamefont {Choi}}]{Cotler2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~S.}\ \bibnamefont
+  {Cotler}}, \bibinfo {author} {\bibfnamefont {D.~K.}\ \bibnamefont {Mark}},
+  \bibinfo {author} {\bibfnamefont {H.-Y.}\ \bibnamefont {Huang}}, \bibinfo
+  {author} {\bibfnamefont {F.}~\bibnamefont {Hern{\'a}ndez}}, \bibinfo {author}
+  {\bibfnamefont {J.}~\bibnamefont {Choi}}, \bibinfo {author} {\bibfnamefont
+  {A.~L.}\ \bibnamefont {Shaw}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Endres}},\ and\ \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Choi}},\ }\bibfield  {title} {\bibinfo {title} {Emergent
+  quantum state designs from individual many-body wave functions},\ }\href
+  {https://doi.org/10.1103/PRXQuantum.4.010311} {\bibfield  {journal} {\bibinfo
+   {journal} {PRX Quantum}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo {pages}
+  {010311} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Choi}\ \emph {et~al.}(2023)\citenamefont {Choi},
+  \citenamefont {Shaw}, \citenamefont {Madjarov}, \citenamefont {Xie},
+  \citenamefont {Finkelstein}, \citenamefont {Covey}, \citenamefont {Cotler},
+  \citenamefont {Mark}, \citenamefont {Huang}, \citenamefont {Kale},
+  \citenamefont {Pichler}, \citenamefont {Brand{\~a}o}, \citenamefont {Choi},\
+  and\ \citenamefont {Endres}}]{Choi2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Choi}}, \bibinfo {author} {\bibfnamefont {A.~L.}\ \bibnamefont {Shaw}},
+  \bibinfo {author} {\bibfnamefont {I.~S.}\ \bibnamefont {Madjarov}}, \bibinfo
+  {author} {\bibfnamefont {X.}~\bibnamefont {Xie}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Finkelstein}}, \bibinfo {author}
+  {\bibfnamefont {J.~P.}\ \bibnamefont {Covey}}, \bibinfo {author}
+  {\bibfnamefont {J.~S.}\ \bibnamefont {Cotler}}, \bibinfo {author}
+  {\bibfnamefont {D.~K.}\ \bibnamefont {Mark}}, \bibinfo {author}
+  {\bibfnamefont {H.-Y.}\ \bibnamefont {Huang}}, \bibinfo {author}
+  {\bibfnamefont {A.}~\bibnamefont {Kale}}, \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Pichler}}, \bibinfo {author} {\bibfnamefont {F.~G. S.~L.}\
+  \bibnamefont {Brand{\~a}o}}, \bibinfo {author} {\bibfnamefont
+  {S.}~\bibnamefont {Choi}},\ and\ \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Endres}},\ }\bibfield  {title} {\bibinfo {title}
+  {Preparing random states and benchmarking with many-body quantum chaos},\
+  }\href {https://doi.org/10.1038/s41586-022-05442-1} {\bibfield  {journal}
+  {\bibinfo  {journal} {Nature (London)}\ }\textbf {\bibinfo {volume} {613}},\
+  \bibinfo {pages} {468} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ho}\ and\ \citenamefont {Choi}(2022)}]{HoChoi2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.~W.}\ \bibnamefont
+  {Ho}}\ and\ \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Choi}},\
+  }\bibfield  {title} {\bibinfo {title} {Exact emergent quantum state designs
+  from quantum chaotic dynamics},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.128.060601} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {128}},\
+  \bibinfo {pages} {060601} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Ippoliti}\ and\ \citenamefont
+  {Ho}(2023)}]{IppolitiHo2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Ippoliti}}\ and\ \bibinfo {author} {\bibfnamefont {W.~W.}\ \bibnamefont
+  {Ho}},\ }\bibfield  {title} {\bibinfo {title} {Dynamical purification and the
+  emergence of quantum state designs from the projected ensemble},\ }\href
+  {https://doi.org/10.1103/PRXQuantum.4.030322} {\bibfield  {journal} {\bibinfo
+   {journal} {PRX Quantum}\ }\textbf {\bibinfo {volume} {4}},\ \bibinfo {pages}
+  {030322} (\bibinfo {year} {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Li}\ \emph {et~al.}(2023)\citenamefont {Li},
+  \citenamefont {Zou}, \citenamefont {Glorioso}, \citenamefont {Altman},\ and\
+  \citenamefont {Fisher}}]{LiZou2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont
+  {Li}}, \bibinfo {author} {\bibfnamefont {Y.}~\bibnamefont {Zou}}, \bibinfo
+  {author} {\bibfnamefont {P.}~\bibnamefont {Glorioso}}, \bibinfo {author}
+  {\bibfnamefont {E.}~\bibnamefont {Altman}},\ and\ \bibinfo {author}
+  {\bibfnamefont {M.~P.~A.}\ \bibnamefont {Fisher}},\ }\bibfield  {title}
+  {\bibinfo {title} {Cross entropy benchmark for measurement-induced phase
+  transitions},\ }\href {https://doi.org/10.1103/PhysRevLett.130.220404}
+  {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf
+  {\bibinfo {volume} {130}},\ \bibinfo {pages} {220404} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Garratt}\ and\ \citenamefont
+  {Altman}(2024)}]{GarrattAltman2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~J.}\ \bibnamefont
+  {Garratt}}\ and\ \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {Altman}},\ }\bibfield  {title} {\bibinfo {title} {Probing postmeasurement
+  entanglement without postselection},\ }\href
+  {https://doi.org/10.1103/PRXQuantum.5.030311} {\bibfield  {journal} {\bibinfo
+   {journal} {PRX Quantum}\ }\textbf {\bibinfo {volume} {5}},\ \bibinfo {pages}
+  {030311} (\bibinfo {year} {2024})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Feng}\ \emph {et~al.}(2025)\citenamefont {Feng},
+  \citenamefont {C{\^o}t{\'e}}, \citenamefont {Kourtis},\ and\ \citenamefont
+  {Skinner}}]{Feng2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Feng}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {C{\^o}t{\'e}}},
+  \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Kourtis}},\ and\ \bibinfo
+  {author} {\bibfnamefont {B.}~\bibnamefont {Skinner}},\ }\href@noop {}
+  {\bibinfo {title} {Postselection-free experimental observation of the
+  measurement-induced phase transition in circuits with universal gates}}
+  (\bibinfo {year} {2025}),\ \Eprint {https://arxiv.org/abs/2502.01735}
+  {arXiv:2502.01735} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhang}\ \emph {et~al.}(2024)\citenamefont {Zhang},
+  \citenamefont {Xu}, \citenamefont {Chen},\ and\ \citenamefont
+  {Zhuang}}]{Zhang2025HDT}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Zhang}}, \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Xu}}, \bibinfo
+  {author} {\bibfnamefont {X.}~\bibnamefont {Chen}},\ and\ \bibinfo {author}
+  {\bibfnamefont {Q.}~\bibnamefont {Zhuang}},\ }\href@noop {} {\bibinfo {title}
+  {Holographic deep thermalization: theory and experimentation}} (\bibinfo
+  {year} {2024}),\ \Eprint {https://arxiv.org/abs/2411.03587}
+  {arXiv:2411.03587} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {O'Donovan}\ \emph {et~al.}(2026)\citenamefont
+  {O'Donovan}, \citenamefont {Dowling}, \citenamefont {Modi},\ and\
+  \citenamefont {Mitchison}}]{ODonovan2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {O'Donovan}}, \bibinfo {author} {\bibfnamefont {N.}~\bibnamefont {Dowling}},
+  \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Modi}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.~T.}\ \bibnamefont {Mitchison}},\ }\bibfield
+  {title} {\bibinfo {title} {Diagnosing chaos with projected ensembles of
+  process tensors},\ }\href {https://doi.org/10.1103/fgc4-hgk1} {\bibfield
+  {journal} {\bibinfo  {journal} {PRX Quantum}\ }\textbf {\bibinfo {volume}
+  {7}},\ \bibinfo {pages} {020322} (\bibinfo {year} {2026})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Srinivas}(1978)}]{Srinivas1978}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.~D.}\ \bibnamefont
+  {Srinivas}},\ }\bibfield  {title} {\bibinfo {title} {Quantum generalization
+  of {K}olmogorov entropy},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Math. Phys.}\ }\textbf {\bibinfo {volume} {19}},\ \bibinfo
+  {pages} {1952} (\bibinfo {year} {1978})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Beck}\ and\ \citenamefont
+  {Graudenz}(1992)}]{BeckGraudenz1992}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {C.}~\bibnamefont
+  {Beck}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Graudenz}},\ }\bibfield  {title} {\bibinfo {title} {Symbolic dynamics of
+  successive quantum-mechanical measurements},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume}
+  {46}},\ \bibinfo {pages} {6265} (\bibinfo {year} {1992})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Alicki}\ and\ \citenamefont
+  {Fannes}(1994)}]{AlickiFannes1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Alicki}}\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Fannes}},\ }\bibfield  {title} {\bibinfo {title} {Defining quantum dynamical
+  entropy},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Lett.
+  Math. Phys.}\ }\textbf {\bibinfo {volume} {32}},\ \bibinfo {pages} {75}
+  (\bibinfo {year} {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {S{\l}omczy{\'n}ski}\ and\ \citenamefont
+  {Szczepanek}(2017)}]{SlomczynskiSzczepanek2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {S{\l}omczy{\'n}ski}}\ and\ \bibinfo {author} {\bibfnamefont
+  {A.}~\bibnamefont {Szczepanek}},\ }\bibfield  {title} {\bibinfo {title}
+  {Quantum dynamical entropy, chaotic unitaries and complex {H}adamard
+  matrices},\ }\href {https://doi.org/10.1109/TIT.2017.2751507} {\bibfield
+  {journal} {\bibinfo  {journal} {IEEE Trans. Inf. Theory}\ }\textbf {\bibinfo
+  {volume} {63}},\ \bibinfo {pages} {7821} (\bibinfo {year}
+  {2017})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Crutchfield}\ and\ \citenamefont
+  {Wiesner}(2008)}]{CrutchfieldWiesner2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.~P.}\ \bibnamefont
+  {Crutchfield}}\ and\ \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont
+  {Wiesner}},\ }\bibfield  {title} {\bibinfo {title} {Intrinsic quantum
+  computation},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {Phys. Lett. A}\ }\textbf {\bibinfo {volume} {372}},\ \bibinfo {pages} {375}
+  (\bibinfo {year} {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Venegas-Li}\ \emph {et~al.}(2020)\citenamefont
+  {Venegas-Li}, \citenamefont {Jurgens},\ and\ \citenamefont
+  {Crutchfield}}]{VenegasLi2020}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~E.}\ \bibnamefont
+  {Venegas-Li}}, \bibinfo {author} {\bibfnamefont {A.~M.}\ \bibnamefont
+  {Jurgens}},\ and\ \bibinfo {author} {\bibfnamefont {J.~P.}\ \bibnamefont
+  {Crutchfield}},\ }\bibfield  {title} {\bibinfo {title} {Measurement-induced
+  randomness and structure in controlled qubit processes},\ }\href
+  {https://doi.org/10.1103/PhysRevE.102.040102} {\bibfield  {journal} {\bibinfo
+   {journal} {Phys. Rev. E}\ }\textbf {\bibinfo {volume} {102}},\ \bibinfo
+  {pages} {040102} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Cao}(2026)}]{Cao2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {X.}~\bibnamefont
+  {Cao}},\ }\bibfield  {title} {\bibinfo {title} {Planckian bound on quantum
+  dynamical entropy},\ }\href {https://doi.org/10.1103/wd91-v58h} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {137}},\ \bibinfo {pages} {030402} (\bibinfo {year}
+  {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Zhang}\ and\ \citenamefont
+  {Zhuang}(2025)}]{ZhangZhuang2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Zhang}}\ and\ \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Zhuang}},\
+  }\href@noop {} {\bibinfo {title} {Anticoncentrated $n$-bit distribution from
+  $\log(n)$ qubits}} (\bibinfo {year} {2025}),\ \Eprint
+  {https://arxiv.org/abs/2511.05433} {arXiv:2511.05433} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Boixo}\ \emph {et~al.}(2018)\citenamefont {Boixo},
+  \citenamefont {Isakov}, \citenamefont {Smelyanskiy}, \citenamefont {Babbush},
+  \citenamefont {Ding}, \citenamefont {Jiang}, \citenamefont {Bremner},
+  \citenamefont {Martinis},\ and\ \citenamefont {Neven}}]{Boixo2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Boixo}}, \bibinfo {author} {\bibfnamefont {S.~V.}\ \bibnamefont {Isakov}},
+  \bibinfo {author} {\bibfnamefont {V.~N.}\ \bibnamefont {Smelyanskiy}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Babbush}}, \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Ding}}, \bibinfo {author}
+  {\bibfnamefont {Z.}~\bibnamefont {Jiang}}, \bibinfo {author} {\bibfnamefont
+  {M.~J.}\ \bibnamefont {Bremner}}, \bibinfo {author} {\bibfnamefont {J.~M.}\
+  \bibnamefont {Martinis}},\ and\ \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Neven}},\ }\bibfield  {title} {\bibinfo {title}
+  {Characterizing quantum supremacy in near-term devices},\ }\href
+  {https://doi.org/10.1038/s41567-018-0124-x} {\bibfield  {journal} {\bibinfo
+  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo {pages}
+  {595} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Arute}\ \emph {et~al.}(2019)\citenamefont {Arute}
+  \emph {et~al.}}]{Arute2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Arute}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {Quantum
+  supremacy using a programmable superconducting processor},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nature (London)}\ }\textbf
+  {\bibinfo {volume} {574}},\ \bibinfo {pages} {505} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lami}(2026)}]{Lami2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
+  {Lami}},\ }\href@noop {} {\bibinfo {title} {Fermionic {P}orter-{T}homas
+  statistics and their emergence in random matchgate circuits}} (\bibinfo
+  {year} {2026}),\ \Eprint {https://arxiv.org/abs/2611.05479}
+  {arXiv:2611.05479} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Valiant}(2002)}]{Valiant2002}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.~G.}\ \bibnamefont
+  {Valiant}},\ }\bibfield  {title} {\bibinfo {title} {Quantum circuits that can
+  be simulated classically in polynomial time},\ }\href@noop {} {\bibfield
+  {journal} {\bibinfo  {journal} {SIAM J. Comput.}\ }\textbf {\bibinfo {volume}
+  {31}},\ \bibinfo {pages} {1229} (\bibinfo {year} {2002})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Terhal}\ and\ \citenamefont
+  {DiVincenzo}(2002)}]{TerhalDiVincenzo2002}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.~M.}\ \bibnamefont
+  {Terhal}}\ and\ \bibinfo {author} {\bibfnamefont {D.~P.}\ \bibnamefont
+  {DiVincenzo}},\ }\bibfield  {title} {\bibinfo {title} {Classical simulation
+  of noninteracting-fermion quantum circuits},\ }\href
+  {https://doi.org/10.1103/PhysRevA.65.032325} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume} {65}},\ \bibinfo
+  {pages} {032325} (\bibinfo {year} {2002})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jozsa}\ and\ \citenamefont
+  {Miyake}(2008)}]{JozsaMiyake2008}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Jozsa}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Miyake}},\
+  }\bibfield  {title} {\bibinfo {title} {Matchgates and classical simulation of
+  quantum circuits},\ }\href {https://doi.org/10.1098/rspa.2008.0189}
+  {\bibfield  {journal} {\bibinfo  {journal} {Proc. R. Soc. A}\ }\textbf
+  {\bibinfo {volume} {464}},\ \bibinfo {pages} {3089} (\bibinfo {year}
+  {2008})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Bravyi}(2005)}]{Bravyi2005}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Bravyi}},\ }\bibfield  {title} {\bibinfo {title} {Lagrangian representation
+  for fermionic linear optics},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+   {journal} {Quantum Inf. Comput.}\ }\textbf {\bibinfo {volume} {5}},\
+  \bibinfo {pages} {216} (\bibinfo {year} {2005})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sachdev}\ and\ \citenamefont
+  {Ye}(1993)}]{SachdevYe1993}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Sachdev}}\ and\ \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Ye}},\
+  }\bibfield  {title} {\bibinfo {title} {Gapless spin-fluid ground state in a
+  random quantum {H}eisenberg magnet},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {70}},\
+  \bibinfo {pages} {3339} (\bibinfo {year} {1993})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Kitaev}(2015)}]{Kitaev2015}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kitaev}},\ }\href@noop {} {\bibinfo {title} {A simple model of quantum
+  holography}} (\bibinfo {year} {2015}),\ \bibinfo {note} {talks at the Kavli
+  Institute for Theoretical Physics, Santa Barbara}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maldacena}\ and\ \citenamefont
+  {Stanford}(2016)}]{MaldacenaStanford2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Maldacena}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Stanford}},\ }\bibfield  {title} {\bibinfo {title} {Remarks on the
+  {S}achdev-{Y}e-{K}itaev model},\ }\href
+  {https://doi.org/10.1103/PhysRevD.94.106002} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume} {94}},\ \bibinfo
+  {pages} {106002} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Jones}(1990)}]{Jones1990}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {K.~R.~W.}\
+  \bibnamefont {Jones}},\ }\bibfield  {title} {\bibinfo {title} {Entropy of
+  random quantum states},\ }\href@noop {} {\bibfield  {journal} {\bibinfo
+  {journal} {J. Phys. A}\ }\textbf {\bibinfo {volume} {23}},\ \bibinfo {pages}
+  {L1247} (\bibinfo {year} {1990})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Harrow}\ and\ \citenamefont
+  {Low}(2009)}]{HarrowLow2009}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~W.}\ \bibnamefont
+  {Harrow}}\ and\ \bibinfo {author} {\bibfnamefont {R.~A.}\ \bibnamefont
+  {Low}},\ }\bibfield  {title} {\bibinfo {title} {Random quantum circuits are
+  approximate 2-designs},\ }\href {https://doi.org/10.1007/s00220-009-0873-6}
+  {\bibfield  {journal} {\bibinfo  {journal} {Commun. Math. Phys.}\ }\textbf
+  {\bibinfo {volume} {291}},\ \bibinfo {pages} {257} (\bibinfo {year}
+  {2009})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Brand{\~a}o}\ \emph {et~al.}(2016)\citenamefont
+  {Brand{\~a}o}, \citenamefont {Harrow},\ and\ \citenamefont
+  {Horodecki}}]{Brandao2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.~G. S.~L.}\
+  \bibnamefont {Brand{\~a}o}}, \bibinfo {author} {\bibfnamefont {A.~W.}\
+  \bibnamefont {Harrow}},\ and\ \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Horodecki}},\ }\bibfield  {title} {\bibinfo {title} {Local
+  random quantum circuits are approximate polynomial-designs},\ }\href
+  {https://doi.org/10.1007/s00220-016-2706-8} {\bibfield  {journal} {\bibinfo
+  {journal} {Commun. Math. Phys.}\ }\textbf {\bibinfo {volume} {346}},\
+  \bibinfo {pages} {397} (\bibinfo {year} {2016})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hunter-Jones}(2019)}]{HunterJones2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {N.}~\bibnamefont
+  {Hunter-Jones}},\ }\href@noop {} {\bibinfo {title} {Unitary designs from
+  statistical mechanics in random quantum circuits}} (\bibinfo {year} {2019}),\
+  \Eprint {https://arxiv.org/abs/1905.12053} {arXiv:1905.12053} \BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Schuster}\ \emph {et~al.}(2025)\citenamefont
+  {Schuster}, \citenamefont {Haferkamp},\ and\ \citenamefont
+  {Huang}}]{Schuster2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Schuster}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Haferkamp}},\ and\ \bibinfo {author} {\bibfnamefont {H.-Y.}\ \bibnamefont
+  {Huang}},\ }\bibfield  {title} {\bibinfo {title} {Random unitaries in
+  extremely low depth},\ }\href {https://doi.org/10.1126/science.adv8590}
+  {\bibfield  {journal} {\bibinfo  {journal} {Science}\ }\textbf {\bibinfo
+  {volume} {389}},\ \bibinfo {pages} {92} (\bibinfo {year} {2025})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Misra}\ and\ \citenamefont
+  {Sudarshan}(1977)}]{MisraSudarshan1977}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {B.}~\bibnamefont
+  {Misra}}\ and\ \bibinfo {author} {\bibfnamefont {E.~C.~G.}\ \bibnamefont
+  {Sudarshan}},\ }\bibfield  {title} {\bibinfo {title} {The {Z}eno's paradox in
+  quantum theory},\ }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal}
+  {J. Math. Phys.}\ }\textbf {\bibinfo {volume} {18}},\ \bibinfo {pages} {756}
+  (\bibinfo {year} {1977})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Itano}\ \emph {et~al.}(1990)\citenamefont {Itano},
+  \citenamefont {Heinzen}, \citenamefont {Bollinger},\ and\ \citenamefont
+  {Wineland}}]{Itano1990}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.~M.}\ \bibnamefont
+  {Itano}}, \bibinfo {author} {\bibfnamefont {D.~J.}\ \bibnamefont {Heinzen}},
+  \bibinfo {author} {\bibfnamefont {J.~J.}\ \bibnamefont {Bollinger}},\ and\
+  \bibinfo {author} {\bibfnamefont {D.~J.}\ \bibnamefont {Wineland}},\
+  }\bibfield  {title} {\bibinfo {title} {Quantum {Z}eno effect},\ }\href@noop
+  {} {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. A}\ }\textbf
+  {\bibinfo {volume} {41}},\ \bibinfo {pages} {2295} (\bibinfo {year}
+  {1990})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Feng}\ and\ \citenamefont
+  {Zhuang}(2026)}]{FengZhuang2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.-J.}\ \bibnamefont
+  {Feng}}\ and\ \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont {Zhuang}},\
+  }\bibfield  {title} {\bibinfo {title} {Many-body anti-{Z}eno thermalization
+  and {Z}eno determinism in monitored {H}amiltonian dynamics},\ }\href
+  {https://doi.org/10.1103/py19-84k9} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {136}},\ \bibinfo
+  {pages} {080602} (\bibinfo {year} {2026})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Larkin}\ and\ \citenamefont
+  {Ovchinnikov}(1969)}]{LarkinOvchinnikov1969}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~I.}\ \bibnamefont
+  {Larkin}}\ and\ \bibinfo {author} {\bibfnamefont {Y.~N.}\ \bibnamefont
+  {Ovchinnikov}},\ }\bibfield  {title} {\bibinfo {title} {Quasiclassical method
+  in the theory of superconductivity},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {Sov. Phys. JETP}\ }\textbf {\bibinfo {volume} {28}},\
+  \bibinfo {pages} {1200} (\bibinfo {year} {1969})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Shenker}\ and\ \citenamefont
+  {Stanford}(2014)}]{ShenkerStanford2014}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.~H.}\ \bibnamefont
+  {Shenker}}\ and\ \bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Stanford}},\ }\bibfield  {title} {\bibinfo {title} {Black holes and the
+  butterfly effect},\ }\href {https://doi.org/10.1007/JHEP03(2014)067}
+  {\bibfield  {journal} {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf
+  {\bibinfo {volume} {2014}}\bibinfo  {number} { (03)},\ \bibinfo {pages}
+  {067}}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Maldacena}\ \emph {et~al.}(2016)\citenamefont
+  {Maldacena}, \citenamefont {Shenker},\ and\ \citenamefont
+  {Stanford}}]{MaldacenaShenkerStanford2016}%
+  \BibitemOpen
+\bibfield  {number} {  }\bibfield  {author} {\bibinfo {author} {\bibfnamefont
+  {J.}~\bibnamefont {Maldacena}}, \bibinfo {author} {\bibfnamefont {S.~H.}\
+  \bibnamefont {Shenker}},\ and\ \bibinfo {author} {\bibfnamefont
+  {D.}~\bibnamefont {Stanford}},\ }\bibfield  {title} {\bibinfo {title} {A
+  bound on chaos},\ }\href {https://doi.org/10.1007/JHEP08(2016)106} {\bibfield
+   {journal} {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo
+  {volume} {2016}}\bibinfo  {number} { (08)},\ \bibinfo {pages}
+  {106}}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dressel}\ \emph {et~al.}(2018)\citenamefont
+  {Dressel}, \citenamefont {Gonz{\'a}lez~Alonso}, \citenamefont {Waegell},\
+  and\ \citenamefont {Yunger~Halpern}}]{Dressel2018}%
+  \BibitemOpen
+\bibfield  {number} {  }\bibfield  {author} {\bibinfo {author} {\bibfnamefont
+  {J.}~\bibnamefont {Dressel}}, \bibinfo {author} {\bibfnamefont {J.~R.}\
+  \bibnamefont {Gonz{\'a}lez~Alonso}}, \bibinfo {author} {\bibfnamefont
+  {M.}~\bibnamefont {Waegell}},\ and\ \bibinfo {author} {\bibfnamefont
+  {N.}~\bibnamefont {Yunger~Halpern}},\ }\bibfield  {title} {\bibinfo {title}
+  {Strengthening weak measurements of qubit out-of-time-order correlators},\
+  }\href@noop {} {\bibfield  {journal} {\bibinfo  {journal} {Phys. Rev. A}\
+  }\textbf {\bibinfo {volume} {98}},\ \bibinfo {pages} {012132} (\bibinfo
+  {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Lucas}\ \emph {et~al.}(2023)\citenamefont {Lucas},
+  \citenamefont {Piroli}, \citenamefont {De~Nardis},\ and\ \citenamefont
+  {De~Luca}}]{Lucas2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Lucas}}, \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Piroli}},
+  \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {De~Nardis}},\ and\
+  \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {De~Luca}},\ }\bibfield
+  {title} {\bibinfo {title} {Generalized deep thermalization for free
+  fermions},\ }\href {https://doi.org/10.1103/PhysRevA.107.032215} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. A}\ }\textbf {\bibinfo {volume}
+  {107}},\ \bibinfo {pages} {032215} (\bibinfo {year} {2023})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Bejan}\ \emph {et~al.}(2025)\citenamefont {Bejan},
+  \citenamefont {B{\'e}ri},\ and\ \citenamefont {McGinley}}]{Bejan2024}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {M.}~\bibnamefont
+  {Bejan}}, \bibinfo {author} {\bibfnamefont {B.}~\bibnamefont {B{\'e}ri}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {McGinley}},\
+  }\bibfield  {title} {\bibinfo {title} {Matchgate circuits deeply
+  thermalize},\ }\href {https://doi.org/10.1103/v8kp-39ry} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo
+  {volume} {135}},\ \bibinfo {pages} {020401} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Fidkowski}\ and\ \citenamefont
+  {Kitaev}(2011)}]{FidkowskiKitaev2011}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {L.}~\bibnamefont
+  {Fidkowski}}\ and\ \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont
+  {Kitaev}},\ }\bibfield  {title} {\bibinfo {title} {Topological phases of
+  fermions in one dimension},\ }\href
+  {https://doi.org/10.1103/PhysRevB.83.075103} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {83}},\ \bibinfo
+  {pages} {075103} (\bibinfo {year} {2011})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {You}\ \emph {et~al.}(2017)\citenamefont {You},
+  \citenamefont {Ludwig},\ and\ \citenamefont {Xu}}]{YouLudwigXu2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Y.-Z.}\ \bibnamefont
+  {You}}, \bibinfo {author} {\bibfnamefont {A.~W.~W.}\ \bibnamefont {Ludwig}},\
+  and\ \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Xu}},\ }\bibfield
+  {title} {\bibinfo {title} {Sachdev-{Y}e-{K}itaev model and thermalization on
+  the boundary of many-body localized fermionic symmetry-protected topological
+  states},\ }\href {https://doi.org/10.1103/PhysRevB.95.115150} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume}
+  {95}},\ \bibinfo {pages} {115150} (\bibinfo {year} {2017})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Garc{\'i}a-Garc{\'i}a}\ and\ \citenamefont
+  {Verbaarschot}(2016)}]{GarciaGarcia2016}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~M.}\ \bibnamefont
+  {Garc{\'i}a-Garc{\'i}a}}\ and\ \bibinfo {author} {\bibfnamefont {J.~J.~M.}\
+  \bibnamefont {Verbaarschot}},\ }\bibfield  {title} {\bibinfo {title}
+  {Spectral and thermodynamic properties of the {S}achdev-{Y}e-{K}itaev
+  model},\ }\href {https://doi.org/10.1103/PhysRevD.94.126010} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. D}\ }\textbf {\bibinfo {volume}
+  {94}},\ \bibinfo {pages} {126010} (\bibinfo {year} {2016})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Kanazawa}\ and\ \citenamefont
+  {Wettig}(2017)}]{KanazawaWettig2017}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Kanazawa}}\ and\ \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont
+  {Wettig}},\ }\bibfield  {title} {\bibinfo {title} {Complete random matrix
+  classification of {SYK} models with $\mathcal{N}=0$, $1$ and $2$
+  supersymmetry},\ }\href {https://doi.org/10.1007/JHEP09(2017)050} {\bibfield
+  {journal} {\bibinfo  {journal} {J. High Energy Phys.}\ }\textbf {\bibinfo
+  {volume} {2017}}\bibinfo  {number} { (09)},\ \bibinfo {pages}
+  {050}}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Sun}\ and\ \citenamefont {Ye}(2020)}]{SunYe2020}%
+  \BibitemOpen
+\bibfield  {number} {  }\bibfield  {author} {\bibinfo {author} {\bibfnamefont
+  {F.}~\bibnamefont {Sun}}\ and\ \bibinfo {author} {\bibfnamefont
+  {J.}~\bibnamefont {Ye}},\ }\bibfield  {title} {\bibinfo {title} {Periodic
+  table of the ordinary and supersymmetric {S}achdev-{Y}e-{K}itaev models},\
+  }\href {https://doi.org/10.1103/PhysRevLett.124.244101} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {124}},\
+  \bibinfo {pages} {244101} (\bibinfo {year} {2020})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Mundada}\ \emph {et~al.}(2019)\citenamefont
+  {Mundada}, \citenamefont {Zhang}, \citenamefont {Hazard},\ and\ \citenamefont
+  {Houck}}]{Mundada2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {P.}~\bibnamefont
+  {Mundada}}, \bibinfo {author} {\bibfnamefont {G.}~\bibnamefont {Zhang}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Hazard}},\ and\ \bibinfo
+  {author} {\bibfnamefont {A.}~\bibnamefont {Houck}},\ }\bibfield  {title}
+  {\bibinfo {title} {Suppression of qubit crosstalk in a tunable coupling
+  superconducting circuit},\ }\href
+  {https://doi.org/10.1103/PhysRevApplied.12.054023} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Applied}\ }\textbf {\bibinfo {volume}
+  {12}},\ \bibinfo {pages} {054023} (\bibinfo {year} {2019})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Helsen}\ \emph {et~al.}(2022)\citenamefont {Helsen},
+  \citenamefont {Nezami}, \citenamefont {Reagor},\ and\ \citenamefont
+  {Walter}}]{Helsen2022}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {J.}~\bibnamefont
+  {Helsen}}, \bibinfo {author} {\bibfnamefont {S.}~\bibnamefont {Nezami}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Reagor}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.}~\bibnamefont {Walter}},\ }\bibfield  {title}
+  {\bibinfo {title} {Matchgate benchmarking: Scalable benchmarking of a
+  continuous family of many-qubit gates},\ }\href
+  {https://doi.org/10.22331/q-2022-02-21-657} {\bibfield  {journal} {\bibinfo
+  {journal} {Quantum}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo {pages}
+  {657} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hothem}\ \emph {et~al.}(2025)\citenamefont {Hothem},
+  \citenamefont {Hines}, \citenamefont {Baldwin}, \citenamefont {Gresh},
+  \citenamefont {Blume-Kohout} \emph {et~al.}}]{Hothem2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Hothem}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Hines}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Baldwin}}, \bibinfo
+  {author} {\bibfnamefont {D.}~\bibnamefont {Gresh}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Blume-Kohout}}, \emph {et~al.},\ }\bibfield
+   {title} {\bibinfo {title} {Measuring error rates of mid-circuit
+  measurements},\ }\href {https://doi.org/10.1038/s41467-025-60923-x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo
+  {volume} {16}},\ \bibinfo {pages} {5761} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Liu}\ and\ \citenamefont
+  {Zhang}(2026)}]{LiuZhang2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.}~\bibnamefont
+  {Liu}}\ and\ \bibinfo {author} {\bibfnamefont {P.}~\bibnamefont {Zhang}},\
+  }\href@noop {} {\bibinfo {title} {Emergence of the {S}crooge ensemble in the
+  {S}achdev-{Y}e-{K}itaev model}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2607.04864} {arXiv:2607.04864} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Huang}\ \emph {et~al.}(2026)\citenamefont {Huang},
+  \citenamefont {Mok}, \citenamefont {Haug},\ and\ \citenamefont
+  {Ho}}]{Huang2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Q.~C.}\ \bibnamefont
+  {Huang}}, \bibinfo {author} {\bibfnamefont {W.-K.}\ \bibnamefont {Mok}},
+  \bibinfo {author} {\bibfnamefont {T.}~\bibnamefont {Haug}},\ and\ \bibinfo
+  {author} {\bibfnamefont {W.~W.}\ \bibnamefont {Ho}},\ }\href@noop {}
+  {\bibinfo {title} {Emergent universality in {K}raus maps of quantum chaotic
+  many-body dynamics}} (\bibinfo {year} {2026}),\ \Eprint
+  {https://arxiv.org/abs/2609.12689} {arXiv:2609.12689} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {S{\l}omczy{\'n}ski}\ and\ \citenamefont
+  {{\.Z}yczkowski}(1994)}]{SlomczynskiZyczkowski1994}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {W.}~\bibnamefont
+  {S{\l}omczy{\'n}ski}}\ and\ \bibinfo {author} {\bibfnamefont
+  {K.}~\bibnamefont {{\.Z}yczkowski}},\ }\bibfield  {title} {\bibinfo {title}
+  {Quantum chaos: An entropy approach},\ }\href@noop {} {\bibfield  {journal}
+  {\bibinfo  {journal} {J. Math. Phys.}\ }\textbf {\bibinfo {volume} {35}},\
+  \bibinfo {pages} {5674} (\bibinfo {year} {1994})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Schultz}\ \emph {et~al.}(2025)\citenamefont
+  {Schultz}, \citenamefont {Furuya},\ and\ \citenamefont {Nie}}]{Schultz2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {E.~D.}\ \bibnamefont
+  {Schultz}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Furuya}},\
+  and\ \bibinfo {author} {\bibfnamefont {L.}~\bibnamefont {Nie}},\ }\href
+  {https://doi.org/10.1103/5slc-qj5n} {\bibinfo {title} {Symmetry properties of
+  quantum dynamical entropy}} (\bibinfo {year} {2025}),\ \Eprint
+  {https://arxiv.org/abs/2502.04442} {arXiv:2502.04442} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Gopalakrishnan}\ \emph {et~al.}(2026)\citenamefont
+  {Gopalakrishnan}, \citenamefont {McCulloch},\ and\ \citenamefont
+  {Vasseur}}]{Gopalakrishnan2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Gopalakrishnan}}, \bibinfo {author} {\bibfnamefont {E.}~\bibnamefont
+  {McCulloch}},\ and\ \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont
+  {Vasseur}},\ }\bibfield  {title} {\bibinfo {title} {Monitored fluctuating
+  hydrodynamics},\ }\href {https://doi.org/10.1103/295c-lj1w} {\bibfield
+  {journal} {\bibinfo  {journal} {Phys. Rev. X}\ }\textbf {\bibinfo {volume}
+  {16}},\ \bibinfo {pages} {011024} (\bibinfo {year} {2026})}\BibitemShut
+  {NoStop}%
+\bibitem [{\citenamefont {Sun}\ \emph {et~al.}(2025)\citenamefont {Sun},
+  \citenamefont {Ballar~Trigueros}, \citenamefont {Tang},\ and\ \citenamefont
+  {Heyl}}]{Sun2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {Z.-H.}\ \bibnamefont
+  {Sun}}, \bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Ballar~Trigueros}}, \bibinfo {author} {\bibfnamefont {Q.}~\bibnamefont
+  {Tang}},\ and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Heyl}},\
+  }\bibfield  {title} {\bibinfo {title} {Probing prethermal nonergodicity
+  through measurement outcomes of monitored quantum dynamics},\ }\href
+  {https://doi.org/10.1103/v4xv-74s7} {\bibfield  {journal} {\bibinfo
+  {journal} {Phys. Rev. B}\ }\textbf {\bibinfo {volume} {112}},\ \bibinfo
+  {pages} {L180306} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Aditya}\ \emph {et~al.}(2026)\citenamefont {Aditya},
+  \citenamefont {Chahine},\ and\ \citenamefont {Buchhold}}]{Aditya2026}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Aditya}}, \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Chahine}},\
+  and\ \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Buchhold}},\
+  }\href@noop {} {\bibinfo {title} {Hydrodynamics of measurement records}}
+  (\bibinfo {year} {2026}),\ \Eprint {https://arxiv.org/abs/2612.00186}
+  {arXiv:2612.00186} \BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Dehghani}\ \emph {et~al.}(2023)\citenamefont
+  {Dehghani}, \citenamefont {Lavasani}, \citenamefont {Hafezi},\ and\
+  \citenamefont {Gullans}}]{Dehghani2023}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {H.}~\bibnamefont
+  {Dehghani}}, \bibinfo {author} {\bibfnamefont {A.}~\bibnamefont {Lavasani}},
+  \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Hafezi}},\ and\ \bibinfo
+  {author} {\bibfnamefont {M.~J.}\ \bibnamefont {Gullans}},\ }\bibfield
+  {title} {\bibinfo {title} {Neural-network decoders for measurement induced
+  phase transitions},\ }\href {https://doi.org/10.1038/s41467-023-37902-1}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo
+  {volume} {14}},\ \bibinfo {pages} {2918} (\bibinfo {year}
+  {2023})}\BibitemShut {NoStop}%
+\end{thebibliography}%

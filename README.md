@@ -1,6 +1,7 @@
 # Free and chaotic dynamics in the measurement record of a quantum processor
 
-Reproducibility package for the paper by D. Škrgić and D. Stojkovic (University at Buffalo).
+Reproducibility package for the paper by Dino Škrgić (University at Buffalo), Dado Škrgić (University of Zagreb) and
+Dejan Stojkovic (University at Buffalo).
 It holds the manuscript source, every script and data file behind the numbers and figures, the raw records of the
 IBM Quantum (ibm_kingston) runs, and Lean 4 proofs of the exact algebra.
 
@@ -8,7 +9,8 @@ IBM Quantum (ibm_kingston) runs, and Lean 4 proofs of the exact algebra.
 | Folder | Contents |
 |---|---|
 | `paper/` | `record.tex`, `refs.bib`, figures (`figs/`), `make_fig3.py` (Fig. 3) |
-| `v6/code/` | Fixed-dynamics simulations (`e1_floquet.py`: fixed Haar brickwork; `e3_fixed_match.py`, `e3b_fixed_match_longtime.py`: fixed matchgate brickwork), hardware analysis (`hw_A_corr.py`, `hw_C_visits.py`), `make_figures_v6.py` (Figs. 1, 2, 4, 5, 6; writes `v6/data/figure_numbers.json`) |
+| `v6/code/` | Fixed-dynamics simulations (`e1_floquet.py`: fixed Haar brickwork; `e3_fixed_match.py`, `e3b_fixed_match_longtime.py`: fixed matchgate brickwork), hardware analysis (`hw_A_corr.py`, `hw_C_visits.py`), `make_figures_v6.py` (Figs. 1, 2, 4, 5, 6, 7; writes `v6/data/figure_numbers.json`); `ring_check_independent.py` (dense check of the ring circuits, own code) |
+| `contrib/` | Gate-by-gate state-vector simulator for fixed Haar brickwork circuits at n = 14 to 18, the one-step prediction per circuit, the end-gate model, ring circuits and the matchgate two-point sum (Sec. IV B, Sec. V, App. F). See `contrib/README.md`; `python contrib/validate.py` runs its nine checks. The per-step raw trajectories (about 100 MB) are not included and are regenerated with `--raw` |
 | `v6/data/` | Outputs of the fixed-dynamics runs (jsonl, one line per circuit) and of the hardware analysis |
 | `code/core/`, `code/prxq/` | Monitored SYK/GUE/free-fermion toolkit and the scripts for the random-circuit theorem, Beta law, finite-dt (OTOC) correction, symmetry, sum rule and noise analysis |
 | `code/checks/` | Independent brute-force checks that share no code with the rest |
@@ -24,7 +26,7 @@ theorem and Beta law, Hamiltonians at long dt, one-step OTOC formula, free-fermi
 symmetry under noise, two-point sum rule, fresh-step control, matchgate depth, noisy estimator).
 
 ## Figures and numbers
-    python v6/code/make_figures_v6.py            # Figs. 1, 2, 4, 5, 6 and v6/data/figure_numbers.json
+    python v6/code/make_figures_v6.py            # Figs. 1, 2, 4, 5, 6, 7 and v6/data/figure_numbers.json
     python paper/make_fig3.py                    # Fig. 3
     python -I v6/code/hw_A_corr.py . v6/data/hw_A_corr.json   # experiment A: correlators, readout fit, ZZ control
     python -I v6/code/hw_C_visits.py .                        # experiment C: record fidelity per visit

@@ -47,6 +47,22 @@ def law_data():
                 D = 2**(r['N']//2); V = r['V_over_eta2pred']*2/(D+2); d[(r['model'], D//2)].append((V, r['I2ln2_over_V']*V/(2*np.log(2))))
     for r in jl(os.path.join(D5, 'out_r9_law_dt2_free.jsonl')): d[('free', r['m'])].append((r['V'], r['I']))
     return d
+
+# ---------------------------------------------------------------- gate-by-gate simulations (contrib/), n up to 18, open chain and ring
+CD = os.path.join(ROOT, 'contrib', 'data')
+def cjl(name): return jl(os.path.join(CD, name)) if os.path.exists(os.path.join(CD, name)) else []
+OPEN = collections.defaultdict(dict); RING = collections.defaultdict(dict)   # (n, L) -> seed -> (V(D+1), statistical error)
+for r in cjl('fixed_haar_gatewise_small_n_2026-12-09.jsonl') + cjl('fixed_haar_gatewise_2026-12-09.jsonl'): OPEN[(r['n'], r['L'])][r['seed']] = (r['V_ratio'], r['V_err'])
+for r in cjl('ring_haar_2026-12-09.jsonl'): RING[(r['n'], r['L'])][r['seed']] = (r['V_ratio'], r['V_err'])
+BYPOS = {(r['n'], r['L'], r['seed']): r for r in cjl('by_position.jsonl') if r.get('dtype', 'c128') == 'c128' or r['n'] == 18}
+def symlog_v(ax, lin, top):
+    ax.set_yscale('symlog', linthresh=lin, linscale=0.9)
+    ticks = [-0.02, -0.01, 0, 0.01, 0.02] if lin <= 0.02 else [-0.1, -0.05, 0, 0.05, 0.1]
+    ticks += [t for t in (0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50) if t > lin and t < 1.8*top]
+    ax.set_yticks(ticks); ax.set_yticklabels(['%g' % (1 + t) for t in ticks]); ax.minorticks_off()
+    ax.axhline(lin, color=C['grey'], lw=0.4, ls=(0, (2, 2)), zorder=1)
+for L in (12, 48):
+    if (12, L) in OPEN and (12, L) not in haar: haar[(12, L)] = [dict(V_ratio=v[0], I_ratio=v[0]) for v in OPEN[(12, L)].values()]
 LAW = law_data()
 summary = {}
 # ---------------------------------------------------------------- Fig. 1
@@ -72,11 +88,11 @@ def fig1():
     ax.plot(nn, Im(2.0**nn), '-', color=C['chaos'], lw=1.0); ax.plot(nn, Im(2.0*nn-2), '-', color=C['free'], lw=1.0)
     ax.text(15, 3e-4, r'chaotic, $m=D=2^n$', color=C['chaos'], fontsize=7)
     ax.text(14, 0.11, r'free, $m=N-2=2n-2$', color=C['free'], fontsize=7, rotation=-11)
-    ns = sorted(n for (n, L) in haar if L == 2*n); I = [np.mean([r['I_ratio'] for r in haar[(n, 2*n)]])*Im(2.0**n) for n in ns]
+    ns = sorted(n for (n, L) in OPEN if L == 4*n and n >= 6); I = [np.mean([v[0] for v in OPEN[(n, 4*n)].values()])*Im(2.0**n) for n in ns]   # I/I(m) = V(D+1) at these sizes
     ax.plot(ns, I, 'o', color=C['chaos'], mec='white', mew=0.3, ms=4.5, label='fixed chaotic circuit')
     ks = sorted(k for k in LAW if k[0] == 'free'); ax.plot([(k[1]+2)/2 for k in ks], [np.mean([x[1] for x in LAW[k]]) for k in ks], 'D', color=C['free'], mfc='white', mew=0.8, ms=4, label=r'free Hamiltonian (SYK$_2$)')
-    nc = sorted(n for (k, n, L) in mg if k == 'clean' and L >= n and n >= 8 and (('clean', n, 2*n) in mg or n == 64))
-    vc = [ms(mg[('clean', n, 2*n)] if ('clean', n, 2*n) in mg else mg[('clean', n, n)])[0] for n in nc]
+    nc = [n for n in (8, 16, 32, 64) if cjl('clean_matchgate_gates_n%d_L%d.jsonl' % (n, 2*n))]
+    vc = [np.median([r['V_Nm1'] for r in cjl('clean_matchgate_gates_n%d_L%d.jsonl' % (n, 2*n))]) for n in nc]
     ax.plot(nc, [v/(2*n-1)/(2*np.log(2)) for v, n in zip(vc, nc)], 's', color=C['dis'], mec='white', mew=0.3, ms=4.3, label='fixed free circuit')
     ax.set_yscale('log'); ax.set_xscale('log', base=2); ax.set_xticks([2, 4, 8, 16, 32, 64]); ax.set_xticklabels(['2', '4', '8', '16', '32', '64']); ax.minorticks_off()
     ax.set_ylim(1e-6, 0.4); ax.set_xlim(1.8, 72); ax.set_xlabel(r'number of qubits $n$'); ax.set_ylabel(r'predictable information $I$ (bits)')
@@ -84,23 +100,49 @@ def fig1():
     fig.savefig(os.path.join(FIG, 'fig1_overview.pdf'), bbox_inches='tight'); plt.close(fig)
 # ---------------------------------------------------------------- Fig. 2: fixed chaotic dynamics
 def fig2():
-    fig, axs = plt.subplots(1, 3, figsize=(7.0, 2.2), gridspec_kw=dict(wspace=0.38)); ax = axs[0]
+    fig, axs = plt.subplots(1, 3, figsize=(7.0, 2.3), gridspec_kw=dict(wspace=0.36, width_ratios=[1, 1.1, 1.25])); ax = axs[0]
     ramp = {4: '#c9bff3', 6: '#a495ea', 8: '#806ae0', 10: '#5a40c9', 12: '#2f1d8a'}; mk = {4: 'o', 6: 's', 8: '^', 10: 'D', 12: 'v'}; tab = {}
     for n in sorted(ramp):
         Ls = sorted(L for (m, L) in haar if m == n); x = [L/n for L in Ls]; y = [ms([r['V_ratio'] for r in haar[(n, L)]]) for L in Ls]
         ax.errorbar(x, [v[0] for v in y], [v[1] for v in y], fmt=mk[n]+'-', color=ramp[n], mec='white', mew=0.3, lw=0.8, label=r'$n=%d$' % n)
         for L, v in zip(Ls, y): tab['n%d_L%d' % (n, L)] = (round(v[0], 4), round(v[1], 4), len(haar[(n, L)]))
     summary['haar_floquet'] = tab
-    ax.axhline(1, color=C['theory'], lw=0.6); ax.set_xscale('log', base=2); ax.set_xticks([0.5, 1, 2]); ax.set_xticklabels(['1/2', '1', '2']); ax.minorticks_off()
-    ax.set_xlabel(r'periods between measurements, $L/n$'); ax.set_ylabel(r'$V\,(D+1)$'); ax.legend(fontsize=6, loc='upper right', handletextpad=0.2, labelspacing=0.2); ax.text(0.45, 0.9, '(a)', transform=ax.transAxes)
-    ax = axs[1]
+    ax.axhline(1, color=C['theory'], lw=0.6); ax.set_xscale('log', base=2); ax.set_xticks([0.5, 1, 2, 4]); ax.set_xticklabels(['1/2', '1', '2', '4']); ax.minorticks_off()
+    ax.set_xlabel(r'periods between measurements, $L/n$'); ax.set_ylabel(r'$V\,(D+1)$, mean over circuits'); ax.legend(fontsize=6, loc='upper right', handletextpad=0.2, labelspacing=0.2); ax.text(0.45, 0.9, '(a)', transform=ax.transAxes)
+    # (b) single circuits: open chain at L = 2n and 4n, ring at L = 2n
+    ax = axs[1]; LIN = 0.02; top = 0.05; t2 = {}
+    for data, mult, lab, col, mkk, mfc, dx in [(OPEN, 2, r'open, $L=2n$', C['chaos'], 'o', None, -0.35), (OPEN, 4, r'open, $L=4n$', C['SYK4'], 's', None, 0.0), (RING, 2, r'ring, $L=2n$', C['theory'], 'o', 'white', 0.35)]:
+        first = True
+        for n in range(8, 19, 2):
+            d = data.get((n, mult*n), {})
+            if not d: continue
+            v = np.array([d[k][0] for k in sorted(d)]) - 1; e = np.array([d[k][1] for k in sorted(d)]); top = max(top, v.max())
+            ax.errorbar(n + dx + np.zeros(len(v)), v, e, fmt=mkk, color=col, mfc=mfc or col, mec=col if mfc else 'white', mew=0.6 if mfc else 0.2, ms=2.8, lw=0.5, alpha=0.9, label=lab if first else None); first = False
+            t2['%s_n%d_L%dn' % ('ring' if data is RING else 'open', n, mult)] = dict(circuits=len(v), mean=round(float(v.mean()+1), 4), max=round(float(v.max()+1), 4))
+    summary['single_circuits'] = t2
+    ax.axhline(0, color=C['theory'], lw=0.6); symlog_v(ax, LIN, top); ax.set_ylim(-0.025, 1.8*top); ax.set_xticks(range(8, 19, 2)); ax.set_xlabel(r'number of qubits $n$'); ax.set_ylabel(r'$V\,(D+1)$, single circuits')
+    ax.legend(fontsize=6, loc='upper left', handletextpad=0.2, labelspacing=0.2); ax.text(0.9, 0.04, '(b)', transform=ax.transAxes)
+    # (c) one size resolved by measured qubit, with the one-step formula
+    ax = axs[2]; n = 16; LIN = 0.1; top = 0.1
+    for k, (seed, lab, col, mkk) in enumerate([(12, 'slowest circuit', '#c2378e', 'o'), (2, 'slow at the other end', '#2f6fde', 's'), (1, 'typical circuit', C['grey'], 'D')]):
+        r = BYPOS.get((n, 2*n, seed))
+        if r is None: continue
+        x = np.arange(1, n+1) + (k-1)*0.2; y = np.array(r['V_pos'])-1; top = max(top, y.max())
+        ax.errorbar(x, y, r['V_pos_err'], fmt=mkk, color=col, ms=2.6, lw=0.6, zorder=3+(2-k), label=lab)
+        if 'onestep_pos' in r: ax.plot(x, np.array(r['onestep_pos'])-1, ls='none', marker='_', color=C['theory'], ms=6, mew=0.8, zorder=6, label='one-step formula' if k == 0 else None)
+    ax.axhline(0, color=C['theory'], lw=0.6); symlog_v(ax, LIN, top); ax.set_ylim(-0.12, 1.8*top); ax.set_xticks([1, 4, 7, 10, 13, 16]); ax.set_xlabel(r'measured qubit $a$ ($n=16$, $L=2n$)'); ax.set_ylabel(r'$V\,(D+1)$ at qubit $a$')
+    ax.legend(fontsize=5.8, loc='upper center', handletextpad=0.2, labelspacing=0.2); ax.text(0.9, 0.04, '(c)', transform=ax.transAxes)
+    fig.savefig(os.path.join(FIG, 'fig2_fixed_chaotic.pdf'), bbox_inches='tight'); plt.close(fig)
+# ---------------------------------------------------------------- Fig. 7 (appendix): Hamiltonians and the shape of the bias distribution
+def fig7():
+    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.2), gridspec_kw=dict(wspace=0.3)); ax = axs[0]
     for model, lab, mkk in [('GUE', 'GUE', 'o'), ('SYK4', r'SYK$_4$', 's'), ('SYK6', r'SYK$_6$', '^')]:
         ks = sorted(k for k in LAW if k[0] == model); m = np.array([k[1] for k in ks]); I = [ms([x[1] for x in LAW[k]]) for k in ks]
         ax.errorbar(m, [i[0]/Im(k) for i, k in zip(I, m)], [i[1]/Im(k) for i, k in zip(I, m)], fmt=mkk, color=C[model], mec='white', mew=0.3, lw=0.6, label=lab+r', $dt=2$')
     ns = sorted(n for (n, L) in haar if L == 2*n); y = [ms([r['I_ratio'] for r in haar[(n, 2*n)]]) for n in ns]
     ax.errorbar([2.0**n for n in ns], [v[0] for v in y], [v[1] for v in y], fmt='v', color=C['chaos'], mec='#222222', mew=0.4, lw=0.6, label=r'Floquet, $L=2n$')
-    ax.axhline(1, color=C['theory'], lw=0.6); ax.set_xscale('log'); ax.set_ylim(0.93, 1.07); ax.set_xlabel(r'$m$'); ax.set_ylabel(r'$I/I(m)$'); ax.legend(fontsize=5.8, loc='lower right', handletextpad=0.2, labelspacing=0.2); ax.text(0.04, 0.9, '(b)', transform=ax.transAxes)
-    ax = axs[2]; mm = np.geomspace(14, 5000, 100); ax.plot(mm, 2*np.log(2)*(mm+1)*Im(mm)-1, '-', color=C['theory'], lw=0.8, label='Beta law')
+    ax.axhline(1, color=C['theory'], lw=0.6); ax.set_xscale('log'); ax.set_ylim(0.93, 1.07); ax.set_xlabel(r'$m$'); ax.set_ylabel(r'$I/I(m)$'); ax.legend(fontsize=5.8, loc='lower right', handletextpad=0.2, labelspacing=0.2); ax.text(0.04, 0.9, '(a)', transform=ax.transAxes)
+    ax = axs[1]; mm = np.geomspace(14, 5000, 100); ax.plot(mm, 2*np.log(2)*(mm+1)*Im(mm)-1, '-', color=C['theory'], lw=0.8, label='Beta law')
     q = collections.defaultdict(list)
     for f in ['r5_dt1_largeN.jsonl', 'r1_dt.jsonl']:
         if not os.path.exists(os.path.join(D5, f)): continue
@@ -112,33 +154,43 @@ def fig2():
         ks = sorted(k for k in q if k[0] == model); ax.plot([k[1] for k in ks], [np.mean(q[k])-1 for k in ks], mkk, color=C[model], mec='white', mew=0.3)
     fl = [(2.0**n, np.mean([2*np.log(2)*r['I_ratio']*Im(2.0**n)*(2.0**n+1)/r['V_ratio'] for r in haar[(n, 2*n)]])-1) for n in ns]
     ax.plot([a for a, b in fl], [b for a, b in fl], 'v', color=C['chaos'], mec='#222222', mew=0.4)
-    ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlabel(r'$m$'); ax.set_ylabel(r'$2\ln 2\,I/V-1$'); ax.legend(fontsize=6, loc='lower left'); ax.text(0.9, 0.9, '(c)', transform=ax.transAxes)
-    fig.savefig(os.path.join(FIG, 'fig2_fixed_chaotic.pdf'), bbox_inches='tight'); plt.close(fig)
+    ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlabel(r'$m$'); ax.set_ylabel(r'$2\ln 2\,I/V-1$'); ax.legend(fontsize=6, loc='lower left'); ax.text(0.9, 0.9, '(b)', transform=ax.transAxes)
+    fig.savefig(os.path.join(FIG, 'fig7_hamiltonians.pdf'), bbox_inches='tight'); plt.close(fig)
 # ---------------------------------------------------------------- Fig. 4: free dynamics
 def fig4():
-    fig, axs = plt.subplots(1, 2, figsize=(7.0, 2.3), gridspec_kw=dict(wspace=0.3)); ax = axs[0]; tab = {}
-    for kind, L, lab, col, mkk, mfc in [('dis', 'n', 'fixed, disordered, $L=n$', C['dis'], 's', 'white'), ('dis', '2n', 'fixed, disordered, $L=2n$', C['dis'], 's', None),
-                                         ('clean', '2n', 'fixed, clean, $L=2n$', C['clean'], 'o', None)]:
+    fig, axs = plt.subplots(1, 3, figsize=(7.0, 2.3), gridspec_kw=dict(wspace=0.36)); ax = axs[0]; tab = {}
+    for kind, L, lab, col, mkk, mfc in [('dis', 'n', 'disordered, $L=n$', C['dis'], 's', 'white'), ('dis', '2n', 'disordered, $L=2n$', C['dis'], 's', None)]:
         ns = sorted(n for (k, n, LL) in mg if k == kind and LL == (n if L == 'n' else 2*n))
-        if kind == 'clean' and ('clean', 64, 64) in mg: ns = ns+[64]
-        y = [ms(mg[(kind, n, n if (L == 'n' or (kind == 'clean' and n == 64)) else 2*n)]) for n in ns]
-        for n, v in zip(ns, y): tab['%s_n%d_L%s' % (kind, n, L if not (kind == 'clean' and n == 64) else 'n')] = (round(v[0], 3), round(v[1], 3))
-        ax.errorbar(np.array(ns)*(1.04 if L == '2n' and kind == 'dis' else 1), [v[0] for v in y], [v[1] for v in y], fmt=mkk+'-', color=col, mfc=mfc or col, mec=col if mfc else 'white', mew=0.7 if mfc else 0.3, lw=0.8, label=lab)
-    dl = os.path.join(DR, 'clean_matchgate_deepL_2026-12-08.jsonl')   # clean circuits at L = 4n, 8n (n = 16, 32)
-    if os.path.exists(dl):
-        deep = collections.defaultdict(list)
-        for r in jl(dl): deep[(r['n'], r['L']//r['n'])].append(r['V_Nm1'])
-        for f, mkk, dx in [(4, '^', 1.07), (8, 'v', 1.12)]:
-            ns = sorted(n for (n, ff) in deep if ff == f); y = [ms(deep[(n, f)]) for n in ns]
-            for n, v in zip(ns, y): tab['clean_n%d_L%dn' % (n, f)] = (round(v[0], 3), round(v[1], 3))
-            ax.errorbar(np.array(ns)*dx, [v[0] for v in y], [v[1] for v in y], fmt=mkk, color=C['clean'], mfc='white', mec=C['clean'], mew=0.7, lw=0.8, label='fixed, clean, $L=%dn$' % f)
+        y = [ms(mg[(kind, n, n if L == 'n' else 2*n)]) for n in ns]
+        for n, v in zip(ns, y): tab['%s_n%d_L%s' % (kind, n, L)] = (round(v[0], 3), round(v[1], 3))
+        ax.errorbar(np.array(ns)*(1.04 if L == '2n' else 1), [v[0] for v in y], [v[1] for v in y], fmt=mkk+'-', color=col, mfc=mfc or col, mec=col if mfc else 'white', mew=0.7 if mfc else 0.3, lw=0.8, label=lab)
+    cg = {}                                                   # clean circuits: many gates per size (contrib), L = 2n
+    for n in (8, 16, 32, 64):
+        v = [r['V_Nm1'] for r in cjl('clean_matchgate_gates_n%d_L%d.jsonl' % (n, 2*n))]
+        if v: cg[n] = np.percentile(v, [25, 50, 75]); tab['clean_many_n%d_L2n' % n] = dict(gates=len(v), q25=round(float(cg[n][0]), 3), median=round(float(cg[n][1]), 3), q75=round(float(cg[n][2]), 3), mean=round(float(np.mean(v)), 3))
+    if cg:
+        ns = sorted(cg); ax.errorbar(np.array(ns)*0.96, [cg[n][1] for n in ns], [[cg[n][1]-cg[n][0] for n in ns], [cg[n][2]-cg[n][1] for n in ns]], fmt='o', color=C['clean'], mec='white', mew=0.3, lw=0.8, capsize=1.5, label='clean, $L=2n$ (median, quartiles)')
     summary['fixed_matchgate'] = tab
     ks = sorted(k for k in LAW if k[0] == 'free'); y = [ms([x[0]*(k[1]+1) for x in LAW[k]]) for k in ks]
     ax.errorbar([(k[1]+2)/2 for k in ks], [v[0] for v in y], [v[1] for v in y], fmt='D', color=C['grey'], mfc='white', mew=0.8, lw=0.6, label=r'SYK$_2$ Hamiltonian, $dt=2$')
-    ax.axhline(1, color=C['theory'], lw=0.6); ax.text(4.3, 0.88, 'Gaussian typicality', fontsize=6, ha='left', va='top')
+    ax.axhline(1, color=C['theory'], lw=0.6)
     ax.set_xscale('log', base=2); ax.set_xticks([4, 8, 16, 32, 64]); ax.set_xticklabels(['4', '8', '16', '32', '64']); ax.minorticks_off(); ax.set_ylim(0.6, 4.4)
-    ax.set_xlabel(r'number of qubits $n$'); ax.set_ylabel(r'$V\,(N-1)$'); ax.legend(fontsize=6, loc='center left', bbox_to_anchor=(0.0, 0.62), handletextpad=0.2, labelspacing=0.2); ax.text(0.04, 0.92, '(a)', transform=ax.transAxes)
-    ax = axs[1]
+    ax.set_xlabel(r'number of qubits $n$'); ax.set_ylabel(r'$V\,(N-1)$'); ax.legend(fontsize=5.6, loc='upper left', handletextpad=0.2, labelspacing=0.2); ax.text(0.6, 0.88, '(a)', transform=ax.transAxes)
+    # (b) sampled V(N-1) against the exact two-point sum of the same circuit
+    ax = axs[1]; rows = cjl('matchgate_twopoint.jsonl')
+    sc = [(r['twopoint_s'], r['V_Nm1']) for r in rows if r.get('source') == 'scan' and 'V_Nm1' in r]
+    pc = [(r['twopoint_s'], r['V_Nm1'], r['kind']) for r in rows if r.get('source') == 'v6/data' and 'V_Nm1' in r]
+    if sc: ax.plot([a for a, b in sc], [b for a, b in sc], '.', color=C['clean'], ms=2.2, alpha=0.45, mew=0, label='clean, many gates')
+    for kind, lab, col, mkk in [('clean', 'clean', C['clean'], 's'), ('dis', 'disordered', C['dis'], '^')]:
+        q = [(a, b) for a, b, k in pc if k == kind]
+        if q: ax.plot([a for a, b in q], [b for a, b in q], mkk, color=col, mec='white', mew=0.3, ms=3.2, label=lab + ', circuits of (a)')
+    ax.plot([1], [1], '+', color=C['theory'], ms=8, mew=1.0, label='law and sum rule')
+    if sc:
+        from scipy.stats import spearmanr
+        summary['matchgate_twopoint'] = dict(spearman_scan=round(float(spearmanr([a for a, b in sc], [b for a, b in sc])[0]), 3), spearman_paper=round(float(spearmanr([a for a, b, k in pc], [b for a, b, k in pc])[0]), 3), n_scan=len(sc), n_paper=len(pc))
+    ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xlim(0.4, 200); ax.set_ylim(0.6, 60)
+    ax.set_xlabel(r'two-point sum $s=2(N-2)\sum_\ell c_\ell^2$'); ax.set_ylabel(r'$V\,(N-1)$'); ax.legend(fontsize=5.6, loc='upper left', handletextpad=0.2, labelspacing=0.2); ax.text(0.88, 0.05, '(b)', transform=ax.transAxes)
+    ax = axs[2]
     for name, lab, mfc in [('out_syk2.txt', r'SYK$_2$', C['free']), ('out_haar.txt', r'fresh $SO(N)$ steps', 'white')]:
         N, sh = [], []
         for l in open(os.path.join(D5, name)):
@@ -157,8 +209,8 @@ def fig4():
         if Ns: ax.errorbar(np.array(Ns)*dx, [conv(pts[model][n][0], n) for n in Ns], [conv(pts[model][n][1], n) for n in Ns], fmt=mkk, color=col, mfc=mfc, mec=col if mfc == 'white' else 'white', mew=0.6 if mfc == 'white' else 0.3, lw=0.6, label=lab)
     NN = np.linspace(11, 17, 50); D = 2**(NN/2); ax.plot(NN, 2*(D+2)/D**2, '-', color=C['theory'], lw=0.8); ax.plot(NN, 4*(D+2)/D**2, '--', color=C['SYK6'], lw=0.8)
     ax.text(17.5, 2*258/256**2*0.75, r'$2/D$', fontsize=7); ax.text(17.5, 4*258/256**2*1.15, r'$4/D$', fontsize=7, color='#007a62'); ax.text(40, 0.62, r'$\frac{N-1}{2(N-2)}$', fontsize=8)
-    ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xticks([8, 12, 16, 24, 32, 48, 64, 96]); ax.set_xticklabels(['8', '12', '16', '24', '32', '48', '64', '96']); ax.minorticks_off()
-    ax.set_xlabel(r'number of Majorana modes $N$'); ax.set_ylabel('two-point share of $V$'); ax.set_ylim(4e-3, 1.6); ax.legend(fontsize=6, loc='center right', handletextpad=0.2, labelspacing=0.2); ax.text(0.04, 0.06, '(b)', transform=ax.transAxes)
+    ax.set_xscale('log'); ax.set_yscale('log'); ax.set_xticks([8, 16, 32, 64]); ax.set_xticklabels(['8', '16', '32', '64']); ax.minorticks_off()
+    ax.set_xlabel(r'number of Majorana modes $N$'); ax.set_ylabel('two-point share of $V$'); ax.set_ylim(4e-3, 1.6); ax.legend(fontsize=5.6, loc='center right', handletextpad=0.2, labelspacing=0.2); ax.text(0.04, 0.06, '(c)', transform=ax.transAxes)
     fig.savefig(os.path.join(FIG, 'fig4_free.pdf'), bbox_inches='tight'); plt.close(fig)
 # ---------------------------------------------------------------- Fig. 5: symmetry on hardware
 def fig5():
@@ -192,7 +244,7 @@ def fig6():
     ax.set_ylim(0.4, 1.02); ax.set_xticks([1, 2, 3, 4]); ax.set_xlabel(r'visit (number of times each qubit has been measured)'); ax.set_ylabel(r'record fidelity $\mathcal{F}$')
     h, l = ax.get_legend_handles_labels(); o = np.argsort([int(re.search(r'n=(\d+)', x).group(1)) for x in l]); ax.legend([h[i] for i in o], [l[i] for i in o], fontsize=6.3, loc='upper right', bbox_to_anchor=(1.0, 0.9), handletextpad=0.3, labelspacing=0.2)
     fig.savefig(os.path.join(FIG, 'fig6_benchmark_hw.pdf'), bbox_inches='tight'); plt.close(fig)
-for f in (fig1, fig2, fig4, fig5, fig6):
+for f in (fig1, fig2, fig4, fig5, fig6, fig7):
     try: f(); print('ok', f.__name__)
     except Exception as e:
         import traceback; traceback.print_exc(); print('FAILED', f.__name__)
