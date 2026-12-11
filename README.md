@@ -5,6 +5,8 @@ Dejan Stojkovic (University at Buffalo).
 It holds the manuscript source, every script and data file behind the numbers and figures, the raw records of the
 IBM Quantum (ibm_kingston) runs, and Lean 4 proofs of the exact algebra.
 
+claude assisted in writing this repository
+
 ## Layout
 | Folder | Contents |
 |---|---|
