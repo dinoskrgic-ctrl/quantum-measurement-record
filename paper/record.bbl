@@ -6,7 +6,7 @@
 %Control: page (0) single
 %Control: year (1) truncated
 %Control: production of eprint (0) enabled
-\begin{thebibliography}{65}%
+\begin{thebibliography}{67}%
 \makeatletter
 \providecommand \@ifxundefined [1]{%
  \@ifx{#1\undefined}
@@ -113,6 +113,32 @@
   {https://doi.org/10.1103/PhysRevLett.134.120401} {\bibfield  {journal}
   {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {134}},\
   \bibinfo {pages} {120401} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {{Google Quantum AI and
+  Collaborators}}(2025)}]{GoogleQEC2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibnamefont {{Google Quantum AI and
+  Collaborators}}},\ }\bibfield  {title} {\bibinfo {title} {Quantum error
+  correction below the surface code threshold},\ }\href
+  {https://doi.org/10.1038/s41586-024-08449-y} {\bibfield  {journal} {\bibinfo
+  {journal} {Nature (London)}\ }\textbf {\bibinfo {volume} {638}},\ \bibinfo
+  {pages} {920} (\bibinfo {year} {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {C\'orcoles}\ \emph {et~al.}(2021)\citenamefont
+  {C\'orcoles}, \citenamefont {Takita}, \citenamefont {Inoue}, \citenamefont
+  {Lekuch}, \citenamefont {Minev}, \citenamefont {Chow},\ and\ \citenamefont
+  {Gambetta}}]{Corcoles2021}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {A.~D.}\ \bibnamefont
+  {C\'orcoles}}, \bibinfo {author} {\bibfnamefont {M.}~\bibnamefont {Takita}},
+  \bibinfo {author} {\bibfnamefont {K.}~\bibnamefont {Inoue}}, \bibinfo
+  {author} {\bibfnamefont {S.}~\bibnamefont {Lekuch}}, \bibinfo {author}
+  {\bibfnamefont {Z.~K.}\ \bibnamefont {Minev}}, \bibinfo {author}
+  {\bibfnamefont {J.~M.}\ \bibnamefont {Chow}},\ and\ \bibinfo {author}
+  {\bibfnamefont {J.~M.}\ \bibnamefont {Gambetta}},\ }\bibfield  {title}
+  {\bibinfo {title} {Exploiting dynamic quantum circuits in a quantum algorithm
+  with superconducting qubits},\ }\href
+  {https://doi.org/10.1103/PhysRevLett.127.100501} {\bibfield  {journal}
+  {\bibinfo  {journal} {Phys. Rev. Lett.}\ }\textbf {\bibinfo {volume} {127}},\
+  \bibinfo {pages} {100501} (\bibinfo {year} {2021})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Li}\ \emph {et~al.}(2018)\citenamefont {Li},
   \citenamefont {Chen},\ and\ \citenamefont {Fisher}}]{Li2018}%
   \BibitemOpen
@@ -149,6 +175,47 @@
   {journal} {\bibinfo  {journal} {Annu. Rev. Condens. Matter Phys.}\ }\textbf
   {\bibinfo {volume} {14}},\ \bibinfo {pages} {335} (\bibinfo {year}
   {2023})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Hothem}\ \emph {et~al.}(2025)\citenamefont {Hothem},
+  \citenamefont {Hines}, \citenamefont {Baldwin}, \citenamefont {Gresh},
+  \citenamefont {Blume-Kohout} \emph {et~al.}}]{Hothem2025}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
+  {Hothem}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Hines}},
+  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Baldwin}}, \bibinfo
+  {author} {\bibfnamefont {D.}~\bibnamefont {Gresh}}, \bibinfo {author}
+  {\bibfnamefont {R.}~\bibnamefont {Blume-Kohout}}, \emph {et~al.},\ }\bibfield
+   {title} {\bibinfo {title} {Measuring error rates of mid-circuit
+  measurements},\ }\href {https://doi.org/10.1038/s41467-025-60923-x}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo
+  {volume} {16}},\ \bibinfo {pages} {5761} (\bibinfo {year}
+  {2025})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Boixo}\ \emph {et~al.}(2018)\citenamefont {Boixo},
+  \citenamefont {Isakov}, \citenamefont {Smelyanskiy}, \citenamefont {Babbush},
+  \citenamefont {Ding}, \citenamefont {Jiang}, \citenamefont {Bremner},
+  \citenamefont {Martinis},\ and\ \citenamefont {Neven}}]{Boixo2018}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
+  {Boixo}}, \bibinfo {author} {\bibfnamefont {S.~V.}\ \bibnamefont {Isakov}},
+  \bibinfo {author} {\bibfnamefont {V.~N.}\ \bibnamefont {Smelyanskiy}},
+  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Babbush}}, \bibinfo
+  {author} {\bibfnamefont {N.}~\bibnamefont {Ding}}, \bibinfo {author}
+  {\bibfnamefont {Z.}~\bibnamefont {Jiang}}, \bibinfo {author} {\bibfnamefont
+  {M.~J.}\ \bibnamefont {Bremner}}, \bibinfo {author} {\bibfnamefont {J.~M.}\
+  \bibnamefont {Martinis}},\ and\ \bibinfo {author} {\bibfnamefont
+  {H.}~\bibnamefont {Neven}},\ }\bibfield  {title} {\bibinfo {title}
+  {Characterizing quantum supremacy in near-term devices},\ }\href
+  {https://doi.org/10.1038/s41567-018-0124-x} {\bibfield  {journal} {\bibinfo
+  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo {pages}
+  {595} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
+\bibitem [{\citenamefont {Arute}\ \emph {et~al.}(2019)\citenamefont {Arute}
+  \emph {et~al.}}]{Arute2019}%
+  \BibitemOpen
+  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
+  {Arute}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {Quantum
+  supremacy using a programmable superconducting processor},\ }\href@noop {}
+  {\bibfield  {journal} {\bibinfo  {journal} {Nature (London)}\ }\textbf
+  {\bibinfo {volume} {574}},\ \bibinfo {pages} {505} (\bibinfo {year}
+  {2019})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Gullans}\ and\ \citenamefont
   {Huse}(2020)}]{Gullans2020}%
   \BibitemOpen
@@ -354,33 +421,6 @@
   }\href@noop {} {\bibinfo {title} {Anticoncentrated $n$-bit distribution from
   $\log(n)$ qubits}} (\bibinfo {year} {2025}),\ \Eprint
   {https://arxiv.org/abs/2511.05433} {arXiv:2511.05433} \BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Boixo}\ \emph {et~al.}(2018)\citenamefont {Boixo},
-  \citenamefont {Isakov}, \citenamefont {Smelyanskiy}, \citenamefont {Babbush},
-  \citenamefont {Ding}, \citenamefont {Jiang}, \citenamefont {Bremner},
-  \citenamefont {Martinis},\ and\ \citenamefont {Neven}}]{Boixo2018}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {S.}~\bibnamefont
-  {Boixo}}, \bibinfo {author} {\bibfnamefont {S.~V.}\ \bibnamefont {Isakov}},
-  \bibinfo {author} {\bibfnamefont {V.~N.}\ \bibnamefont {Smelyanskiy}},
-  \bibinfo {author} {\bibfnamefont {R.}~\bibnamefont {Babbush}}, \bibinfo
-  {author} {\bibfnamefont {N.}~\bibnamefont {Ding}}, \bibinfo {author}
-  {\bibfnamefont {Z.}~\bibnamefont {Jiang}}, \bibinfo {author} {\bibfnamefont
-  {M.~J.}\ \bibnamefont {Bremner}}, \bibinfo {author} {\bibfnamefont {J.~M.}\
-  \bibnamefont {Martinis}},\ and\ \bibinfo {author} {\bibfnamefont
-  {H.}~\bibnamefont {Neven}},\ }\bibfield  {title} {\bibinfo {title}
-  {Characterizing quantum supremacy in near-term devices},\ }\href
-  {https://doi.org/10.1038/s41567-018-0124-x} {\bibfield  {journal} {\bibinfo
-  {journal} {Nat. Phys.}\ }\textbf {\bibinfo {volume} {14}},\ \bibinfo {pages}
-  {595} (\bibinfo {year} {2018})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Arute}\ \emph {et~al.}(2019)\citenamefont {Arute}
-  \emph {et~al.}}]{Arute2019}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {F.}~\bibnamefont
-  {Arute}} \emph {et~al.},\ }\bibfield  {title} {\bibinfo {title} {Quantum
-  supremacy using a programmable superconducting processor},\ }\href@noop {}
-  {\bibfield  {journal} {\bibinfo  {journal} {Nature (London)}\ }\textbf
-  {\bibinfo {volume} {574}},\ \bibinfo {pages} {505} (\bibinfo {year}
-  {2019})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Lami}(2026)}]{Lami2026}%
   \BibitemOpen
   \bibfield  {author} {\bibinfo {author} {\bibfnamefont {G.}~\bibnamefont
@@ -675,20 +715,6 @@
   {https://doi.org/10.22331/q-2022-02-21-657} {\bibfield  {journal} {\bibinfo
   {journal} {Quantum}\ }\textbf {\bibinfo {volume} {6}},\ \bibinfo {pages}
   {657} (\bibinfo {year} {2022})}\BibitemShut {NoStop}%
-\bibitem [{\citenamefont {Hothem}\ \emph {et~al.}(2025)\citenamefont {Hothem},
-  \citenamefont {Hines}, \citenamefont {Baldwin}, \citenamefont {Gresh},
-  \citenamefont {Blume-Kohout} \emph {et~al.}}]{Hothem2025}%
-  \BibitemOpen
-  \bibfield  {author} {\bibinfo {author} {\bibfnamefont {D.}~\bibnamefont
-  {Hothem}}, \bibinfo {author} {\bibfnamefont {J.}~\bibnamefont {Hines}},
-  \bibinfo {author} {\bibfnamefont {C.}~\bibnamefont {Baldwin}}, \bibinfo
-  {author} {\bibfnamefont {D.}~\bibnamefont {Gresh}}, \bibinfo {author}
-  {\bibfnamefont {R.}~\bibnamefont {Blume-Kohout}}, \emph {et~al.},\ }\bibfield
-   {title} {\bibinfo {title} {Measuring error rates of mid-circuit
-  measurements},\ }\href {https://doi.org/10.1038/s41467-025-60923-x}
-  {\bibfield  {journal} {\bibinfo  {journal} {Nat. Commun.}\ }\textbf {\bibinfo
-  {volume} {16}},\ \bibinfo {pages} {5761} (\bibinfo {year}
-  {2025})}\BibitemShut {NoStop}%
 \bibitem [{\citenamefont {Liu}\ and\ \citenamefont
   {Zhang}(2026)}]{LiuZhang2026}%
   \BibitemOpen
