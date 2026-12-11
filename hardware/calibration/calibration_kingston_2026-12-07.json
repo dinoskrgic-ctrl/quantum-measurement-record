@@ -1,0 +1,621 @@
+{
+  "jobs": {
+    "dcbii286hquc73a95f30": {
+      "creation_date": "2026-12-07 16:45:45.598384-05:00",
+      "backend": "ibm_kingston",
+      "timestamps": {
+        "created": "2026-12-07T21:45:45.598384Z",
+        "finished": "2026-12-07T21:46:13.078127Z",
+        "running": "2026-12-07T21:45:46.949709Z"
+      },
+      "source": "job.properties()",
+      "last_update_date": "2026-12-07 16:07:49-05:00",
+      "qubits": {
+        "55": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.004150390625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0068359375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 436.05621671691614,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 94.72795106322799,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "59": {
+          "prob_meas0_prep1": {
+            "value": 0.00537109375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.001220703125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0032958984375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 350.525354926496,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 293.11019403751635,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "74": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.003173828125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.00634765625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 340.15714109105204,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 229.635608546382,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "75": {
+          "prob_meas0_prep1": {
+            "value": 0.0146484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.011962890625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0133056640625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 257.69491379275064,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 115.6827903769114,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        }
+      },
+      "summary": {
+        "n_qubits": 156,
+        "median_readout_error": 0.01080322265625,
+        "median_p01_minus_p10": 0.005126953125,
+        "median_prob_meas0_prep1": 0.01318359375,
+        "median_prob_meas1_prep0": 0.0062255859375,
+        "rank_q55_readout_error": "101 of 156 (1=worst)",
+        "rank_q55_prob_meas0_prep1": "102 of 156 (1=worst)",
+        "rank_q59_readout_error": "150 of 156 (1=worst)",
+        "rank_q59_prob_meas0_prep1": "148 of 156 (1=worst)",
+        "rank_q74_readout_error": "105 of 156 (1=worst)",
+        "rank_q74_prob_meas0_prep1": "103 of 156 (1=worst)",
+        "rank_q75_readout_error": "56 of 156 (1=worst)",
+        "rank_q75_prob_meas0_prep1": "69 of 156 (1=worst)"
+      }
+    },
+    "dcbiiasaia7s73et0geg": {
+      "creation_date": "2026-12-07 16:46:19.880722-05:00",
+      "backend": "ibm_kingston",
+      "timestamps": {
+        "created": "2026-12-07T21:46:19.880722Z",
+        "finished": "2026-12-07T21:46:46.828276Z",
+        "running": "2026-12-07T21:46:22.066758Z"
+      },
+      "source": "job.properties()",
+      "last_update_date": "2026-12-07 16:07:49-05:00",
+      "qubits": {
+        "55": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.004150390625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0068359375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 436.05621671691614,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 94.72795106322799,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "59": {
+          "prob_meas0_prep1": {
+            "value": 0.00537109375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.001220703125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0032958984375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 350.525354926496,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 293.11019403751635,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "74": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.003173828125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.00634765625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 340.15714109105204,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 229.635608546382,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "75": {
+          "prob_meas0_prep1": {
+            "value": 0.0146484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.011962890625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0133056640625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 257.69491379275064,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 115.6827903769114,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        }
+      },
+      "summary": {
+        "n_qubits": 156,
+        "median_readout_error": 0.01080322265625,
+        "median_p01_minus_p10": 0.005126953125,
+        "median_prob_meas0_prep1": 0.01318359375,
+        "median_prob_meas1_prep0": 0.0062255859375,
+        "rank_q55_readout_error": "101 of 156 (1=worst)",
+        "rank_q55_prob_meas0_prep1": "102 of 156 (1=worst)",
+        "rank_q59_readout_error": "150 of 156 (1=worst)",
+        "rank_q59_prob_meas0_prep1": "148 of 156 (1=worst)",
+        "rank_q74_readout_error": "105 of 156 (1=worst)",
+        "rank_q74_prob_meas0_prep1": "103 of 156 (1=worst)",
+        "rank_q75_readout_error": "56 of 156 (1=worst)",
+        "rank_q75_prob_meas0_prep1": "69 of 156 (1=worst)"
+      }
+    },
+    "dcbiodg6hquc73a95nn0": {
+      "creation_date": "2026-12-07 16:59:18.907309-05:00",
+      "backend": "ibm_kingston",
+      "timestamps": {
+        "created": "2026-12-07T21:59:18.907309Z",
+        "finished": "2026-12-07T22:00:50.406727Z",
+        "running": "2026-12-07T21:59:28.159265Z"
+      },
+      "source": "job.properties()",
+      "last_update_date": "2026-12-07 16:07:49-05:00",
+      "qubits": {
+        "55": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.004150390625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0068359375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 436.05621671691614,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 94.72795106322799,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "59": {
+          "prob_meas0_prep1": {
+            "value": 0.00537109375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.001220703125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0032958984375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 350.525354926496,
+            "unit": "us",
+            "date": "2026-12-03T03:14:37-05:00"
+          },
+          "T2": {
+            "value": 293.11019403751635,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "74": {
+          "prob_meas0_prep1": {
+            "value": 0.009521484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.003173828125,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.00634765625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 340.15714109105204,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 229.635608546382,
+            "unit": "us",
+            "date": "2026-12-03T03:14:48-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        },
+        "75": {
+          "prob_meas0_prep1": {
+            "value": 0.0146484375,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "prob_meas1_prep0": {
+            "value": 0.011962890625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "readout_error": {
+            "value": 0.0133056640625,
+            "unit": "",
+            "date": "2026-12-03T12:00:24-05:00"
+          },
+          "T1": {
+            "value": 257.69491379275064,
+            "unit": "us",
+            "date": "2026-12-03T03:14:38-05:00"
+          },
+          "T2": {
+            "value": 115.6827903769114,
+            "unit": "us",
+            "date": "2026-12-03T03:14:46-05:00"
+          },
+          "readout_length": {
+            "value": 2180,
+            "unit": "ns",
+            "date": "2026-12-03T12:00:24-05:00"
+          }
+        }
+      },
+      "summary": {
+        "n_qubits": 156,
+        "median_readout_error": 0.01080322265625,
+        "median_p01_minus_p10": 0.005126953125,
+        "median_prob_meas0_prep1": 0.01318359375,
+        "median_prob_meas1_prep0": 0.0062255859375,
+        "rank_q55_readout_error": "101 of 156 (1=worst)",
+        "rank_q55_prob_meas0_prep1": "102 of 156 (1=worst)",
+        "rank_q59_readout_error": "150 of 156 (1=worst)",
+        "rank_q59_prob_meas0_prep1": "148 of 156 (1=worst)",
+        "rank_q74_readout_error": "105 of 156 (1=worst)",
+        "rank_q74_prob_meas0_prep1": "103 of 156 (1=worst)",
+        "rank_q75_readout_error": "56 of 156 (1=worst)",
+        "rank_q75_prob_meas0_prep1": "69 of 156 (1=worst)"
+      }
+    }
+  },
+  "current": {
+    "last_update_date": "2026-12-10 19:03:45-05:00",
+    "qubits": {
+      "55": {
+        "prob_meas0_prep1": {
+          "value": 0.0126953125,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "prob_meas1_prep0": {
+          "value": 0.00439453125,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "readout_error": {
+          "value": 0.008544921875,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "T1": {
+          "value": 393.03361181920843,
+          "unit": "us",
+          "date": "2026-12-09T17:39:50-05:00"
+        },
+        "T2": {
+          "value": 84.97259011038808,
+          "unit": "us",
+          "date": "2026-12-09T17:40:40-05:00"
+        },
+        "readout_length": {
+          "value": 2180,
+          "unit": "ns",
+          "date": "2026-12-10T06:02:56-05:00"
+        }
+      },
+      "59": {
+        "prob_meas0_prep1": {
+          "value": 0.002197265625,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "prob_meas1_prep0": {
+          "value": 0.0029296875,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "readout_error": {
+          "value": 0.0025634765625,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "T1": {
+          "value": 261.0610468523676,
+          "unit": "us",
+          "date": "2026-12-09T17:39:52-05:00"
+        },
+        "T2": {
+          "value": 484.1643941864915,
+          "unit": "us",
+          "date": "2026-12-09T17:41:26-05:00"
+        },
+        "readout_length": {
+          "value": 2180,
+          "unit": "ns",
+          "date": "2026-12-10T06:02:56-05:00"
+        }
+      },
+      "74": {
+        "prob_meas0_prep1": {
+          "value": 0.008544921875,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "prob_meas1_prep0": {
+          "value": 0.002197265625,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "readout_error": {
+          "value": 0.00537109375,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "T1": {
+          "value": 367.3946603238399,
+          "unit": "us",
+          "date": "2026-12-09T17:40:00-05:00"
+        },
+        "T2": {
+          "value": 231.0115370388895,
+          "unit": "us",
+          "date": "2026-12-09T17:41:27-05:00"
+        },
+        "readout_length": {
+          "value": 2180,
+          "unit": "ns",
+          "date": "2026-12-10T06:02:56-05:00"
+        }
+      },
+      "75": {
+        "prob_meas0_prep1": {
+          "value": 0.015869140625,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "prob_meas1_prep0": {
+          "value": 0.021728515625,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "readout_error": {
+          "value": 0.018798828125,
+          "unit": "",
+          "date": "2026-12-10T06:02:56-05:00"
+        },
+        "T1": {
+          "value": 385.2285791096864,
+          "unit": "us",
+          "date": "2026-12-09T17:40:00-05:00"
+        },
+        "T2": {
+          "value": 137.70554033061515,
+          "unit": "us",
+          "date": "2026-12-09T17:40:44-05:00"
+        },
+        "readout_length": {
+          "value": 2180,
+          "unit": "ns",
+          "date": "2026-12-10T06:02:56-05:00"
+        }
+      }
+    },
+    "summary": {
+      "n_qubits": 156,
+      "median_readout_error": 0.010009765625,
+      "median_p01_minus_p10": 0.006103515625,
+      "median_prob_meas0_prep1": 0.01318359375,
+      "median_prob_meas1_prep0": 0.0059814453125,
+      "rank_q55_readout_error": "86 of 156 (1=worst)",
+      "rank_q55_prob_meas0_prep1": "81 of 156 (1=worst)",
+      "rank_q59_readout_error": "156 of 156 (1=worst)",
+      "rank_q59_prob_meas0_prep1": "156 of 156 (1=worst)",
+      "rank_q74_readout_error": "123 of 156 (1=worst)",
+      "rank_q74_prob_meas0_prep1": "119 of 156 (1=worst)",
+      "rank_q75_readout_error": "36 of 156 (1=worst)",
+      "rank_q75_prob_meas0_prep1": "60 of 156 (1=worst)"
+    }
+  },
+  "errors": []
+}

@@ -16,6 +16,7 @@ IBM Quantum (ibm_kingston) runs, and Lean 4 proofs of the exact algebra.
 | `code/checks/` | Independent brute-force checks that share no code with the rest |
 | `data/` | Outputs of `code/` (core, prxq) |
 | `hardware/` | Qiskit circuits and Gaussian verifier (`record_hw.py`, `run_experiment.py`, `validate.py`), raw records and per-job analysis of every ibm_kingston job (`results/`), the experiment-A analysis note, and earlier noisy emulations (`results_v5_emulations/`) |
+| `hardware/calibration/` | IBM's stored calibration of ibm_kingston at the time of the experiment-A jobs and on 10 Dec (`calibration_lookup.py`, read-only, no device time); compared with the record by `v6/code/hw_A_calibration.py` (App. G) |
 | `lean/` | Lean 4 + Mathlib proofs: outcome-flip symmetry (Theorem 2), the q mod 4 sign rule, and the algebraic part of Theorem 1. See `lean/README.md` |
 
 ## Quick check (about 1 minute)
@@ -30,6 +31,7 @@ symmetry under noise, two-point sum rule, fresh-step control, matchgate depth, n
     python paper/make_fig3.py                    # Fig. 3
     python -I v6/code/hw_A_corr.py . v6/data/hw_A_corr.json   # experiment A: correlators, readout fit, ZZ control
     python -I v6/code/hw_C_visits.py .                        # experiment C: record fidelity per visit
+    python -I v6/code/hw_A_calibration.py .                   # experiment A against IBM's calibrated readout errors
 Production runs for fixed dynamics (hours on a few cores; outputs as in `v6/data/`):
     python -I v6/code/e1_floquet.py . haar 12 24 12           # fixed Haar brickwork, n = 12, L = 2n, seeds 1-12
     python -I v6/code/e3_fixed_match.py dis 32 32 10          # fixed disordered matchgates, n = 32, L = n

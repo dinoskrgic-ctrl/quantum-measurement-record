@@ -218,7 +218,7 @@ def fig5():
     ax = axs[0]; t = np.arange(1, 9); se = 1/np.sqrt(a['rerun']['shots'])
     ax.axhline(0, color=C['theory'], lw=0.5)
     ax.errorbar(t, a['rerun']['one'], se, fmt='o', color=C['hw'], mec='white', mew=0.3, lw=0.7, label='ibm_kingston')
-    ax.plot(t, a['readout_model']['one'], '_', color='#222222', ms=8, mew=1.0, label=r'readout model')
+    ax.plot(t, a['readout_model']['one'], '_', color='#222222', ms=8, mew=1.0, label=r'fit: error on qubit 74')
     ax.set_xticks(t); ax.set_xlabel(r'measurement $t$'); ax.set_ylabel(r'$\langle s_t\rangle$', labelpad=0); ax.set_ylim(-0.012, 0.022); ax.legend(fontsize=5.6, loc='upper left', handletextpad=0.1, borderaxespad=0.1)
     ax.text(0.97, 0.04, '(a)', transform=ax.transAxes, ha='right')
     ax = axs[1]; tp = np.array(a['ideal_0.05']['three']); se = 1/np.sqrt(a['zz']['shots'])
