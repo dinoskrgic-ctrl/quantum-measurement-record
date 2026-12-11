@@ -1,5 +1,5 @@
 # Figures of the v6 paper. Usage: python -I make_figures_v6.py <RECORD_v5> <RECORD_v6_work> <RECORD_v6>
-import os, sys, re, json, collections, numpy as np
+import os, sys, re, json, glob, collections, numpy as np
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Rectangle
 from scipy.special import digamma as psi
@@ -217,10 +217,22 @@ def fig5():
     a = json.load(open(os.path.join(DR, 'hw_A_corr.json'))); fig, axs = plt.subplots(1, 2, figsize=(3.4, 1.85), gridspec_kw=dict(wspace=0.5, width_ratios=[1, 1]))
     ax = axs[0]; t = np.arange(1, 9); se = 1/np.sqrt(a['rerun']['shots'])
     ax.axhline(0, color=C['theory'], lw=0.5)
-    ax.errorbar(t, a['rerun']['one'], se, fmt='o', color=C['hw'], mec='white', mew=0.3, lw=0.7, label='ibm_kingston')
-    ax.plot(t, a['readout_model']['one'], '_', color='#222222', ms=8, mew=1.0, label=r'fit: error on qubit 74')
-    ax.set_xticks(t); ax.set_xlabel(r'measurement $t$'); ax.set_ylabel(r'$\langle s_t\rangle$', labelpad=0); ax.set_ylim(-0.012, 0.022); ax.legend(fontsize=5.6, loc='upper left', handletextpad=0.1, borderaxespad=0.1)
-    ax.text(0.97, 0.04, '(a)', transform=ax.transAxes, ha='right')
+    rc = sorted(glob.glob(os.path.join(ROOT, 'contrib/data/hw/readout_ibm_kingston_*_analysis.json')))
+    if rc:   # direct readout check of 11 Dec (UTC): experiment A and single-measurement readout in one job
+        r = json.load(open(rc[-1])); lay = r['layout']; sg = {x['physical']: x for x in r['single']}; se2 = 1/np.sqrt(r['A_shots'])
+        ax.errorbar(t-0.17, a['rerun']['one'], se, fmt='o', color=C['hw'], mec='white', mew=0.3, ms=3.5, lw=0.7, label='7 Dec')
+        ax.errorbar(t+0.17, r['A_one_point'], se2, fmt='s', color=C['SYK4'], mec='white', mew=0.3, ms=3.2, lw=0.7, label='11 Dec')
+        ra = [sg[lay[(k-1) % 4]]['asym'] for k in t]
+        ax.plot(t+0.17, ra, '_', color='#222222', ms=7, mew=1.0, label='readout, 11 Dec')
+        for k in t: ax.text(k, 0.0305, str(lay[(k-1) % 4]), ha='center', va='bottom', fontsize=5.2, color='#555555')
+        summary['hw_readout_check'] = dict(file=os.path.basename(rc[-1]), A_one=r['A_one_point'], A_shots=r['A_shots'], single={q: (sg[q]['asym'], sg[q]['asym_se']) for q in lay}, protocol=[(x['t'], x['physical'], x['asym'], x['asym_se']) for x in r['protocol']])
+        ax.set_ylim(-0.026, 0.03)
+    else:
+        ax.errorbar(t, a['rerun']['one'], se, fmt='o', color=C['hw'], mec='white', mew=0.3, lw=0.7, label='ibm_kingston')
+        ax.plot(t, a['readout_model']['one'], '_', color='#222222', ms=8, mew=1.0, label=r'fit: error on qubit 74'); ax.set_ylim(-0.012, 0.022)
+    ax.set_xticks(t); ax.set_xlabel(r'measurement $t$'); ax.set_ylabel(r'$\langle s_t\rangle$', labelpad=0)
+    ax.legend(fontsize=5.4, loc='lower right' if rc else 'upper left', handletextpad=0.1, borderaxespad=0.15, labelspacing=0.15)
+    ax.text(0.04, 0.9, '(a)', transform=ax.transAxes) if rc else ax.text(0.97, 0.04, '(a)', transform=ax.transAxes, ha='right')
     ax = axs[1]; tp = np.array(a['ideal_0.05']['three']); se = 1/np.sqrt(a['zz']['shots'])
     ax.plot([-0.06, 0.06], [-0.06, 0.06], '-', color=C['theory'], lw=0.5)
     ax.plot(tp, a['main']['three'], '.', color=C['grey'], ms=3, label=r'as compiled')

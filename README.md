@@ -32,6 +32,7 @@ symmetry under noise, two-point sum rule, fresh-step control, matchgate depth, n
     python -I v6/code/hw_A_corr.py . v6/data/hw_A_corr.json   # experiment A: correlators, readout fit, ZZ control
     python -I v6/code/hw_C_visits.py .                        # experiment C: record fidelity per visit
     python -I v6/code/hw_A_calibration.py .                   # experiment A against IBM's calibrated readout errors
+    python -I v6/code/hw_A_readout_check.py .                 # readout check of 11 Dec (contrib/data/hw), from the raw counts
 Production runs for fixed dynamics (hours on a few cores; outputs as in `v6/data/`):
     python -I v6/code/e1_floquet.py . haar 12 24 12           # fixed Haar brickwork, n = 12, L = 2n, seeds 1-12
     python -I v6/code/e3_fixed_match.py dis 32 32 10          # fixed disordered matchgates, n = 32, L = n
